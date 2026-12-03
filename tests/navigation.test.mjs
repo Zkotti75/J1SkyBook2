@@ -29,6 +29,8 @@ await settled();
 test('fresh opening defaults to match information with match menu and new title', () => {
   assert.equal(hash,route('info'));
   assert.equal(element('#match-nav').hidden,false);
+  const ids=[...element('#match-nav').innerHTML.matchAll(/data-match-page="([^"]+)"/g)].map(m=>m[1]);
+  assert.deepEqual(ids.slice(0,9),['info','availability','rotation','comparison','logs','preview','quotes','analytics','players']);
   assert.equal(element('.sidebar-tools').hidden,true);
   assert.ok(element('#detail').innerHTML.includes('本場研究'));
   assert.ok(document.title.includes('TVB 體育組天書系列'));
@@ -61,7 +63,7 @@ test('match pages preserve the assignment; selecting another team opens its club
 test('legacy arbitrary match links canonicalize to the featured fixture', async () => {
   location.hash='#/match/cerezo-osaka/urawa/2026-10-06/preview'; await settled();
   assert.equal(hash,route('preview'));
-  assert.ok(element('#detail').innerHTML.includes('比賽分析'));
+  assert.ok(element('#detail').innerHTML.includes('戰術分析'));
 });
 test('identical team selection is corrected and browser back restores menu', async () => {
   element('#away-team').value='cerezo-osaka'; element('#away-team').listeners.change();
@@ -77,7 +79,7 @@ test('identical team selection is corrected and browser back restores menu', asy
 test('upcoming assignments switch while completed links return to the current fixture',async()=>{
  location.hash='#/match/machida/hiroshima/2026-11-08/preview';await settled();
  assert.equal(hash,route('preview'));
- assert.ok(element('#detail').innerHTML.includes('比賽分析'));
+ assert.ok(element('#detail').innerHTML.includes('戰術分析'));
  location.hash='#/match/fc-tokyo/kashima/2026-11-07/quotes';await settled();
  assert.equal(hash,route('quotes'));
  assert.ok(element('#detail').innerHTML.includes('主教練訪問'));

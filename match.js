@@ -1,13 +1,13 @@
 export const MATCH_PAGES = [
- {id:'info',label:'比賽相關資料',description:'天氣・球場・球證・故事線'},
- {id:'quotes',label:'兩隊球員／教練訪問',description:'教練優先・分類・最新在前'},
- {id:'comparison',label:'球隊成績比較',description:'球季・近五仗・未來五仗・對賽'},
- {id:'availability',label:'轉會／傷患／停賽',description:'人腳變動・累積黃牌'},
- {id:'analytics',label:'球隊統計分析',description:'基本・進階・死球・門將'},
- {id:'rotation',label:'球員體力負荷',description:'缺席主力・正選／後備・連續負荷'},
- {id:'players',label:'球員統計分析／資訊',description:'核心・每90分鐘・外援・青年'},
- {id:'preview',label:'比賽分析',description:'關鍵對位・觀察重點・情境調整'},
- {id:'logs',label:'聯賽榜／全季賽程',description:'完整戰績・勝和負・賽程'},
+ {id:'info',label:'場地、天氣、球証',description:'場地・天氣・球証・評述拍檔'},
+ {id:'availability',label:'故事綫, 人員變動',description:'故事線・開波講稿・轉會／傷患／停賽・倒戈・里程碑・有趣背景'},
+ {id:'rotation',label:'球員輪換、負荷',description:'缺席主力・正選／後備・連續負荷'},
+ {id:'comparison',label:'球隊近況',description:'球季・近五仗・未來五仗・對賽'},
+ {id:'logs',label:'排名榜 / 賽程',description:'完整戰績・勝和負・賽程'},
+ {id:'preview',label:'戰術分析',description:'關鍵對位・觀察重點・情境調整'},
+ {id:'quotes',label:'訪問/報導',description:'教練優先・分類・最新在前'},
+ {id:'analytics',label:'球隊Analytics',description:'基本・進階・死球・門將'},
+ {id:'players',label:'球員Analytics',description:'核心・每90分鐘・外援・青年'},
 ];
 export const CUP_PAGE = {id:'cup',label:'盃賽專區',description:'完整籤表・晉級路線・全部賽果'};
 export const matchPages = dossier => dossier?.cup_tournament || dossier?.competition === 'leaguecup' ? [...MATCH_PAGES,CUP_PAGE] : MATCH_PAGES;
@@ -167,7 +167,7 @@ function sides(ctx, fn, title) { return pair(ctx,...[ctx.home,ctx.away].map(club
 function quickRead(ctx) {
  const d=ctx.dossier,info=d?.match_info||{};
  const cue=d?.preview?.cues?.slice(0,3)||[];
- return `<details class="quick-read" open><summary>本場速讀 <small>核對 ${e(d?.as_of||'待核對')}</small></summary><div class="quick-read-grid"><div><strong>正式名單</strong><p>${info.lineups_as_of?e(info.lineups_as_of):'待官方公布'}</p></div><div><strong>球證組</strong><p>${info.officials?.status==='confirmed'?'已確認':'待官方公布'}</p></div>${[ctx.home,ctx.away].map(club=>{const t=d?.teams?.[club.team.slug]||{};return `<div><strong>${e(club.team.name_zh)}・人腳</strong><p>${t.lineup?.starting_changes_vs_previous_match!=null?e(t.lineup.starting_changes_vs_previous_match)+'名正選變動':'本場輪換待名單確認'}</p>${(t.injuries||[]).slice(0,1).map(x=>`<p>${e(x.text)}</p>`).join('')}</div>`;}).join('')}</div>${cue.length?claims(cue):'<p>故事重點見比賽資料；戰術觀察見比賽分析。</p>'}<div class="quick-links">${matchPages(d).map(p=>`<a href="${matchRoute(ctx.home.team.slug,ctx.away.team.slug,ctx.date,p.id)}">${e(p.label)}</a>`).join('')}</div></details>`;
+ return `<details class="quick-read" open><summary>本場速讀 <small>核對 ${e(d?.as_of||'待核對')}</small></summary><div class="quick-read-grid"><div><strong>正式名單</strong><p>${info.lineups_as_of?e(info.lineups_as_of):'待官方公布'}</p></div><div><strong>球證組</strong><p>${info.officials?.status==='confirmed'?'已確認':'待官方公布'}</p></div>${[ctx.home,ctx.away].map(club=>{const t=d?.teams?.[club.team.slug]||{};return `<div><strong>${e(club.team.name_zh)}・人腳</strong><p>${t.lineup?.starting_changes_vs_previous_match!=null?e(t.lineup.starting_changes_vs_previous_match)+'名正選變動':'本場輪換待名單確認'}</p>${(t.injuries||[]).slice(0,1).map(x=>`<p>${e(x.text)}</p>`).join('')}</div>`;}).join('')}</div>${cue.length?claims(cue):'<p>故事重點見02；戰術觀察見06。</p>'}<div class="quick-links">${matchPages(d).map(p=>`<a href="${matchRoute(ctx.home.team.slug,ctx.away.team.slug,ctx.date,p.id)}">${e(p.label)}</a>`).join('')}</div></details>`;
 }
 function commentaryTeam(ctx) {
  const c=ctx.dossier?.match_info?.commentary;
@@ -177,11 +177,11 @@ function commentaryTeam(ctx) {
 function openingBroadcast(ctx) {
  const b=ctx.dossier?.match_info?.opening_broadcast;
  if(!b?.paragraphs?.length)return '';
- return card(b.heading||'開波廣告',`<div id="opening-broadcast" class="opening-broadcast-copy" style="font-size:1.1em;line-height:1.8">${b.paragraphs.map(p=>`<p>${e(p)}</p>`).join('')}</div><p class="section-meta">${e(b.note||'')}</p><div class="source-list">${sources(b.sources)}</div>`);
+ return card('開波講稿',`<div id="opening-broadcast" class="opening-broadcast-copy" style="font-size:1.1em;line-height:1.8">${b.paragraphs.map(p=>`<p>${e(p)}</p>`).join('')}</div><p class="section-meta">${e(b.note||'')}</p><div class="source-list">${sources(b.sources)}</div>`);
 }
 function matchInfo(ctx) {
  const i=ctx.dossier?.match_info||{};
- return commentaryTeam(ctx)+card('比賽基本資料',`<div class="match-metrics">${[...(i.competition_zh?[['賽事',i.competition_zh]]:[]),['開球（香港時間）',i.kickoff_hkt],['球場',i.stadium],['資料最後核對',ctx.dossier?.research_sweep?.checked_at||ctx.dossier?.as_of]].map(([k,v])=>`<div><small>${k}</small><strong>${field(v)}</strong></div>`).join('')}</div>`)+card('天氣／溫度',i.weather?claim(i.weather):blank('比賽日預報及球場實測待核對'))+card('主場球場・容量／草地／尺寸',claims(i.stadium_facts))+officials(ctx)+card('球證執法傾向',claims(i.referee_tendencies))+card('特別活動／本場意義',claims(i.events))+card('客隊球迷旅程',claims(i.visitor_travel))+sides(ctx,t=>claims(t.milestones)+claims(t.storylines),'倒戈・里程碑・有趣背景')+card('本場故事線',claims(ctx.dossier?.storylines||ctx.dossier?.preview?.cues))+openingBroadcast(ctx);
+ return commentaryTeam(ctx)+card('比賽基本資料',`<div class="match-metrics">${[...(i.competition_zh?[['賽事',i.competition_zh]]:[]),['開球（香港時間）',i.kickoff_hkt],['球場',i.stadium],['資料最後核對',ctx.dossier?.research_sweep?.checked_at||ctx.dossier?.as_of]].map(([k,v])=>`<div><small>${k}</small><strong>${field(v)}</strong></div>`).join('')}</div>`)+card('天氣／溫度',i.weather?claim(i.weather):blank('比賽日預報及球場實測待核對'))+card('主場球場・容量／草地／尺寸',claims(i.stadium_facts))+officials(ctx)+card('球證執法傾向',claims(i.referee_tendencies));
 }
 function threeYellowPlayers(team) {
  return (team.yellow_risk||[]).filter(x=>
@@ -193,9 +193,12 @@ function registrationCoverage(ctx) {
  return sides(ctx,(t,c)=>{const a=t.registration_audit;if(!a)return '';return `<p>${e(a.summary)}</p><details><summary>完整登錄逐人核對・${e(a.players.length)}人</summary><div class="table-wrap"><table class="match-table"><thead><tr><th>號碼／姓名</th><th>登錄標示</th><th>卡片研究狀態</th></tr></thead><tbody>${a.players.map(r=>`<tr><td><a href="#/club/${e(c.team.slug)}/${r.number==null?'registration/'+e(r.official_id):'player/'+e(r.number)}">${r.number==null?'未編一隊背號':'#'+e(r.number)} ${e(r.name)}</a></td><td>${e(r.registration)}</td><td>${r.card_status==='existing'?'已有永久卡':'已核實身份；人物研究未完成'}</td></tr>`).join('')}</tbody></table></div><p>登錄並不等於本場入選或已確認本場盃賽資格。未編一隊背號者沿用日文官方姓名，中文名待確認。</p></details>`;},'完整註冊覆核・登錄與選拔分開');
 }
 function availability(ctx) {
+ const i=ctx.dossier?.match_info||{};
+ const stories=card('本場故事線',claims(ctx.dossier?.storylines||ctx.dossier?.preview?.cues))+openingBroadcast(ctx);
+ const background=sides(ctx,t=>claims(t.milestones)+claims(t.storylines),'倒戈・里程碑・有趣背景')+card('特別活動／本場意義',claims(i.events))+card('客隊球迷旅程',claims(i.visitor_travel));
  const cup=ctx.dossier?.competition==='leaguecup';
- return [['transfers','新加盟／離隊／借用'],['injuries','傷患及復出'],['suspensions','停賽報告'],['yellow_risk',cup?'聯賽盃紀律・獨立警告紀錄':'累積3黃・再領黃牌即停賽']].map(([key,title])=>sides(ctx,t=>key==='yellow_risk'?(cup?claims(t.discipline_notes):(threeYellowPlayers(t).length?claims(threeYellowPlayers(t)):blank('未有已核實的累積3黃名單'))):claims(t[key]),title)).join('')
- + ([ctx.home,ctx.away].some(c=>ctx.dossier?.teams?.[c.team.slug]?.international_duty?.length)?sides(ctx,t=>claims(t.international_duty),'國家隊徵召及退出・與傷患／輪休分開'): '');
+ return stories+[['transfers','新加盟／離隊／借用'],['injuries','傷患及復出'],['suspensions','停賽報告'],['yellow_risk',cup?'聯賽盃紀律・獨立警告紀錄':'累積3黃・再領黃牌即停賽']].map(([key,title])=>sides(ctx,t=>key==='yellow_risk'?(cup?claims(t.discipline_notes):(threeYellowPlayers(t).length?claims(threeYellowPlayers(t)):blank('未有已核實的累積3黃名單'))):claims(t[key]),title)).join('')
+ + ([ctx.home,ctx.away].some(c=>ctx.dossier?.teams?.[c.team.slug]?.international_duty?.length)?sides(ctx,t=>claims(t.international_duty),'國家隊徵召及退出・與傷患／輪休分開'): '')+background;
 }
 
 function matchRows(rows, date, upcoming=false) {
@@ -236,8 +239,8 @@ function workloadContext(t,date) {
 }
 function absentRegulars(t) {
  const a=t.workload_absences;
- if(!a || a.pending)return '<p>本場正式名單尚未公布，暫不能確定缺席常規主力或輪休者；傷情及停賽見04。</p>';
- return `<p class="section-meta">${e(a.criteria)}</p>`+card('已確認休息／輪換',a.confirmed_rest?.length?claims(a.confirmed_rest):'<p>未有可靠來源確認休息安排。</p>')+card('未入選常規正選・原因未公布',a.unexplained?.length?claims(a.unexplained):'<p>未有符合條件的未解釋缺席常規正選。</p>')+'<p class="section-meta">傷患、停賽及其他已確認原因另列04；未公布原因者不標作輪休。</p>';
+ if(!a || a.pending)return '<p>本場正式名單尚未公布，暫不能確定缺席常規主力或輪休者；傷情及停賽見02。</p>';
+ return `<p class="section-meta">${e(a.criteria)}</p>`+card('已確認休息／輪換',a.confirmed_rest?.length?claims(a.confirmed_rest):'<p>未有可靠來源確認休息安排。</p>')+card('未入選常規正選・原因未公布',a.unexplained?.length?claims(a.unexplained):'<p>未有符合條件的未解釋缺席常規正選。</p>')+'<p class="section-meta">傷患、停賽及其他已確認原因另列02；未公布原因者不標作輪休。</p>';
 }
 function recentWorkloadRows(t) {
  return (t.workload?.minutes||[]).map(r=>({...r,name:r.name||''})).sort((a,b)=>a.minutes-b.minutes||a.prior_minutes-b.prior_minutes||Number(a.number)-Number(b.number));

@@ -31,8 +31,8 @@ test('Nov25 evening refresh reconciles current matches, Harada ban, independent 
  for(const slug of [d.home,d.away])for(const r of d.teams[slug].registration_audit.players){assert.equal(r.selected_for_match,[...d.teams[slug].lineup.starters,...d.teams[slug].lineup.bench].some(p=>p.number===r.number));assert.ok((slug==='kashiwa'?home:away).players.some(p=>p.number===r.number));}
  assert.equal(home.players.find(p=>p.number==='23').weight,72);assert.equal(away.players.find(p=>p.number==='48').verification_status,'research_incomplete');
 });
-test('Nov28 opening copy is the last info section and preserves the opening section after official selection',()=>{
- const h=renderMatchPage({home,away,dossier:d,date:d.date,page:'info'}),i=h.lastIndexOf('<h3>開波廣告</h3>');assert.ok(i>0);assert.ok(h.includes('font-size:1.1em'));assert.ok(!h.slice(i+18).includes('<h3>'));assert.ok(h.includes('八十九分鐘'));assert.ok(h.includes('正式名單'));assert.equal(d.match_info.opening_broadcast.heading,'開波廣告');
+test('Nov28 opening copy belongs to section 02 and preserves its original content',()=>{
+ const info=renderMatchPage({home,away,dossier:d,date:d.date,page:'info'}),h=renderMatchPage({home,away,dossier:d,date:d.date,page:'availability'});assert.ok(!info.includes('id="opening-broadcast"'));assert.ok(h.includes('<h3>開波講稿</h3>'));assert.ok(h.includes('font-size:1.1em'));assert.ok(h.includes('八十九分鐘'));assert.ok(h.includes('正式名單'));assert.equal(d.match_info.opening_broadcast.heading,'開波廣告');
 });
 
 

@@ -7,7 +7,7 @@ const d=read('data/matches/2026-11-07-fc-tokyo-kashima.json');
 const home=read('data/clubs/fc-tokyo.json'),away=read('data/clubs/kashima.json');
 const render=dossier=>renderMatchPage({home,away,dossier,date:d.date,page:'rotation'});
 test('workload view separates missing regulars, sorted current squads and consecutive workload',()=>{
- assert.equal(MATCH_PAGES.find(p=>p.id==='rotation').label,'球員體力負荷');
+ assert.equal(MATCH_PAGES.find(p=>p.id==='rotation').label,'球員輪換、負荷');
  const h=render(d);
  assert.ok(h.indexOf('未入選常規主力')<h.indexOf('今日正選11人'));
  const starters=h.slice(h.indexOf('今日正選11人'),h.indexOf('今日後備'));

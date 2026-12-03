@@ -4,7 +4,7 @@ const home=read('data/clubs/kashima.json'),away=read('data/clubs/cerezo-osaka.js
 const d=read('data/matches/2026-10-31-kashima-cerezo-osaka.json');
 const render=(page,data=d)=>renderMatchPage({home,away,date:d.date,dossier:data,page});
 test('nine sections match commentary order and first opening is information',()=>{
- assert.deepEqual(MATCH_PAGES.map(p=>p.id),['info','quotes','comparison','availability','analytics','rotation','players','preview','logs']);assert.equal(parseMatchRoute(matchRoute(d.home,d.away,d.date)).page,'info');
+ assert.deepEqual(MATCH_PAGES.map(p=>p.id),['info','availability','rotation','comparison','logs','preview','quotes','analytics','players']);assert.deepEqual(MATCH_PAGES.map(p=>p.label),['場地、天氣、球証','故事綫, 人員變動','球員輪換、負荷','球隊近況','排名榜 / 賽程','戰術分析','訪問/報導','球隊Analytics','球員Analytics']);assert.equal(parseMatchRoute(matchRoute(d.home,d.away,d.date)).page,'info');
  for(const p of MATCH_PAGES){const h=render(p.id);assert.equal(h.includes('本場速讀'),p.id==='info');assert.ok(h.includes(p.label));assert.ok(!h.includes('undefined'));}
 });
 test('interviews have independent columns, coaches first, dated sources without links',()=>{

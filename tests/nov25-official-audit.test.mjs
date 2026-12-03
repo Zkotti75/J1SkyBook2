@@ -29,7 +29,7 @@ test('Ueda card total uses nine primary J1 sheets and excludes other seasons and
  assert.equal(r.games.reduce((n,g)=>n+g.yellow,0),24);assert.equal(r.games.reduce((n,g)=>n+g.red,0),1);
  assert.equal(r.yellow_per_match,2.67);assert.ok(r.games.every(g=>g.url.startsWith('https://data.j-league.or.jp/SFMS02/')));
  const html=renderMatchPage({home,away,date:d.date,dossier:d,page:'info'});
- assert.ok(html.includes('24次球員警告'));assert.ok(html.includes('40人相符'));
+ assert.ok(html.includes('24次球員警告'));assert.ok(renderMatchPage({home,away,date:d.date,dossier:d,page:'availability'}).includes('40人相符'));
 });
 test('Santana current identity source and separated league seasons replace stale source and totals',()=>{
  const p=home.players.find(p=>p.number==='9');assert.ok(!JSON.stringify(p).includes('/1631299/'));

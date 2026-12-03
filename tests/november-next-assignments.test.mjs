@@ -30,12 +30,12 @@ assert.ok(p.national_team_detail.includes('日本U15'));assert.ok(p.milestones.s
 assert.equal(d.standings.rows.find(r=>r.slug==='kashiwa').played,15);assert.equal(d.standings.rows.find(r=>r.slug==='kashiwa').goal_difference,10);
 });
 
-test('November 21 opening broadcast is the final Info section with larger read-aloud text',()=>{
+test('November 21 opening script follows the storylines in section 02 with larger read-aloud text',()=>{
  const d=read('data/matches/2026-11-21-hiroshima-yokohama-fm.json');
- const h=renderMatchPage({home:read('data/clubs/hiroshima.json'),away:read('data/clubs/yokohama-fm.json'),dossier:d,date:d.date,page:'info'});
+ const h=renderMatchPage({home:read('data/clubs/hiroshima.json'),away:read('data/clubs/yokohama-fm.json'),dossier:d,date:d.date,page:'availability'});
  assert.equal(d.match_info.opening_broadcast.paragraphs.length,5);
- assert.ok(h.lastIndexOf('<h3>開波廣告</h3>')>h.lastIndexOf('<h3>本場故事線</h3>'));
- assert.ok(!h.slice(h.lastIndexOf('<h3>開波廣告</h3>')+18).includes('<h3>'));
+ assert.ok(h.lastIndexOf('<h3>開波講稿</h3>')>h.lastIndexOf('<h3>本場故事線</h3>'));
+ assert.ok(h.indexOf('<h3>開波講稿</h3>')<h.indexOf('新加盟／離隊／借用'));
  assert.ok(h.includes('font-size:1.1em'));assert.ok(h.includes('四十九次機會'));assert.ok(h.includes('中野就斗啱啱隨日本隊海外遠征'));
  const other=read('data/matches/2026-11-25-nagasaki-kawasaki.json');assert.equal(other.match_info.opening_broadcast,undefined);
 });
