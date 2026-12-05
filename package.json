@@ -15,9 +15,11 @@
     "research:handoff": "node scripts/research-queue.mjs handoff",
     "validate": "node scripts/validate-data.mjs",
     "validate:strict": "node scripts/validate-data.mjs --strict",
-    "test": "npm run validate && npm run test:match",
+    "test": "npm run validate && npm run test:match && npm run match:readiness",
     "match:prep": "node scripts/match-prep.mjs",
-    "test:match": "node --test tests/*.test.mjs"
+    "test:match": "node --test tests/*.test.mjs",
+    "match:readiness": "node scripts/match-readiness.mjs",
+    "match:ready": "node scripts/match-readiness.mjs --final"
   },
   "engines": {
     "node": ">=20"

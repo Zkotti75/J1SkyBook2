@@ -1,3 +1,17 @@
+# Current final pre-air standard — 2026-12-05
+
+The older dated notes below are historical snapshots. The user’s current nine-section order is: `info`, `availability`, `rotation`, `comparison`, `logs`, `preview`, `quotes`, `analytics`, `players`; optional `cup` is retained. Do not restore older ordering or move the user’s current opening script placement.
+
+1. Verify the fixture, broadcast/kickoff distinction, official starters/full bench, selected identities and real card links. Registration, selection, actual appearance and full biography verification remain separate.
+2. Verify the six official appointments. Independently, once the referee is named, research historical yellows, second yellows/dismissals, direct reds and awarded penalties. Store `match_info.referee_statistics`: `referee_name_ja`, `competition`, `as_of`, `complete_match_sample`, `yellow_card_events`, `dismissals`, `counting_note`, dated `sources`, and a sourced penalty value/role or explicit `penalties:{value:null,status:not_publicly_available,reason,searched_sources}`. Current secondary totals use `penalties_awarded_secondary` and `penalties_source_role`. Do not mix spring/regular season, cups, staff cards, shootouts or partial referee assignments. A complete-match sample may exclude a transparently identified mid-match handover; never call it the full season without checking.
+3. Manually open all nine sections at the real user entry point. Check current officials/weather, availability, first-team plus U21 workload, form/fixtures, complete same-cutoff standings, tactics, dated interviews, distinct team analytics and player links/labels. Source/read cutoff and facts versus analysis must be clear. Fill supported facts; omit nonessential empty templates. Concrete limitations (e.g. 球會未有公布本場缺席原因) and honest research-incomplete labels stay visible. A test pass is not proof that a source supports a claim.
+4. Record `preair_readiness:{stage:final,checked_at,sections:[{id,reviewed:true,note}],live_entry_url,live_checked_at,live_verified_commit,source_limits}` after actual source/live review. Run `npm run match:ready -- --file=data/matches/<file>.json` then `npm test`; the existing Pages npm-test job enforces marked-final dossiers. Historical audit uses `npm run match:readiness -- --audit-all --json` and never rewrites archives. See `docs/MATCH_PREAIR_AUDIT_20261205.md` for the initial named backlog.
+5. Publish non-force against freshly fetched main, confirm the production Pages job, compare live JSON and verify the actual rendered pages. Record which release was observed. A later data or renderer edit requires another final review; do not merely copy the old review timestamp.
+
+`presentation.omit_empty_research` is an opt-in renderer setting for genuinely empty optional frames. It does not remove source limitations, missing-card warnings, unknown research values or biography labels. Unmarked historical dossiers retain their existing presentation.
+
+---
+
 # 比賽資料介面
 
 網站名稱：**TVB 體育組天書系列 / 日職 J1 天書 2026/27**。
@@ -157,3 +171,5 @@ J.League與廣島官方互核：町田11正選＋8後備（兩名後備門將）
 ### 無一隊背號的正式登錄（2026-11-12）
 
 完整登錄核對不能只比較有背號的 `players`。球會資料的 `registered_youth` 保存官方已列入登錄表、但未編一隊背號的二種球員；`number` 必須為 null，以 `official_player_id` 建立 `/registration/<id>` 永久路由，不能把青年賽背號當一隊背號。身份核實不代表完整人物研究完成；尚欠獨立人物來源、個人戰術等項目時保留 `research_incomplete` 及具名缺口。比賽頁07顯示完整登錄清單及卡片研究狀態，並與當場選拔分開；逐場覆核快照保存在 `data/registration-audits/`。登錄資料卡不能計入既有完整球員研究批次的完成數。
+
+The final review record also stores `reviewed_content_sha256` (dossier excluding `preair_readiness`) and `reviewed_renderer_sha256` (`match.js`). Read the values with `node scripts/match-readiness.mjs --file=data/matches/<file>.json --fingerprint` only after completing the manual review. These hashes do not verify facts; they invalidate stale completion records after an edit. Never refresh a fingerprint merely to make the gate green.

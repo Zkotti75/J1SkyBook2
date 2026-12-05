@@ -36,3 +36,13 @@ The progress index is normally read-only. Each club has its own mutable progress
 - Player status tags, portraits and residual coverage gaps are later scheduled stages.
 - On changing the standard, run completed-batch validation again, log named remediation for failures, and retain the separate status-tag stage. A passing structural gate still needs editorial source review.
 - The 2026-09-27 youth-range change applies retrospectively. `docs/YOUTH_RANGE_REMEDIATION.md` lists affected previously verified cards by club and batch; club chats own their JSON/progress edits. Keep these previously completed batches under review until their compressed rows pass validation. Do not merge professional or mixed registration rows.
+
+## Mandatory final pre-air workflow (2026-12-05)
+
+User authorization separates official appointment verification from historical referee card/penalty research. Identify the referee as early as official sources permit; then research history with competition, cutoff, sample, counting convention and direct sources. A not-yet-started match is no reason to delay those already historical figures. Explain partial samples and genuine source restrictions rather than manufacturing completeness.
+
+Before a final match release: fetch current main, preserve other work, inspect the nine current sections through the user entry point, validate selected-player links and dated sources, resolve stale pending/TBD templates, and retain meaningful unknowns. Save the per-section human review and source limits in `preair_readiness`; run `npm run match:ready -- --file=data/matches/<file>.json` and `npm test`; publish conflict-safely, verify Pages and actual live content. Future preparation dossiers may remain non-final; do not use that distinction to avoid the mandatory final review before air.
+
+`npm test` now runs the readiness gate for every explicitly final dossier. `npm run match:readiness -- --audit-all [--json]` audits archives without editing or pretending they meet the new schema. Historical findings and named remediation: `docs/MATCH_PREAIR_AUDIT_20261205.md`. Club queues and biography standards are unaffected; no batch status is changed by this audit. The workflow implementation lives in the separate `workflow/20261205-preair-gate` worktree/branch after the Dec 5 live match release.
+
+The final review record also stores `reviewed_content_sha256` (dossier excluding `preair_readiness`) and `reviewed_renderer_sha256` (`match.js`). Read the values with `node scripts/match-readiness.mjs --file=data/matches/<file>.json --fingerprint` only after completing the manual review. These hashes do not verify facts; they invalidate stale completion records after an edit. Never refresh a fingerprint merely to make the gate green.

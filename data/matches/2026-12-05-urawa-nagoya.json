@@ -282,7 +282,10 @@
           "url": "https://fortwelve.jp/shushin/takafumi-mikuriya/",
           "accessed_at": "2026-12-05"
         }
-      ]
+      ],
+      "referee_name_ja": "御厨 貴文",
+      "counting_note": "球員黃牌事件包括第2黃；3次被逐分為2直接紅牌及1兩黃一紅。只計6場完整主吹常規J1，10月31日45+1分鐘交接另列。",
+      "penalties_source_role": "FOR TWELVE／Transfermarkt透明次級統計；判給12碼，不含互射12碼；6場樣本。"
     }
   },
   "teams": {
@@ -1205,7 +1208,15 @@
             ]
           }
         ],
-        "starting_changes_vs_previous_match": 5
+        "starting_changes_vs_previous_match": 5,
+        "sources": [
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          }
+        ]
       },
       "workload_absences": {
         "pending": false,
@@ -3873,7 +3884,15 @@
             ]
           }
         ],
-        "starting_changes_vs_previous_match": 4
+        "starting_changes_vs_previous_match": 4,
+        "sources": [
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          }
+        ]
       },
       "workload_absences": {
         "pending": false,
@@ -7823,5 +7842,67 @@
         ]
       }
     }
-  ]
+  ],
+  "preair_readiness": {
+    "stage": "final",
+    "checked_at": "2026-12-05T03:35:05Z",
+    "live_checked_at": "2026-12-05T03:35:05Z",
+    "live_entry_url": "https://skybook.zkotti.com/#/match/urawa/nagoya/2026-12-05/info",
+    "live_verified_commit": "06a28d733f4d37df05fe805bddeb83143ffff6c0",
+    "sections": [
+      {
+        "id": "info",
+        "reviewed": true,
+        "note": "實頁確認六名球證；歷史判罰6場樣本與10月31日交接分列；天氣為有時間截點預報。"
+      },
+      {
+        "id": "availability",
+        "reviewed": true,
+        "note": "藤井傷情公告、最新停賽、保沙聯賽三黃與盃賽分列；開波講稿位置／字體保留。"
+      },
+      {
+        "id": "rotation",
+        "reviewed": true,
+        "note": "40人選拔／卡連結、兩場J1各990分鐘及U21額外負荷；未公布缺席原因具體列出。"
+      },
+      {
+        "id": "comparison",
+        "reviewed": true,
+        "note": "最近五場／未來五場及主客場戰績；浦和聯賽盃四強對手按官方修正。"
+      },
+      {
+        "id": "logs",
+        "reviewed": true,
+        "note": "完整20隊同截點榜、全季38輪及已知盃賽；保留各項數據截點。"
+      },
+      {
+        "id": "preview",
+        "reviewed": true,
+        "note": "按正式人腳及有來源數據寫觀察問題；事實與天書分析分開。"
+      },
+      {
+        "id": "quotes",
+        "reviewed": true,
+        "note": "兩隊主教練／球員公開訪問；原日不詳者標核對日，沒有推定付費全文。"
+      },
+      {
+        "id": "analytics",
+        "reviewed": true,
+        "note": "兩隊獨立Football LAB 11月30日17場樣本，xG／xGA／射門／轉化／死球／CBP口徑明示。"
+      },
+      {
+        "id": "players",
+        "reviewed": true,
+        "note": "本場焦點與永久卡連結正常；完整登錄、未編號及未完人物研究標籤保留。"
+      }
+    ],
+    "source_limits": [
+      "和泉龍司、甲田英將及片山瑛一今日未入20人，球會未有公布本場原因；藤井復出日期亦未公布。",
+      "球證12碼採FOR TWELVE／Transfermarkt的6場樣本，官方SFMS02沒有判給12碼總欄；10月31日中途換球證另列，不混作全場。",
+      "操練負荷並非公開逐人數據；天氣為預報。7張既有身份卡的人物研究仍未完成，不改驗證狀態。"
+    ],
+    "scope_note": "人工逐節來源／內容檢查及實頁驗證；結構驗證不是重新認證永久球員傳記。",
+    "reviewed_content_sha256": "3f614e7011470e587f20bc19e8d5350aeebfc2c10eb865e4f1e05015e6fc8043",
+    "reviewed_renderer_sha256": "06f44d9108fb1c6451788f0fcdda3c0fc8bcc4c63400b1b3c6808bec508bff33"
+  }
 }
