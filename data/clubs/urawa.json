@@ -1021,7 +1021,7 @@
       ],
       "quirky_trivia": "小學三年級才開始踢足球；一次練習賽正選門將缺席，教練臨時指派他把關，成為其門將生涯起點。高中加入大分U-18後，因訓練場距離家鄉宇佐甚遠，轉到大分市讀書並開始宿舍生活。",
       "legacy_id": "jleague_urawa_1",
-      "official_player_id": null,
+      "official_player_id": "400563",
       "team_slug": "urawa",
       "name_ja": "西川 周作",
       "birthplace": "大分縣宇佐市",
@@ -1628,6 +1628,16 @@
           "label": "日本語Wikipedia（生涯、獎項及紀錄）",
           "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B7%9D%E5%91%A8%E4%BD%9C",
           "accessed_at": "2026-09-13"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -1653,10 +1663,25 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 6,
+          "team": "浦和紅鑽",
+          "appearances": 16,
           "goals": 0,
-          "as_of": "2026-09-13",
-          "source": "https://www.urawa-reds.co.jp/topteam/detail/?id=540"
+          "starts": 16,
+          "minutes": 1440,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
       ],
       "trivia": [
@@ -1678,7 +1703,29 @@
             "published_at": null
           }
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-08-21",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 183,
+          "weight": 81
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_2",
@@ -2098,6 +2145,16 @@
         {
           "label": "REDS Denki訪問（育成及領袖背景）",
           "url": "https://magazine.reds-denki.com/111.html"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -2132,8 +2189,53 @@
           "minutes": 540,
           "as_of": "2026-09-14",
           "source": "https://www.urawa-reds.co.jp/topteam/detail/?id=541"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 14,
+          "goals": 0,
+          "starts": 14,
+          "minutes": 1248,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 171,
+          "weight": 70
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_3",
@@ -2198,7 +2300,7 @@
       ],
       "quirky_trivia": "在龍多諾波利斯郊外牧場長大，13歲離開父母與姊姊同住後才開始正式受訓，15歲首度加入球會Rondonópolis EC。兒時亦喜歡滑板；家人至今仍經常聯絡，他把浦和首戰球衣寄回巴西給家人收藏。",
       "legacy_id": "jleague_urawa_3",
-      "official_player_id": null,
+      "official_player_id": "1651281",
       "team_slug": "urawa",
       "name_ja": "ダニーロ ボザ",
       "birthplace": "巴西馬托格羅索州龍多諾波利斯",
@@ -2586,6 +2688,16 @@
         {
           "label": "REDS Denki訪問（巴西育成背景）",
           "url": "https://magazine.reds-denki.com/99.html"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -2618,8 +2730,53 @@
           "minutes": 540,
           "as_of": "2026-09-14",
           "source": "https://www.urawa-reds.co.jp/topteam/detail/?id=542"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 15,
+          "goals": 0,
+          "starts": 14,
+          "minutes": 1206,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 184,
+          "weight": 72
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_5",
@@ -2696,7 +2853,7 @@
       ],
       "quirky_trivia": "小二由游泳轉踢足球，小四加入柏太陽王A.A.長生；中學每天放學後乘約50分鐘電車往蘇我訓練，回家常已是晚上10至11時。未獲千葉U-18升格的挫折成為他追求職業的動力。兩名兄弟也曾在柏太陽王系統踢球；休季仍會與父母到銚子釣魚。",
       "legacy_id": "jleague_urawa_5",
-      "official_player_id": null,
+      "official_player_id": "1636965",
       "team_slug": "urawa",
       "name_ja": "根本 健太",
       "birthplace": "千葉縣八街市",
@@ -3020,6 +3177,16 @@
         {
           "label": "REDS Denki訪問（少年及青訓背景）",
           "url": "https://magazine.reds-denki.com/105.html"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -3052,8 +3219,53 @@
           "minutes": 270,
           "as_of": "2026-09-14",
           "source": "https://www.urawa-reds.co.jp/topteam/detail/?id=543"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 12,
+          "goals": 2,
+          "starts": 12,
+          "minutes": 1080,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 184,
+          "weight": 81
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_6",
@@ -3714,6 +3926,16 @@
         {
           "label": "4years.專訪（中學、高校及大學背景）",
           "url": "https://4years.asahi.com/article/14679051"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -3749,8 +3971,53 @@
           "minutes": 16,
           "as_of": "2026-09-11",
           "source": "https://www.jleague.jp/player/1503720/"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 6,
+          "goals": 0,
+          "starts": 4,
+          "minutes": 344,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 178,
+          "weight": 72
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_7",
@@ -4229,6 +4496,16 @@
         {
           "label": "日本大學專訪（高校、大學及旅歐背景）",
           "url": "https://www.nihon-u.ac.jp/sports/graduate/546/"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -4264,8 +4541,53 @@
           "minutes": 526,
           "as_of": "2026-09-11",
           "source": "https://www.jleague.jp/player/1624851/"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 16,
+          "goals": 4,
+          "starts": 16,
+          "minutes": 1401,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 178,
+          "weight": 75
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_8",
@@ -5003,6 +5325,16 @@
         {
           "label": "橫濱水手官方轉會公告（完整日本生涯紀錄）",
           "url": "https://www.f-marinos.com/news/team/8053"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -5038,8 +5370,53 @@
           "minutes": 3,
           "as_of": "2026-09-11",
           "source": "https://www.jleague.jp/player/700805/"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 2,
+          "goals": 0,
+          "starts": 1,
+          "minutes": 75,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 177,
+          "weight": 72
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_10",
@@ -5491,8 +5868,14 @@
           "url": "https://magazine.reds-denki.com/101.html"
         },
         {
-          "label": "Football LAB（2026/27進階數據）",
-          "url": "https://www.football-lab.jp/uraw"
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -5528,6 +5911,29 @@
           "minutes": 299,
           "as_of": "2026-09-11",
           "source": "https://www.jleague.jp/player/1627458/"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 16,
+          "goals": 5,
+          "starts": 15,
+          "minutes": 1184,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
       ],
       "trivia": [
@@ -5540,7 +5946,29 @@
             "published_at": null
           }
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 175,
+          "weight": 74
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_11",
@@ -5950,6 +6378,16 @@
         {
           "label": "REDS Denki訪問（成長及在日生活）",
           "url": "https://magazine.reds-denki.com/106.html"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -5985,8 +6423,53 @@
           "minutes": 0,
           "as_of": "2026-09-11",
           "source": "https://www.jleague.jp/player/1645913/"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 5,
+          "goals": 0,
+          "starts": 3,
+          "minutes": 241,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 187,
+          "weight": 79
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_12",
@@ -6517,6 +7000,16 @@
         {
           "label": "川崎前鋒專訪（少年及大學育成背景）",
           "url": "https://www.frontale.co.jp/f_spot/pickup/2023/04.html"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -6554,8 +7047,53 @@
           "minutes": 210,
           "as_of": "2026-09-11",
           "source": "https://www.jleague.jp/player/1627548/"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 15,
+          "goals": 0,
+          "starts": 11,
+          "minutes": 982,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
         }
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 175,
+          "weight": 71
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_13",
@@ -6610,7 +7148,7 @@
       ],
       "quirky_trivia": "2026百年構想聯賽獲委任為隊長。",
       "legacy_id": "jleague_urawa_13",
-      "official_player_id": null,
+      "official_player_id": "1500294",
       "team_slug": "urawa",
       "name_ja": "渡邊 凌磨",
       "birthplace": "埼玉縣",
@@ -6635,6 +7173,22 @@
           ]
         },
         {
+          "season": "2018",
+          "team": "アルビレックス新潟",
+          "competition": "J2",
+          "appearances": 5,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2019",
           "team": "新潟天鵝",
           "competition": "J2",
@@ -6650,6 +7204,22 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2019",
+          "team": "アルビレックス新潟",
+          "competition": "J2",
+          "appearances": 23,
+          "goals": 4,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         },
         {
           "season": "2020",
@@ -6669,6 +7239,22 @@
           ]
         },
         {
+          "season": "2020",
+          "team": "モンテディオ山形",
+          "competition": "J2",
+          "appearances": 39,
+          "goals": 7,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2021",
           "team": "FC東京",
           "competition": "J1",
@@ -6684,6 +7270,22 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2021",
+          "team": "ＦＣ東京",
+          "competition": "J1",
+          "appearances": 17,
+          "goals": 2,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         },
         {
           "season": "2022",
@@ -6703,6 +7305,22 @@
           ]
         },
         {
+          "season": "2022",
+          "team": "ＦＣ東京",
+          "competition": "J1",
+          "appearances": 30,
+          "goals": 6,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2023",
           "team": "FC東京",
           "competition": "J1",
@@ -6720,6 +7338,22 @@
           ]
         },
         {
+          "season": "2023",
+          "team": "ＦＣ東京",
+          "competition": "J1",
+          "appearances": 29,
+          "goals": 4,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2024",
           "team": "浦和紅鑽",
           "competition": "J1",
@@ -6733,6 +7367,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=548",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -6750,6 +7389,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=548",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -6769,6 +7413,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "浦和紅鑽",
+          "competition": "J1",
+          "appearances": 12,
+          "goals": 3,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "浦和紅鑽",
+          "competition": "J1百年構想聯賽",
+          "appearances": 19,
+          "goals": 3,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1500294/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -6776,11 +7452,73 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=548",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1500294/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 176,
+          "weight": 72
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 12,
+          "goals": 3,
+          "starts": 9,
+          "minutes": 760,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_15",
@@ -6836,7 +7574,7 @@
       ],
       "quirky_trivia": "三年半外借後回到母會。",
       "legacy_id": "jleague_urawa_15",
-      "official_player_id": null,
+      "official_player_id": "1632431",
       "team_slug": "urawa",
       "name_ja": "工藤 孝太",
       "birthplace": "和歌山縣",
@@ -6847,8 +7585,8 @@
           "season": "2021",
           "team": "浦和紅鑽",
           "competition": "J1",
-          "appearances": 0,
-          "goals": 0,
+          "appearances": null,
+          "goals": null,
           "status": "二種註冊",
           "notes": "聯賽盃1場。",
           "verification_status": "verified",
@@ -6857,6 +7595,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=549",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1632431/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -6864,8 +7607,8 @@
           "season": "2022",
           "team": "浦和紅鑽",
           "competition": "J1",
-          "appearances": 0,
-          "goals": 0,
+          "appearances": null,
+          "goals": null,
           "status": "",
           "notes": "ACL另1場。",
           "verification_status": "verified",
@@ -6874,6 +7617,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=549",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1632431/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -6895,6 +7643,22 @@
           ]
         },
         {
+          "season": "2023",
+          "team": "藤枝ＭＹＦＣ",
+          "competition": "J2",
+          "appearances": 6,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1632431/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2024",
           "team": "北九州向日葵",
           "competition": "J3",
@@ -6912,6 +7676,22 @@
           ]
         },
         {
+          "season": "2024",
+          "team": "ギラヴァンツ北九州",
+          "competition": "J3",
+          "appearances": 36,
+          "goals": 2,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1632431/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2025",
           "team": "岡山綠雉",
           "competition": "J1",
@@ -6925,6 +7705,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=549",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1632431/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -6944,6 +7729,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "岡山綠雉",
+          "competition": "J1",
+          "appearances": 8,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1632431/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "岡山綠雉",
+          "competition": "J1百年構想聯賽",
+          "appearances": 8,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1632431/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -6956,13 +7773,75 @@
           "label": "浦和回歸公告",
           "url": "https://www.urawa-reds.co.jp/topteamtopics/242725/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1632431/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
       "registration_tags": [
         "HG"
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 180,
+          "weight": 77
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 8,
+          "goals": 0,
+          "starts": 5,
+          "minutes": 539,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_17",
@@ -7018,7 +7897,7 @@
       ],
       "quirky_trivia": "2025年末接受左肩反覆性脫臼手術後復出。",
       "legacy_id": "jleague_urawa_17",
-      "official_player_id": null,
+      "official_player_id": "1639183",
       "team_slug": "urawa",
       "name_ja": "小森 飛絢",
       "birthplace": "富山縣",
@@ -7039,6 +7918,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=550",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1639183/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7056,6 +7940,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=550",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1639183/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7073,6 +7962,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=550",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1639183/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7107,6 +8001,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=550",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1639183/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7126,6 +8025,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "浦和紅鑽",
+          "competition": "J1",
+          "appearances": 15,
+          "goals": 1,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1639183/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "浦和紅鑽",
+          "competition": "J1百年構想聯賽",
+          "appearances": 9,
+          "goals": 3,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1639183/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -7133,11 +8064,73 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=550",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1639183/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 178,
+          "weight": 74
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 15,
+          "goals": 1,
+          "starts": 8,
+          "minutes": 778,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_18",
@@ -7190,7 +8183,7 @@
       ],
       "quirky_trivia": "170厘米身高但以韌性和機動性見長。",
       "legacy_id": "jleague_urawa_18",
-      "official_player_id": null,
+      "official_player_id": "1635337",
       "team_slug": "urawa",
       "name_ja": "林 幸多郎",
       "birthplace": "佐賀縣",
@@ -7215,6 +8208,22 @@
           ]
         },
         {
+          "season": "2023",
+          "team": "横浜ＦＣ",
+          "competition": "J1",
+          "appearances": 29,
+          "goals": 2,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1635337/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2024",
           "team": "町田澤維亞",
           "competition": "J1",
@@ -7230,6 +8239,22 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2024",
+          "team": "ＦＣ町田ゼルビア",
+          "competition": "J1",
+          "appearances": 34,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1635337/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         },
         {
           "season": "2025",
@@ -7249,6 +8274,22 @@
           ]
         },
         {
+          "season": "2025",
+          "team": "ＦＣ町田ゼルビア",
+          "competition": "J1",
+          "appearances": 33,
+          "goals": 4,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1635337/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2026",
           "team": "町田澤維亞",
           "competition": "J1百年構想聯賽",
@@ -7264,6 +8305,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "ＦＣ町田ゼルビア",
+          "competition": "J1",
+          "appearances": 16,
+          "goals": 1,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1635337/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "ＦＣ町田ゼルビア",
+          "competition": "J1百年構想聯賽",
+          "appearances": 18,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1635337/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -7271,11 +8344,73 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=551",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1635337/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 170,
+          "weight": 70
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 16,
+          "goals": 1,
+          "starts": 12,
+          "minutes": 1031,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_23",
@@ -7329,7 +8464,7 @@
       ],
       "quirky_trivia": "以左腳build-up及守備範圍見長。",
       "legacy_id": "jleague_urawa_23",
-      "official_player_id": null,
+      "official_player_id": "1609243",
       "team_slug": "urawa",
       "name_ja": "福井 光輝",
       "birthplace": "神奈川縣",
@@ -7512,11 +8647,68 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=553",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 184,
+          "weight": 78
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 1,
+          "goals": 0,
+          "starts": 1,
+          "minutes": 90,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_25",
@@ -7560,7 +8752,7 @@
       ],
       "quirky_trivia": "埼玉縣出身，浦和學院畢業後經流通經濟大學回到家鄉職業球會。",
       "legacy_id": "jleague_urawa_25",
-      "official_player_id": null,
+      "official_player_id": "1633165",
       "team_slug": "urawa",
       "name_ja": "安居 海渡",
       "birthplace": "埼玉縣",
@@ -7581,6 +8773,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=554",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1633165/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7598,6 +8795,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=554",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1633165/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7615,6 +8817,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=554",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1633165/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7632,6 +8839,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=554",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1633165/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7651,6 +8863,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "浦和紅鑽",
+          "competition": "J1",
+          "appearances": 14,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1633165/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "浦和紅鑽",
+          "competition": "J1百年構想聯賽",
+          "appearances": 18,
+          "goals": 2,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1633165/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -7658,11 +8902,73 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=554",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1633165/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 174,
+          "weight": 69
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 14,
+          "goals": 0,
+          "starts": 11,
+          "minutes": 889,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_28",
@@ -7709,7 +9015,7 @@
       ],
       "quirky_trivia": "曾踢前腰與防守中場，並非自小固定踢中堅。",
       "legacy_id": "jleague_urawa_28",
-      "official_player_id": null,
+      "official_player_id": "1651661",
       "team_slug": "urawa",
       "name_ja": "田中 義峯",
       "birthplace": "福岡縣",
@@ -7720,8 +9026,8 @@
           "season": "2025",
           "team": "浦和紅鑽",
           "competition": "J1",
-          "appearances": 0,
-          "goals": 0,
+          "appearances": null,
+          "goals": null,
           "status": "二種註冊",
           "notes": "",
           "verification_status": "verified",
@@ -7730,6 +9036,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=556",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1651661/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7761,6 +9072,21 @@
           "label": "職業合約公告",
           "url": "https://www.urawa-reds.co.jp/topteamtopics/235380/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1651661/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -7768,7 +9094,54 @@
       "registration_tags": [
         "二種註冊",
         "U21"
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 186,
+          "weight": 85
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_29",
@@ -7828,7 +9201,7 @@
       ],
       "quirky_trivia": "本人談及外借期時坦言過程並不順利，但認為足球及做人兩方面都有明顯成長。",
       "legacy_id": "jleague_urawa_29",
-      "official_player_id": null,
+      "official_player_id": "1640478",
       "team_slug": "urawa",
       "name_ja": "堀内 陽太",
       "birthplace": "埼玉縣",
@@ -7839,8 +9212,8 @@
           "season": "2023",
           "team": "浦和紅鑽",
           "competition": "J1",
-          "appearances": 0,
-          "goals": 0,
+          "appearances": null,
+          "goals": null,
           "status": "職業加盟",
           "notes": "聯賽盃1場。",
           "verification_status": "verified",
@@ -7849,6 +9222,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=557",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1640478/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7866,6 +9244,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=557",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1640478/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -7885,6 +9268,22 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2025",
+          "team": "栃木ＳＣ",
+          "competition": "J3",
+          "appearances": 4,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1640478/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         },
         {
           "season": "2026",
@@ -7919,6 +9318,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "ＦＣ琉球",
+          "competition": "J3",
+          "appearances": 0,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1640478/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "ＦＣ琉球",
+          "competition": "J1百年構想聯賽",
+          "appearances": 2,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1640478/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -7931,13 +9362,75 @@
           "label": "浦和回歸公告",
           "url": "https://www.urawa-reds.co.jp/topteamtopics/242739/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1640478/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
       "registration_tags": [
         "HG"
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 171,
+          "weight": 66
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_31",
@@ -7991,7 +9484,7 @@
       ],
       "quirky_trivia": "離開浦和青訓升學後，透過明治大學學路線再回到母會。",
       "legacy_id": "jleague_urawa_31",
-      "official_player_id": null,
+      "official_player_id": "1636530",
       "team_slug": "urawa",
       "name_ja": "稲垣 篤志",
       "birthplace": "大阪府",
@@ -8002,8 +9495,8 @@
           "season": "2022",
           "team": "浦和紅鑽",
           "competition": "J1",
-          "appearances": 0,
-          "goals": 0,
+          "appearances": null,
+          "goals": null,
           "status": "二種註冊",
           "notes": "浦和紅鑽U-18所屬。",
           "verification_status": "verified",
@@ -8012,6 +9505,11 @@
               "label": "浦和二種註冊公告",
               "url": "https://www.urawa-reds.co.jp/topteamtopics/183060/",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636530/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -8043,6 +9541,21 @@
           "label": "浦和現役名單",
           "url": "https://www.urawa-reds.co.jp/topteam/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1636530/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -8050,7 +9563,54 @@
       "registration_tags": [
         "特別指定",
         "U21"
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 178,
+          "weight": 78
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 3,
+          "goals": 0,
+          "starts": 1,
+          "minutes": 91,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_32",
@@ -8116,7 +9676,7 @@
       ],
       "quirky_trivia": "職業第13季才首次效力家鄉埼玉的職業球會。",
       "legacy_id": "jleague_urawa_32",
-      "official_player_id": null,
+      "official_player_id": "1400104",
       "team_slug": "urawa",
       "name_ja": "片山 瑛一",
       "birthplace": "埼玉縣",
@@ -8350,11 +9910,68 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=558",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 181,
+          "weight": 75
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 4,
+          "goals": 0,
+          "starts": 1,
+          "minutes": 115,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_33",
@@ -8365,8 +9982,8 @@
       "position": "MF",
       "dob": "2006-08-31",
       "age": 20,
-      "height": 183,
-      "weight": 81,
+      "height": 181,
+      "weight": 79,
       "foot": "右腳",
       "nationality": "日本",
       "joined": 2026,
@@ -8407,7 +10024,7 @@
       ],
       "quirky_trivia": "19歲時官方已形容他為『能量團』，並指出職業約一年半已累積48場正式賽經驗。",
       "legacy_id": "jleague_urawa_33",
-      "official_player_id": null,
+      "official_player_id": "1650534",
       "team_slug": "urawa",
       "name_ja": "笹 修大",
       "birthplace": "北海道",
@@ -8430,6 +10047,22 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2025",
+          "team": "ＦＣ今治",
+          "competition": "J2",
+          "appearances": 28,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1650534/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         },
         {
           "season": "2026",
@@ -8464,6 +10097,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "ＦＣ今治",
+          "competition": "J2",
+          "appearances": 12,
+          "goals": 2,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1650534/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "ＦＣ今治",
+          "competition": "J1百年構想聯賽",
+          "appearances": 17,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1650534/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -8471,13 +10136,75 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=559",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1650534/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
       "registration_tags": [
         "U21"
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 183,
+          "weight": 81
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 12,
+          "goals": 2,
+          "starts": 3,
+          "minutes": 371,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_34",
@@ -8489,7 +10216,7 @@
       "dob": "2007-02-01",
       "age": 19,
       "height": 186,
-      "weight": 82,
+      "weight": 80,
       "foot": "右腳",
       "nationality": "日本",
       "joined": 2026,
@@ -8529,7 +10256,7 @@
       ],
       "quirky_trivia": "正式加盟時間安排在2029年，屬長期發展型簽約。",
       "legacy_id": "jleague_urawa_34",
-      "official_player_id": null,
+      "official_player_id": "1651630",
       "team_slug": "urawa",
       "name_ja": "田中 玲音",
       "birthplace": "神奈川縣",
@@ -8564,6 +10291,21 @@
           "label": "浦和現役名單",
           "url": "https://www.urawa-reds.co.jp/topteam/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1651630/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -8571,7 +10313,54 @@
       "registration_tags": [
         "特別指定",
         "U21"
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 186,
+          "weight": 82
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_36",
@@ -8624,7 +10413,7 @@
       ],
       "quirky_trivia": "直到大學二年級才轉任前鋒，位置年資相對短，因此官方特別強調其仍有很大成長空間。",
       "legacy_id": "jleague_urawa_36",
-      "official_player_id": null,
+      "official_player_id": "1643560",
       "team_slug": "urawa",
       "name_ja": "肥田野 蓮治",
       "birthplace": "千葉縣",
@@ -8645,6 +10434,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=560",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1643560/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -8664,6 +10458,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "浦和紅鑽",
+          "competition": "J1",
+          "appearances": 7,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1643560/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "浦和紅鑽",
+          "competition": "J1百年構想聯賽",
+          "appearances": 16,
+          "goals": 4,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1643560/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -8671,11 +10497,73 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=560",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1643560/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 181,
+          "weight": 75
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 7,
+          "goals": 0,
+          "starts": 1,
+          "minutes": 137,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_37",
@@ -8729,7 +10617,7 @@
       ],
       "quirky_trivia": "日本大學時已把『game control』及左腳傳送列作自身主要武器。",
       "legacy_id": "jleague_urawa_37",
-      "official_player_id": null,
+      "official_player_id": "1641597",
       "team_slug": "urawa",
       "name_ja": "植木 颯",
       "birthplace": "神奈川縣",
@@ -8740,8 +10628,8 @@
           "season": "2025",
           "team": "浦和紅鑽",
           "competition": "J1",
-          "appearances": 0,
-          "goals": 0,
+          "appearances": null,
+          "goals": null,
           "status": "特別指定",
           "notes": "",
           "verification_status": "verified",
@@ -8755,6 +10643,11 @@
               "label": "特別指定公告",
               "url": "https://www.urawa-reds.co.jp/topteamtopics/229223/",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1641597/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -8779,8 +10672,8 @@
           "season": "2026/27",
           "team": "浦和紅鑽",
           "competition": "J1",
-          "appearances": null,
-          "goals": null,
+          "appearances": 14,
+          "goals": 0,
           "status": "",
           "notes": "已完成J1首戰。",
           "verification_status": "verified",
@@ -8789,8 +10682,29 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=561",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1641597/",
+              "accessed_at": "2026-12-05"
             }
           ]
+        },
+        {
+          "season": "2026特別",
+          "team": "浦和紅鑽",
+          "competition": "J1百年構想聯賽",
+          "appearances": 6,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1641597/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -8803,11 +10717,73 @@
           "label": "新加入內定公告",
           "url": "https://www.urawa-reds.co.jp/topteamtopics/229038/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1641597/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 173,
+          "weight": 71
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 14,
+          "goals": 0,
+          "starts": 10,
+          "minutes": 800,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_39",
@@ -8855,7 +10831,7 @@
       ],
       "quirky_trivia": "官方形容他的武器『不容易肉眼看見』，核心是理解球隊需要並在短時間內執行任務。",
       "legacy_id": "jleague_urawa_39",
-      "official_player_id": null,
+      "official_player_id": "1636532",
       "team_slug": "urawa",
       "name_ja": "早川 隼平",
       "birthplace": "埼玉縣",
@@ -8863,11 +10839,27 @@
       "player_image": "",
       "career": [
         {
-          "season": "2023",
+          "season": "2022",
           "team": "浦和紅鑽",
           "competition": "J1",
           "appearances": null,
           "goals": null,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636532/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2023",
+          "team": "浦和紅鑽",
+          "competition": "J1",
+          "appearances": 11,
+          "goals": 0,
           "status": "二種註冊→職業",
           "notes": "完成J.League首戰。",
           "verification_status": "verified",
@@ -8876,6 +10868,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=562",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636532/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -8883,8 +10880,8 @@
           "season": "2024",
           "team": "岡山綠雉",
           "competition": "J2",
-          "appearances": null,
-          "goals": null,
+          "appearances": 15,
+          "goals": 2,
           "status": "外借",
           "notes": "5月26日取得J.League首球。",
           "verification_status": "verified",
@@ -8893,8 +10890,29 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=562",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636532/",
+              "accessed_at": "2026-12-05"
             }
           ]
+        },
+        {
+          "season": "2024",
+          "team": "浦和紅鑽",
+          "competition": "J1",
+          "appearances": null,
+          "goals": null,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636532/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         },
         {
           "season": "2025",
@@ -8910,6 +10928,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=562",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636532/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -8934,6 +10957,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "浦和紅鑽",
+          "competition": "J1",
+          "appearances": 7,
+          "goals": 0,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636532/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "浦和紅鑽",
+          "competition": "J1百年構想聯賽",
+          "appearances": 10,
+          "goals": 1,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636532/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -8946,6 +11001,21 @@
           "label": "浦和球員專訪",
           "url": "https://www.urawa-reds.co.jp/topteamtopics/245179/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1636532/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -8953,7 +11023,54 @@
       "registration_tags": [
         "HG",
         "U21"
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 163,
+          "weight": 65
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 7,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 113,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_40",
@@ -9000,7 +11117,7 @@
       ],
       "quirky_trivia": "官方形容他個性認真而害羞，但會努力講笑話令身邊人放鬆。",
       "legacy_id": "jleague_urawa_40",
-      "official_player_id": null,
+      "official_player_id": "1655794",
       "team_slug": "urawa",
       "name_ja": "ルカ ディドゥリカ",
       "birthplace": "澳洲",
@@ -9052,13 +11169,75 @@
           "label": "澳洲U-20入選公告",
           "url": "https://www.urawa-reds.co.jp/topteamtopics/244958/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1655794/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
       "registration_tags": [
         "U21"
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 200,
+          "weight": 84
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_42",
@@ -9112,7 +11291,7 @@
       ],
       "quirky_trivia": "雖身高176厘米，浦和官方形容他在場上看起來比數字更有存在感。",
       "legacy_id": "jleague_urawa_42",
-      "official_player_id": null,
+      "official_player_id": "1636782",
       "team_slug": "urawa",
       "name_ja": "南野 遥海",
       "birthplace": "兵庫縣",
@@ -9123,8 +11302,8 @@
           "season": "2022",
           "team": "大阪飛腳",
           "competition": "J1",
-          "appearances": null,
-          "goals": null,
+          "appearances": 4,
+          "goals": 0,
           "status": "職業初期",
           "notes": "完成J.League首戰。",
           "verification_status": "verified",
@@ -9133,6 +11312,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=564",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636782/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -9154,6 +11338,22 @@
           ]
         },
         {
+          "season": "2023",
+          "team": "テゲバジャーロ宮崎",
+          "competition": "J3",
+          "appearances": 38,
+          "goals": 10,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636782/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2024",
           "team": "櫪木SC",
           "competition": "J2",
@@ -9171,11 +11371,27 @@
           ]
         },
         {
+          "season": "2024",
+          "team": "栃木ＳＣ",
+          "competition": "J2",
+          "appearances": 35,
+          "goals": 7,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636782/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
           "season": "2025",
           "team": "大阪飛腳",
           "competition": "J1",
           "appearances": 10,
-          "goals": null,
+          "goals": 1,
           "status": "回歸",
           "notes": "12月取得J1首球。",
           "verification_status": "verified",
@@ -9184,6 +11400,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=564",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636782/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -9203,6 +11424,38 @@
               "accessed_at": "2026-09-18"
             }
           ]
+        },
+        {
+          "season": "2026/27",
+          "team": "大阪飛腳",
+          "competition": "J1",
+          "appearances": 15,
+          "goals": 4,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636782/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
+        },
+        {
+          "season": "2026特別",
+          "team": "大阪飛腳",
+          "competition": "J1百年構想聯賽",
+          "appearances": 17,
+          "goals": 7,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1636782/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
       "sources": [
@@ -9210,11 +11463,73 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=564",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1636782/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 176,
+          "weight": 71
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 15,
+          "goals": 4,
+          "starts": 6,
+          "minutes": 485,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_43",
@@ -9263,7 +11578,7 @@
       ],
       "quirky_trivia": "雖已簽職業合約，仍以二種註冊身份保留Youth所屬資格。",
       "legacy_id": "jleague_urawa_43",
-      "official_player_id": null,
+      "official_player_id": "1651678",
       "team_slug": "urawa",
       "name_ja": "和田 武士",
       "birthplace": "埼玉縣",
@@ -9274,8 +11589,8 @@
           "season": "2025",
           "team": "浦和紅鑽",
           "competition": "J1",
-          "appearances": 0,
-          "goals": 0,
+          "appearances": null,
+          "goals": null,
           "status": "二種註冊",
           "notes": "球衣46號。",
           "verification_status": "verified",
@@ -9284,6 +11599,11 @@
               "label": "浦和官方",
               "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=565",
               "accessed_at": "2026-09-18"
+            },
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1651678/",
+              "accessed_at": "2026-12-05"
             }
           ]
         },
@@ -9320,6 +11640,21 @@
           "label": "職業合約公告",
           "url": "https://www.urawa-reds.co.jp/topteamtopics/235246/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1651678/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
@@ -9327,7 +11662,54 @@
       "registration_tags": [
         "二種註冊",
         "U21"
-      ]
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 170,
+          "weight": 65
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_44",
@@ -9388,7 +11770,7 @@
       ],
       "quirky_trivia": "官方特別提及他是隊內氣氛製造者。",
       "legacy_id": "jleague_urawa_44",
-      "official_player_id": null,
+      "official_player_id": "1613204",
       "team_slug": "urawa",
       "name_ja": "新井 栄聡",
       "birthplace": "埼玉縣",
@@ -9588,11 +11970,68 @@
           "label": "浦和紅鑽官方球員檔案",
           "url": "https://www.urawa-reds.co.jp/topteam/detail/?id=566",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 189,
+          "weight": 85
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_45",
@@ -9647,7 +12086,7 @@
       ],
       "quirky_trivia": "2017曾短暫效力浦和，2026重返球會，間隔9年。",
       "legacy_id": "jleague_urawa_45",
-      "official_player_id": null,
+      "official_player_id": "1400082",
       "team_slug": "urawa",
       "name_ja": "オナイウ 阿道",
       "birthplace": "埼玉縣",
@@ -9903,11 +12342,68 @@
           "label": "加盟公告",
           "url": "https://www.urawa-reds.co.jp/topteamtopics/237456/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 180,
+          "weight": 75
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 13,
+          "goals": 2,
+          "starts": 4,
+          "minutes": 532,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_88",
@@ -9962,7 +12458,7 @@
       ],
       "quirky_trivia": "2026/27對橫濱水手的致勝攻勢由他預判並截下轉邊球後直接向前傳送開始。",
       "legacy_id": "jleague_urawa_88",
-      "official_player_id": null,
+      "official_player_id": "1401506",
       "team_slug": "urawa",
       "name_ja": "長沼 洋一",
       "birthplace": "山梨縣",
@@ -10218,11 +12714,68 @@
           "label": "浦和球員專訪",
           "url": "https://www.urawa-reds.co.jp/topteamtopics/245435/",
           "accessed_at": "2026-09-18"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-18",
-      "registration_tags": []
+      "registration_tags": [],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 178,
+          "weight": 70
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 14,
+          "goals": 0,
+          "starts": 9,
+          "minutes": 818,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_47",
@@ -10258,25 +12811,98 @@
           ],
           "status": "",
           "notes": ""
+        },
+        {
+          "season": "2024",
+          "team": "浦和紅鑽",
+          "competition": "J1",
+          "appearances": null,
+          "goals": null,
+          "notes": "官方逐季紀錄；未列值保持空白。轉會／借用性質未由此表確認。",
+          "sources": [
+            {
+              "label": "J.League官方逐季所屬及比賽紀錄",
+              "url": "https://www.jleague.jp/player/1648327/",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "status": "官方所屬紀錄"
         }
       ],
-      "season_stats": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
       "intro": "官方已登錄；本場選拔未公布。評述顯示名已獲使用者確認，完整履歷待研究。",
       "sources": [
-        {
-          "label": "J.League官方・球員名單及17場聯賽數據",
-          "url": "https://www.jleague.jp/club/urawa/player/",
-          "accessed_at": "2026-12-03"
-        },
         {
           "label": "浦和官方・二種登錄名單",
           "url": "https://www.urawa-reds.co.jp/topteam/?id=474&y=2026",
           "accessed_at": "2026-12-03"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1648327/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "research_incomplete",
       "verified_at": null,
-      "name_source": "使用者確認之官方評述顯示名。"
+      "name_source": "使用者確認之官方評述顯示名。",
+      "official_player_id": "1648327",
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 171,
+          "weight": 70
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     },
     {
       "id": "jleague_urawa_46",
@@ -10314,28 +12940,1165 @@
           "notes": ""
         }
       ],
-      "season_stats": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "浦和紅鑽",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "label": "J.League現行球會列名／身份資料",
+              "url": "https://www.jleague.jp/club/urawa/player/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+              "url": "https://www.football-lab.jp/uraw",
+              "accessed_at": "2026-12-05"
+            }
+          ],
+          "note": "保留今日開波前17場口徑；官方球會總欄與Football LAB互核。並非12月5日賽後數字。"
+        }
+      ],
       "intro": "官方已登錄；本場選拔未公布。評述顯示名已獲使用者確認，完整履歷待研究。",
       "sources": [
-        {
-          "label": "J.League官方・球員名單及17場聯賽數據",
-          "url": "https://www.jleague.jp/club/urawa/player/",
-          "accessed_at": "2026-12-03"
-        },
         {
           "label": "浦和官方・二種登錄名單",
           "url": "https://www.urawa-reds.co.jp/topteam/?id=474&y=2026",
           "accessed_at": "2026-12-03"
+        },
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "Football LAB・2026/27 J1・11月30日17場樣本",
+          "url": "https://www.football-lab.jp/uraw",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方逐季所屬及比賽紀錄",
+          "url": "https://www.jleague.jp/player/1651683/",
+          "accessed_at": "2026-12-05"
         }
       ],
       "verification_status": "research_incomplete",
       "verified_at": null,
-      "name_source": "使用者確認之官方評述顯示名。"
+      "name_source": "使用者確認之官方評述顯示名。",
+      "official_player_id": "1651683",
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ],
+        "previous_published_values": {
+          "height": 174,
+          "weight": 68
+        },
+        "note": "採現行官方列名；保留舊值供追查，身份核對不等於完成傳記。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "身份、身高體重已按現行官方資料覆核；人物傳記按完整標準另審，不由舊verified標籤推定完成。"
+      }
     }
   ],
   "naming_policy": {
     "japanese_clubs": "Traditional Chinese established names where available; otherwise retain official name.",
     "japanese_schools": "Traditional Chinese names where a reliable/straightforward Chinese form is available.",
     "foreign_clubs_and_leagues": "English."
-  }
+  },
+  "registered_youth": [
+    {
+      "id": "jleague_urawa_1659405",
+      "official_player_id": "1659405",
+      "number": null,
+      "name_ja": "尾﨑 孝太郎",
+      "name_en": "OZAKI Kotaro",
+      "name_zh": "",
+      "position": "GK",
+      "dob": "2010-04-15",
+      "height": 179,
+      "weight": 67,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658173",
+      "official_player_id": "1658173",
+      "number": null,
+      "name_ja": "森田 一輝",
+      "name_en": "MORITA Itsuki",
+      "name_zh": "",
+      "position": "GK",
+      "dob": "2009-11-25",
+      "height": 191,
+      "weight": 78,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-08-21",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658186",
+      "official_player_id": "1658186",
+      "number": null,
+      "name_ja": "チョン カンミン",
+      "name_en": "JUNG Kangmin",
+      "name_zh": "",
+      "position": "GK",
+      "dob": "2010-06-18",
+      "height": 188,
+      "weight": 73,
+      "birthplace": "大韓民国",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-08-21",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1651659",
+      "official_player_id": "1651659",
+      "number": null,
+      "name_ja": "佐藤 大翔",
+      "name_en": "SATO Hiroto",
+      "name_zh": "",
+      "position": "GK",
+      "dob": "2009-05-21",
+      "height": 186,
+      "weight": 73,
+      "birthplace": "山梨県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-08-21",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1651712",
+      "official_player_id": "1651712",
+      "number": null,
+      "name_ja": "マルコム アレックス恵太",
+      "name_en": "MALCOLM Alex Keita",
+      "name_zh": "",
+      "position": "GK",
+      "dob": "2008-06-11",
+      "height": 187,
+      "weight": 82,
+      "birthplace": "神奈川県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-08-21",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1655086",
+      "official_player_id": "1655086",
+      "number": null,
+      "name_ja": "瀬戸 駿",
+      "name_en": "SETO Shun",
+      "name_zh": "",
+      "position": "DF",
+      "dob": "2009-07-06",
+      "height": 188,
+      "weight": 78,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658172",
+      "official_player_id": "1658172",
+      "number": null,
+      "name_ja": "清水 遥平",
+      "name_en": "SHIMIZU Yohei",
+      "name_zh": "",
+      "position": "DF",
+      "dob": "2010-11-29",
+      "height": 186,
+      "weight": 83,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658175",
+      "official_player_id": "1658175",
+      "number": null,
+      "name_ja": "森井 琉生",
+      "name_en": "MORII Rui",
+      "name_zh": "",
+      "position": "DF",
+      "dob": "2010-07-28",
+      "height": 179,
+      "weight": 69,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658180",
+      "official_player_id": "1658180",
+      "number": null,
+      "name_ja": "川内 太良",
+      "name_en": "KAWAUCHI Tyler",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2009-05-23",
+      "height": 173,
+      "weight": 59,
+      "birthplace": "奈良県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658181",
+      "official_player_id": "1658181",
+      "number": null,
+      "name_ja": "西川 碧斗",
+      "name_en": "NISHIKAWA Aoto",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2010-01-11",
+      "height": 169,
+      "weight": 64,
+      "birthplace": "東京都",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1659301",
+      "official_player_id": "1659301",
+      "number": null,
+      "name_ja": "野口 蒼太",
+      "name_en": "NOGUCHI Sota",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2010-06-10",
+      "height": 172,
+      "weight": 65,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1659400",
+      "official_player_id": "1659400",
+      "number": null,
+      "name_ja": "吉野 登馬",
+      "name_en": "YOSHINO Toma",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2010-04-07",
+      "height": 171,
+      "weight": 61,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1651671",
+      "official_player_id": "1651671",
+      "number": null,
+      "name_ja": "小川 直澄",
+      "name_en": "OGAWA Naoto",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2008-09-26",
+      "height": 171,
+      "weight": 70,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1651676",
+      "official_player_id": "1651676",
+      "number": null,
+      "name_ja": "宮﨑 叶",
+      "name_en": "MIYAZAKI Kanata",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2009-12-18",
+      "height": 176,
+      "weight": 70,
+      "birthplace": "熊本県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1655087",
+      "official_player_id": "1655087",
+      "number": null,
+      "name_ja": "蔦澤 洋紀",
+      "name_en": "TSUTAZAWA Hironori",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2009-05-16",
+      "height": 170,
+      "weight": 63,
+      "birthplace": "群馬県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658174",
+      "official_player_id": "1658174",
+      "number": null,
+      "name_ja": "石田 大翔",
+      "name_en": "ISHIDA Haruto",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2010-04-13",
+      "height": 184,
+      "weight": 66,
+      "birthplace": "兵庫県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658176",
+      "official_player_id": "1658176",
+      "number": null,
+      "name_ja": "山﨑 歩",
+      "name_en": "YAMAZAKI Ayumu",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2010-04-14",
+      "height": 178,
+      "weight": 63,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658177",
+      "official_player_id": "1658177",
+      "number": null,
+      "name_ja": "森泉 迅",
+      "name_en": "MORIIZUMI Jin",
+      "name_zh": "",
+      "position": "MF",
+      "dob": "2010-11-06",
+      "height": 161,
+      "weight": 55,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658178",
+      "official_player_id": "1658178",
+      "number": null,
+      "name_ja": "菊池 大河",
+      "name_en": "KIKUCHI Taiga",
+      "name_zh": "",
+      "position": "FW",
+      "dob": "2010-08-19",
+      "height": 176,
+      "weight": 69,
+      "birthplace": "岩手県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658179",
+      "official_player_id": "1658179",
+      "number": null,
+      "name_ja": "小松 大馳",
+      "name_en": "KOMATSU Daichi",
+      "name_zh": "",
+      "position": "FW",
+      "dob": "2010-11-14",
+      "height": 182,
+      "weight": 77,
+      "birthplace": "東京都",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1659404",
+      "official_player_id": "1659404",
+      "number": null,
+      "name_ja": "福田 誠人",
+      "name_en": "FUKUDA Makoto",
+      "name_zh": "",
+      "position": "FW",
+      "dob": "2010-05-26",
+      "height": 154,
+      "weight": 54,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    },
+    {
+      "id": "jleague_urawa_1658171",
+      "official_player_id": "1658171",
+      "number": null,
+      "name_ja": "小野口 政心",
+      "name_en": "ONOGUCHI Masamune",
+      "name_zh": "",
+      "position": "FW",
+      "dob": "2009-05-12",
+      "height": 183,
+      "weight": 71,
+      "birthplace": "埼玉県",
+      "verification_status": "research_incomplete",
+      "sources": [
+        {
+          "label": "J.League現行球會列名／身份資料",
+          "url": "https://www.jleague.jp/club/urawa/player/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・現行球會列名交叉核對",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=3",
+          "accessed_at": "2026-12-05"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-05",
+        "source_updated_at": "2026-11-20",
+        "sources": [
+          {
+            "label": "J.League現行球會列名／身份資料",
+            "url": "https://www.jleague.jp/club/urawa/player/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-05",
+        "editorial": "needs_review",
+        "note": "官方列名身份卡；未完成完整人物研究。"
+      },
+      "research_gaps": [
+        "一隊登錄類型及本場資格未由公開球會列表證實",
+        "完整逐季生涯、獨立人物來源及中文名未完成"
+      ],
+      "intro": "官方球會公開名單列名；未編一隊背號。此列表不能單獨證明一隊參賽資格、Type 2或特別指定身份。",
+      "career": []
+    }
+  ]
 }

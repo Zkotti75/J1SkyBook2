@@ -114,3 +114,11 @@ test('league assignments retain the separate cup tab and allow its deep link',as
 test('today optional extended opening deep link stays selected and is the final menu tab',async()=>{
  location.hash=route('extended-opening');await settled();assert.equal(hash,route('extended-opening'));const ids=[...element('#match-nav').innerHTML.matchAll(/data-match-page="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(ids.slice(-2),['cup','extended-opening']);assert.ok(element('#detail').innerHTML.includes('開賽廣告加長版'));assert.ok(element('#detail').innerHTML.includes('七號金子拓郎今場先列後備'));
 });
+
+
+test('all 40 selected cards render identity/editorial separation, career and dated pre-air stats through app routing',async()=>{
+ const d=JSON.parse(await readFile(new URL('../data/matches/2026-12-05-urawa-nagoya.json',import.meta.url),'utf8'));
+ for(const [slug,t] of Object.entries(d.teams))for(const p of [...t.lineup.starters,...t.lineup.bench]){location.hash='#/club/'+slug+'/player/'+p.number;await settled();const html=element('#detail').innerHTML;assert.ok(html.includes('身份資料已核對'),slug+' '+p.number);assert.ok(html.includes('人物傳記未完成'));assert.ok(html.includes('生涯履歷（逐季）'));assert.ok(html.includes('2026-11-30'));}
+});
+test('new unnumbered cards resolve to distinct identity cards without implying complete biography',async()=>{for(const slug of ['urawa','nagoya']){const club=JSON.parse(await readFile(new URL('../data/clubs/'+slug+'.json',import.meta.url),'utf8'));for(const p of club.registered_youth){location.hash='#/club/'+slug+'/registration/'+p.official_player_id;await settled();assert.ok(element('#detail').innerHTML.includes(p.name_ja));assert.ok(element('#detail').innerHTML.includes('人物傳記未完成'));}}});
+test('extended opening topic navigation scrolls without changing match hash',async()=>{location.hash=route('extended-opening');await settled();let prevented=false,target;document.getElementById=id=>({scrollIntoView:()=>{target=id;}});element('#detail').listeners.click({preventDefault(){prevented=true;},target:{closest:()=>({dataset:{openingTopic:'opening-topic-8'}})}});assert.equal(target,'opening-topic-8');assert.ok(prevented);assert.equal(hash,route('extended-opening'));});

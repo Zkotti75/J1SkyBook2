@@ -46,3 +46,16 @@ Before a final match release: fetch current main, preserve other work, inspect t
 `npm test` now runs the readiness gate for every explicitly final dossier. `npm run match:readiness -- --audit-all [--json]` audits archives without editing or pretending they meet the new schema. Historical findings and named remediation: `docs/MATCH_PREAIR_AUDIT_20261205.md`. Club queues and biography standards are unaffected; no batch status is changed by this audit. The workflow implementation lives in the separate `workflow/20261205-preair-gate` worktree/branch after the Dec 5 live match release.
 
 The final review record also stores `reviewed_content_sha256` (dossier excluding `preair_readiness`) and `reviewed_renderer_sha256` (`match.js`). Read the values with `node scripts/match-readiness.mjs --file=data/matches/<file>.json --fingerprint` only after completing the manual review. These hashes do not verify facts; they invalidate stale completion records after an edit. Never refresh a fingerprint merely to make the gate green.
+
+## 兩階段球員卡 QA（2026-12-05，Scott明確授權）
+
+1. **賽前1–2天初審**：fresh fetch main、獨立分支／worktree及球會互斥；核兩會完整現行名單，含青年、Type 2、特別指定、轉會、借用與新加入者。官方公開列名與一隊登錄類型／本場資格分開；不能由背號、年齡或名單存在推定資格。以官方player ID對照，無背號者用 `registration/<official_id>`，不編中文名。逐張按西川周作標準審實質人物傳記、來源日期、身高體重、逐季職業生涯／借用、當季出場數字、個人成就、戰術及人物材料；不得只檢查卡存在。保留原有有來源研究，具名列補修，不自動領取無關批次。
+2. **賽日複審**：重新查完整登錄及晚加入者，核官方11人正選及全後備、號碼與身份；逐人從實際比賽頁點開永久卡，查畫面身份、傳記、身高體重、當季統計及來源截點。初審不能代替賽日複審。記錄 route、查閱時間、card／club JSON SHA256及 `app.js` 渲染器SHA256、實見身份／生涯／統計；CI不代替人工來源或瀏覽器核對。
+3. **分開結論**：identity checked ≠ editorial complete。`verification_status=verified` 舊標籤不豁免完整研究。薄卡、空生涯、過時球會快照、缺青年／call-up或選拔者卡及統計overlay與卡不一致均列問題。相同賽季／賽事／截點才直接比較數字；不同截點明示並覆核，不混合百年構想、常規J1、U21及盃賽。未知保留null及具體原因，不猜借用性質、醫療原因或選拔。
+4. `npm run cards:qa -- --file=data/matches/<file>.json` 是嚴格兩階段門檻，非全數達標必須exit 1；`--audit` 只讀報告。`npm run match:ready -- --file=...` 的final門檻納入卡QA及球會／球員渲染器指紋，不能以舊九節完成記錄代替。`preliminary` 須有真實提前1–2天時間、全名單reviewed_player_ids、人工source_audit_note及club_data_sha256；`matchday.rendered_cards` 須逐人有實頁證據，變更後失效。
+5. 部分有來源改善可正常驗證／發佈，但必須明示 `preair_readiness.stage=review_required`、`player_card_qa.status=needs_remediation` 和具名報告；不得宣稱最終ready、倒填初審時間、削弱全傳記要求或篡改批次完成記錄。CI允許誠實補修發佈，拒絕不合格的final聲明。現有歷史頁只讀審核，保留原完成記錄作歷史，不把新標準套成當日已完成。
+6. 發佈前 `npm test`；改標準須 `npm run match:readiness -- --audit-all`，逐頁／逐卡記具名補修、來源限制及截點。成功Pages及實際入口覆核後才回報live；不另建排程。
+
+### 加長開場稿・永久平板呈現標準
+
+保留每段連續口語文字及次序；每段另加簡明**繁體中文粗體主題小標**，註明毋須讀出。資料用 `extended_opening_broadcast.topic_titles` 與 `paragraphs` 一對一，題目不寫入口語正文。提供本頁題目跳轉、獨立段落和舒適垂直留白，600–1100px平板檢查閱讀及跳轉。維持由頭讀到底的敘述連貫，保留02短稿及所有既有分頁，只有有加長稿的比賽出現最後附加tab。

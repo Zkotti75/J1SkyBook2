@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {auditPlayerCards,digest,playerRendererFingerprint} from './player-card-qa.mjs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -11,12 +12,13 @@ const nonnegative = value => Number.isFinite(value) && value >= 0;
 const normalName = value => String(value || '').replace(/[\s　]/gu, '');
 const visibleText = html => html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
 
-export function readinessFingerprint(dossier) {
+export function readinessFingerprint(dossier,clubs) {
  const {preair_readiness,...content}=dossier;
- return {content_sha256:createHash('sha256').update(JSON.stringify(content)).digest('hex'),renderer_sha256:createHash('sha256').update(fs.readFileSync(new URL('../match.js',import.meta.url))).digest('hex')};
+ const data=clubs||[dossier.home,dossier.away].map(slug=>JSON.parse(fs.readFileSync(new URL('../data/clubs/'+slug+'.json',import.meta.url))));
+ return {club_data_sha256:Object.fromEntries(data.map(c=>[c.team.slug,digest(c)])),player_renderer_sha256:playerRendererFingerprint(),content_sha256:createHash('sha256').update(JSON.stringify(content)).digest('hex'),renderer_sha256:createHash('sha256').update(fs.readFileSync(new URL('../match.js',import.meta.url))).digest('hex')};
 }
 
-export function auditMatchReadiness({ dossier: d, home, away }, { final = false } = {}) {
+export function auditMatchReadiness({ dossier: d, home, away }, { final = false, playerQA = false } = {}) {
  const findings = [];
  const add = (code, detail, section = null) => findings.push({ code, section, detail });
  const pages = MATCH_PAGES.map(page => {
@@ -60,8 +62,15 @@ export function auditMatchReadiness({ dossier: d, home, away }, { final = false 
   for(const p of selected){const card=club.players?.find(c=>String(c.number)===String(p.number));if(card&&(!p.player_id||card.id===p.player_id))selection[slug].linked++;else add('SELECTED_CARD',`${slug} #${p.number} 缺卡或身份ID不合`,'rotation');}
   if(!datedSources(l.sources) && !selected.every(p=>datedSources(p.sources)))add('SELECTION_SOURCE',`${slug}：選拔須有官方直接來源及查閱日`,'rotation');
  }
+ if(final||d.player_card_qa||playerQA){
+  const snapshot=d.player_card_qa?.registration_snapshot;
+  let registration;try{registration=snapshot?JSON.parse(fs.readFileSync(new URL('../'+snapshot,import.meta.url))):null;}catch{}
+  const qa=auditPlayerCards({dossier:d,home,away},registration);
+  for(const f of qa.findings)add(f.code,f.detail,'players');
+ }
  if(final){
-  const record=d.preair_readiness, fingerprint=readinessFingerprint(d);
+  const record=d.preair_readiness, fingerprint=readinessFingerprint(d,[home,away]);
+  if(JSON.stringify(record?.reviewed_club_data_sha256)!==JSON.stringify(fingerprint.club_data_sha256)||record?.reviewed_player_renderer_sha256!==fingerprint.player_renderer_sha256)add('REVIEW_CHANGED_PLAYER_DATA','球會資料或球員渲染器已變更／未記錄指紋；須重查實頁');
   if(record?.reviewed_content_sha256!==fingerprint.content_sha256 || record?.reviewed_renderer_sha256!==fingerprint.renderer_sha256)add('REVIEW_CHANGED_CONTENT','資料或版面程式已變更／未記錄指紋；須重新逐節及實頁檢查，不能沿用舊完成記錄');
   if(record?.stage!=='final' || !Number.isFinite(Date.parse(record.checked_at)))add('FINAL_REVIEW_RECORD','欠最後賽前核對時間及final記錄');
   for(const p of MATCH_PAGES)if(!record?.sections?.some(s=>s.id===p.id && s.reviewed===true && s.note))add('NINE_SECTION_REVIEW',`欠${p.id}逐節人工內容／來源檢查`,p.id);
@@ -77,10 +86,10 @@ if(process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.
  const args=process.argv.slice(2),all=args.includes('--audit-all'),final=args.includes('--final'),file=args.find(a=>a.startsWith('--file='))?.slice(7);
  const files=file?[file]:fs.readdirSync('data/matches').filter(f=>f.endsWith('.json')&&f!=='index.json').map(f=>'data/matches/'+f);
  if(args.includes('--fingerprint')){if(!file)throw Error('--fingerprint requires --file=...');console.log(JSON.stringify(readinessFingerprint(loadMatch(file).dossier),null,2));process.exit(0);}
- const results=files.map(f=>{const ctx=loadMatch(f);return {file:f,...auditMatchReadiness(ctx,{final:final||ctx.dossier.preair_readiness?.stage==='final'})};});
- const output=all?results:results.filter(r=>file||r.stage==='final');
+ const results=files.map(f=>{const ctx=loadMatch(f);return {file:f,...auditMatchReadiness(ctx,{final:final||ctx.dossier.preair_readiness?.stage==='final',playerQA:all})};});
+ const output=all?results:results.filter(r=>file||['final','review_required'].includes(r.stage));
  if(args.includes('--json'))console.log(JSON.stringify(output,null,2));
  else for(const r of output){console.log(`${r.status} ${r.match}: ${r.pages.length} sections; ${r.findings.length} findings`);for(const f of r.findings)console.log(`  ${f.code}${f.section?' ['+f.section+']':''}: ${f.detail}`);}
  // Historical audit is read-only review; it never silently rewrites archive or verification state.
- if(!all && output.some(r=>r.findings.length))process.exitCode=1;
+ if(!all && output.some(r=>r.findings.length&&(final||file||r.stage==='final')))process.exitCode=1;
 }

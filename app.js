@@ -1,4 +1,4 @@
-import { matchPages, MATCH_PAGES, matchRoute, parseMatchRoute, renderMatchPage } from './match.js?v=20261204-layout';
+import { matchPages, MATCH_PAGES, matchRoute, parseMatchRoute, renderMatchPage } from './match.js?v=20261205-two-stage-qa';
 const SEASON_START = '2026-08-07';
 const state = { manifest: null, slot: 'home', clubs: new Map(), activeSlug: null, activeItem: null, mode: 'match', matchPage: 'info', renderId: 0 };
 
@@ -240,6 +240,7 @@ function renderPerson(data, item) {
   return `<article class="panel">
     <header class="hero"><div class="hero-main">${item.player_image ? `<img class="player-photo" src="${esc(item.player_image)}" alt="${esc(item.name_zh || item.name_ja || item.name_en)}" onerror="this.hidden=true">` : ''}<div><div class="hero-number">${isManager ? 'HEAD COACH' : `${item.number==null?'一隊背號未公布':'#'+esc(item.number)} · ${esc(item.position)}`}</div><h2>${esc(item.name_zh || item.name_ja || item.name_en)}</h2><div class="english">${esc(item.name_ja || '')}${item.name_ja && item.name_en ? ' · ' : ''}${esc(item.name_en || '')}</div><div class="badges">${statusBadges(item)}${item.verification_status !== 'verified' ? '<span class="badge audit-badge">待逐項核實</span>' : ''}</div></div></div>${team.logo_url ? `<img class="team-logo" src="${esc(team.logo_url)}" alt="${esc(team.name_zh)}會徽">` : ''}</header>
     <div class="content">
+      ${item.card_qa ? `<div class="notice card-quality-notice"><strong>${item.card_qa.identity==='checked'?'身份資料已核對':'身份資料需覆核'} · ${item.card_qa.editorial==='complete'?'人物傳記已審':'人物傳記未完成'}</strong><p>${esc(item.card_qa.note||'')}</p></div>` : ''}
       ${item.verification_status !== 'verified' ? `<div class="notice">此卡尚未完成逐項核實；現有生涯資料只供研究參考，空白代表未能可靠核實。${item.research_gaps?.length ? `<strong>待補：</strong>${item.research_gaps.map(esc).join('；')}。` : ''}</div>` : ''}
       ${vitalsHtml}
       ${item.intro ? `<section class="section"><h3>${isManager ? '領隊簡介' : '球員簡介'}</h3><p>${esc(item.intro)}</p></section>` : ''}
@@ -378,3 +379,6 @@ init().catch(error => {
   console.error(error);
   $('#detail').innerHTML = '<article class="panel empty-panel"><h2>資料庫載入失敗</h2><p>請重新整理頁面，或檢查網站部署狀態。</p></article>';
 });
+
+// Topic labels are visual navigation, not part of the spoken script.
+$('#detail').addEventListener('click', event => { const link=event.target.closest?.('[data-opening-topic]'); if(link){event.preventDefault();document.getElementById(link.dataset.openingTopic)?.scrollIntoView({behavior:'smooth',block:'start'});} });

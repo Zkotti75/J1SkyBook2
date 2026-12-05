@@ -19,7 +19,8 @@
     "match:prep": "node scripts/match-prep.mjs",
     "test:match": "node --test tests/*.test.mjs",
     "match:readiness": "node scripts/match-readiness.mjs",
-    "match:ready": "node scripts/match-readiness.mjs --final"
+    "match:ready": "node scripts/match-readiness.mjs --final",
+    "cards:qa": "node scripts/player-card-qa.mjs"
   },
   "engines": {
     "node": ">=20"

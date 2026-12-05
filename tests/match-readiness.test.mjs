@@ -4,7 +4,7 @@ import {auditMatchReadiness,loadMatch} from '../scripts/match-readiness.mjs';
 const ctx=loadMatch('data/matches/2026-12-05-urawa-nagoya.json');
 const clone=()=>structuredClone(ctx);
 test('final readiness checks all nine sections with separate referee assignment and history',()=>{
- const r=auditMatchReadiness(ctx,{final:true});assert.equal(r.status,'PASS');assert.equal(r.pages.length,9);assert.equal(r.appointment.confirmed,true);assert.equal(r.history.structured,true);assert.equal(Object.values(r.selection).reduce((n,r)=>n+r.linked,0),40);
+ const r=auditMatchReadiness(ctx,{final:true});assert.equal(r.status,'REVIEW');assert.ok(r.findings.some(f=>f.code==='SELECTED_EDITORIAL'));assert.equal(r.pages.length,9);assert.equal(r.appointment.confirmed,true);assert.equal(r.history.structured,true);assert.equal(Object.values(r.selection).reduce((n,r)=>n+r.linked,0),40);
 });
 test('a named referee triggers history research before kickoff even if appointment is not fully confirmed',()=>{
  const c=clone();c.dossier.match_info.officials.status='partially_confirmed';delete c.dossier.match_info.referee_statistics;const r=auditMatchReadiness(c);assert.ok(r.findings.some(f=>f.code==='REFEREE_HISTORY_SCOPE'));assert.ok(r.findings.some(f=>f.code==='OFFICIAL_APPOINTMENT'));

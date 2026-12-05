@@ -185,7 +185,7 @@ function commentaryTeam(ctx) {
 function openingBroadcast(ctx) {
  const b=ctx.dossier?.match_info?.opening_broadcast;
  if(!b?.paragraphs?.length)return '';
- return card('開波講稿',`<div id="opening-broadcast" class="opening-broadcast-copy" style="font-size:1.1em;line-height:1.8">${b.paragraphs.map(p=>`<p>${e(p)}</p>`).join('')}</div><p class="section-meta">${e(b.note||'')}</p><div class="source-list">${sources(b.sources)}</div>`);
+ return card('開波講稿',`<div id="opening-broadcast" class="opening-broadcast-copy" style="font-size:1.1em;line-height:1.8">${b.topic_titles?.length===b.paragraphs.length?`<nav class="opening-topics" aria-label="加長廣告題目">${b.topic_titles.map((t,i)=>`<a href="#opening-topic-${i+1}" data-opening-topic="opening-topic-${i+1}">${e(t)}</a>`).join('')}</nav>`:''}${b.paragraphs.map((p,i)=>`<section id="opening-topic-${i+1}" class="opening-topic">${b.topic_titles?.[i]?`<h4 class="opening-topic-title"><strong>${e(b.topic_titles[i])}</strong><span class="section-meta">（題目提示・毋須讀出）</span></h4>`:''}<p>${e(p)}</p></section>`).join('')}</div><p class="section-meta">${e(b.note||'')}</p><div class="source-list">${sources(b.sources)}</div>`);
 }
 function matchInfo(ctx) {
  const i=ctx.dossier?.match_info||{};
@@ -198,7 +198,7 @@ function threeYellowPlayers(team) {
  );
 }
 function registrationCoverage(ctx) {
- return sides(ctx,(t,c)=>{const a=t.registration_audit;if(!a)return '';return `<p>${e(a.summary)}</p><details><summary>完整登錄逐人核對・${e(a.players.length)}人</summary><div class="table-wrap"><table class="match-table"><thead><tr><th>號碼／姓名</th><th>登錄標示</th><th>卡片研究狀態</th></tr></thead><tbody>${a.players.map(r=>`<tr><td><a href="#/club/${e(c.team.slug)}/${r.number==null?'registration/'+e(r.official_id):'player/'+e(r.number)}">${r.number==null?'未編一隊背號':'#'+e(r.number)} ${e(r.name)}</a></td><td>${e(r.registration)}</td><td>${r.card_status==='existing'?'已有永久卡':'已核實身份；人物研究未完成'}</td></tr>`).join('')}</tbody></table></div><p>登錄並不等於本場入選或已確認本場盃賽資格。未編一隊背號者沿用日文官方姓名，中文名待確認。</p></details>`;},'完整註冊覆核・登錄與選拔分開');
+ return sides(ctx,(t,c)=>{const a=t.registration_audit;if(!a)return '';return `<p>${e(a.summary)}</p><details><summary>完整登錄逐人核對・${e(a.players.length+(a.unnumbered?.filter(r=>r.official_id).length||0))}人</summary><div class="table-wrap"><table class="match-table"><thead><tr><th>號碼／姓名</th><th>登錄標示</th><th>卡片研究狀態</th></tr></thead><tbody>${[...a.players,...(a.unnumbered||[]).filter(r=>r.official_id)].map(r=>`<tr><td><a href="#/club/${e(c.team.slug)}/${r.number==null?'registration/'+e(r.official_id):'player/'+e(r.number)}">${r.number==null?'未編一隊背號':'#'+e(r.number)} ${e(r.name)}</a></td><td>${e(r.registration)}</td><td>${r.card_status==='existing'?'已有永久卡':'已核實身份；人物研究未完成'}</td></tr>`).join('')}</tbody></table></div><p>登錄並不等於本場入選或已確認本場盃賽資格。未編一隊背號者沿用日文官方姓名，中文名待確認。</p></details>`;},'完整註冊覆核・登錄與選拔分開');
 }
 function availability(ctx) {
  const i=ctx.dossier?.match_info||{};
@@ -282,5 +282,5 @@ function cupTournament(ctx) {
 function extendedOpeningBroadcast(ctx) {
  const b=ctx.dossier?.match_info?.extended_opening_broadcast;
  if(!b?.paragraphs?.length)return '';
- return card('開賽廣告加長版',`<div id="extended-opening-broadcast" class="opening-broadcast-copy" style="font-size:1.1em;line-height:1.8">${b.paragraphs.map(p=>`<p>${e(p)}</p>`).join('')}</div>`);
+ return card('開賽廣告加長版',`<div id="extended-opening-broadcast" class="opening-broadcast-copy" style="font-size:1.1em;line-height:1.8">${b.topic_titles?.length===b.paragraphs.length?`<nav class="opening-topics" aria-label="加長廣告題目">${b.topic_titles.map((t,i)=>`<a href="#opening-topic-${i+1}" data-opening-topic="opening-topic-${i+1}">${e(t)}</a>`).join('')}</nav>`:''}${b.paragraphs.map((p,i)=>`<section id="opening-topic-${i+1}" class="opening-topic">${b.topic_titles?.[i]?`<h4 class="opening-topic-title"><strong>${e(b.topic_titles[i])}</strong><span class="section-meta">（題目提示・毋須讀出）</span></h4>`:''}<p>${e(p)}</p></section>`).join('')}</div>`);
 }
