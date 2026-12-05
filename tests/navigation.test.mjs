@@ -111,3 +111,6 @@ test('league assignments retain the separate cup tab and allow its deep link',as
  assert.ok(element('#match-nav').innerHTML.includes('盃賽專區'));
  assert.ok(element('#detail').innerHTML.includes('全部 52 場'));
 });
+test('today optional extended opening deep link stays selected and is the final menu tab',async()=>{
+ location.hash=route('extended-opening');await settled();assert.equal(hash,route('extended-opening'));const ids=[...element('#match-nav').innerHTML.matchAll(/data-match-page="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(ids.slice(-2),['cup','extended-opening']);assert.ok(element('#detail').innerHTML.includes('開賽廣告加長版'));assert.ok(element('#detail').innerHTML.includes('七號金子拓郎今場先列後備'));
+});

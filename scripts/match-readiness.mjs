@@ -25,11 +25,12 @@ export function auditMatchReadiness({ dossier: d, home, away }, { final = false 
   if(placeholders.length) add('STALE_TEMPLATE', [...new Set(placeholders)].join('、'), page.id);
   return {id:page.id, placeholders:placeholders.length};
  });
- if(d.cup_tournament) {
-  const html=renderMatchPage({dossier:d,home,away,date:d.date,page:'cup'});
-  if(staleTemplate.test(visibleText(html)))add('STALE_TEMPLATE','盃賽頁仍有通用待核模板','cup');
+ for(const page of matchPages(d).filter(p=>!MATCH_PAGES.some(core=>core.id===p.id))) {
+  const html=renderMatchPage({dossier:d,home,away,date:d.date,page:page.id});
+  if(staleTemplate.test(visibleText(html)))add('STALE_TEMPLATE','附加分頁仍有通用待核模板',page.id);
   staleTemplate.lastIndex=0;
  }
+
  const o=d.match_info?.officials, assigned=o?.roles?.find(r=>r.id==='referee')?.name_ja || d.match_info?.referee;
  const appointmentConfirmed=o?.status==='confirmed' && datedSources(o.sources) && o.sources.some(s=>/^https:\/\/(?:www\.)?(?:jleague\.jp|data\.j-league\.or\.jp)\//.test(s.url||''));
  if(!appointmentConfirmed)add('OFFICIAL_APPOINTMENT','六名球證委任未有完整官方來源及確認狀態','info');

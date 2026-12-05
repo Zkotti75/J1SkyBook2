@@ -10,9 +10,10 @@ export const MATCH_PAGES = [
  {id:'players',label:'球員Analytics',description:'核心・每90分鐘・外援・青年'},
 ];
 export const CUP_PAGE = {id:'cup',label:'盃賽專區',description:'完整籤表・晉級路線・全部賽果'};
-export const matchPages = dossier => dossier?.cup_tournament || dossier?.competition === 'leaguecup' ? [...MATCH_PAGES,CUP_PAGE] : MATCH_PAGES;
+export const EXTENDED_OPENING_PAGE = {id:'extended-opening',label:'開賽廣告加長版',description:'粵語開場・約五分鐘'};
+export const matchPages = dossier => [...MATCH_PAGES,...(dossier?.cup_tournament || dossier?.competition === 'leaguecup'?[CUP_PAGE]:[]),...(dossier?.extended_opening_broadcast===true || dossier?.match_info?.extended_opening_broadcast?.paragraphs?.length?[EXTENDED_OPENING_PAGE]:[])];
 const LEGACY_PAGES = ['standings','history','tactics','officials','live'].map(id=>({id,label:{standings:'聯賽榜',history:'對賽歷史',tactics:'戰術對位',officials:'球證與旁證',live:'即場速覽'}[id],description:'歷史連結'}));
-const pageExists = id => [...MATCH_PAGES,CUP_PAGE,...LEGACY_PAGES].some(p=>p.id===id);
+const pageExists = id => [...MATCH_PAGES,CUP_PAGE,EXTENDED_OPENING_PAGE,...LEGACY_PAGES].some(p=>p.id===id);
 const e = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const blank = (text = '待賽前核實') => `<span class="research-pending">${e(text)}</span>`;
 const field = v => v === null || v === undefined || v === '' ? blank() : e(v);
@@ -166,7 +167,7 @@ function live(ctx) {
 export function renderMatchPage(input) {
   const ctx = { ...input, dossier: input.dossier?.home === input.home.team.slug && input.dossier?.away === input.away.team.slug && input.dossier?.date === input.date ? input.dossier : null };
   const page = [...matchPages(ctx.dossier),...LEGACY_PAGES].find(p=>p.id===ctx.page) || MATCH_PAGES[0];
-  const content = {cup:cupTournament,info:matchInfo,availability,analytics:teamAnalytics,rotation,comparison:c=>c.dossier?.interview_layout==='team_columns'?resultsComparison(c):comparison(c),preview:c=>preview(c)+tactics(c)+scenarioAnalysis(c),quotes,players:c=>players(c),logs:c=>standings(c)+'<p class="match-description">只列2026/27正式賽季，包含全部38輪聯賽及已確定盃賽。比分以該隊為先；2027賽程按來源保留暫定日期或日期範圍，可能調整。</p>'+pair(c,...[c.home,c.away].map(club=>gameLog(c.dossier?.teams?.[club.team.slug]?.game_log,c.date))),standings,history,tactics,officials,live}[page.id](ctx);
+  const content = {'extended-opening':extendedOpeningBroadcast,cup:cupTournament,info:matchInfo,availability,analytics:teamAnalytics,rotation,comparison:c=>c.dossier?.interview_layout==='team_columns'?resultsComparison(c):comparison(c),preview:c=>preview(c)+tactics(c)+scenarioAnalysis(c),quotes,players:c=>players(c),logs:c=>standings(c)+'<p class="match-description">只列2026/27正式賽季，包含全部38輪聯賽及已確定盃賽。比分以該隊為先；2027賽程按來源保留暫定日期或日期範圍，可能調整。</p>'+pair(c,...[c.home,c.away].map(club=>gameLog(c.dossier?.teams?.[club.team.slug]?.game_log,c.date))),standings,history,tactics,officials,live}[page.id](ctx);
   return `<article class="panel match-panel"><header class="match-hero"><div><div class="eyebrow">MATCH CENTRE / 2026–27</div><h2>${e(ctx.home.team.name_zh)} <span>對</span> ${e(ctx.away.team.name_zh)}</h2><p>${e(page.label)} · ${e(page.description)}</p></div><div class="match-date-label">下一場評述<strong>${e(ctx.date)}</strong><span>${e(ctx.dossier?.match_info?.kickoff_hkt || '')}</span>${ctx.dossier?.match_info?.commentary?.partner?`<span class="partner-header">拍檔：${e(ctx.dossier.match_info.commentary.partner)}</span>`:''}</div></header><div class="match-content"><div class="match-status ${ctx.dossier ? 'ready' : ''}"><span>${ctx.dossier ? '本場研究' : '介面初稿・本場研究待補'}</span><p>${ctx.dossier ? `核對日期 ${e(ctx.dossier.as_of || '未註明')}。${e(ctx.dossier.coverage_note || '各項來源與截點請見內文。')}` : '可先試用頁面與切換功能。球季數據為既有館藏截點；本場訪問、傷停、預測及即時排名尚未核實。'}</p></div><div class="comparison-headings">${clubHeading(ctx.home,'home')}${clubHeading(ctx.away,'away')}</div>${page.id === 'info' ? quickRead(ctx) : ''}${content}</div></article>`;
 }
 
@@ -276,4 +277,10 @@ function cupTournament(ctx) {
  const routes=sides(ctx,(t,club)=>{const r=c.routes[club.team.slug];return `<p>${e(r.entry)}</p>${r.matches.length?r.matches.map(m=>`<div class="cup-tie"><small>${e(m.date)} · ${e(m.round)}</small><p>${e(m.team_a)} <strong>${score(m)}</strong> ${e(m.team_b)}</p><small>${e(m.outcome_note || '已晉級下一輪')}</small></div>`).join(''):'<p>種子直接入八強，沒有此前賽果。</p>'}`},'兩隊如何晉級');
  const results=`<details class="cup-results"><summary>首階段全部 ${c.results.length} 場賽果</summary><p>${e(c.result_order_note)}</p><div class="table-wrap"><table class="match-table"><thead><tr><th>日期</th><th>輪次</th><th>隊伍A</th><th>比分</th><th>隊伍B</th></tr></thead><tbody>${c.results.map(r=>`<tr><td>${e(r.date)}</td><td>${e(r.round)}</td><td>${e(r.team_a)}</td><td>${score(r)}</td><td>${e(r.team_b)}</td></tr>`).join('')}</tbody></table></div></details>`;
  return card(c.name,`<p>截至 ${e(c.as_of)}；${e(c.context_note || '八強未開賽，總比分及晉級球隊待定。')}</p>${c.rules.map(r=>`<p>${e(r)}</p>`).join('')}`)+card('淘汰賽完整籤表',bracket)+routes+card('已完成比賽',results);
+}
+
+function extendedOpeningBroadcast(ctx) {
+ const b=ctx.dossier?.match_info?.extended_opening_broadcast;
+ if(!b?.paragraphs?.length)return '';
+ return card('開賽廣告加長版',`<div id="extended-opening-broadcast" class="opening-broadcast-copy" style="font-size:1.1em;line-height:1.8">${b.paragraphs.map(p=>`<p>${e(p)}</p>`).join('')}</div>`);
 }
