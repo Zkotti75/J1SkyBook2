@@ -3,18 +3,18 @@
   "home": "urawa",
   "away": "nagoya",
   "date": "2026-12-05",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "competition": "j1",
   "interview_layout": "team_columns",
-  "coverage_note": "12月3日初版：官方17場聯賽、完整38輪賽程、65張有背號卡、44名無背號列名；本場正式名單及球證未公布。",
+  "coverage_note": "12月5日正式名單後：兩隊各11正選9後備、40張卡及六名球證已核；補最近兩場一隊J1分鐘並各對帳990。金子在後備，保沙聯賽三黃與盃賽分列；保留既有九節版面、數據截點及研究狀態。",
   "match_info": {
     "competition_zh": "2026/27日本J1聯賽・第18節",
     "kickoff_hkt": "13:00（日本14:00；播出12:55 HKT）",
     "kickoff_jst": "14:00",
     "broadcast_hkt": "12:55",
     "stadium": "埼玉2002體育場",
-    "lineups_as_of": null,
-    "selection_note": "正式正選、後備及球證尚待公布。",
+    "lineups_as_of": "2026-12-05 11:05 HKT",
+    "selection_note": "正式正選22人及後備18人已對上現有卡片；入選、實際上陣、登錄與參賽資格分開。",
     "commentary": {
       "host": "史葛・楊子滔",
       "partner": "鍾志光",
@@ -27,17 +27,56 @@
         "label": "J.League官方・第18節賽程",
         "url": "https://www.jleague.jp/j1/match/search-list/",
         "accessed_at": "2026-12-03"
+      },
+      {
+        "label": "J.League官方・12月5日正選／完整後備／六名球證",
+        "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+        "accessed_at": "2026-12-05",
+        "published_at": "2026-12-05"
       }
     ],
     "officials": {
-      "status": "pending",
-      "roles": [],
-      "note": "正式委任未公布。",
+      "status": "confirmed",
+      "checked_at_display": "2026-12-05 11:05 HKT",
+      "roles": [
+        {
+          "id": "referee",
+          "name_ja": "御厨 貴文",
+          "status": "confirmed"
+        },
+        {
+          "id": "assistant_1",
+          "name_ja": "聳城 巧",
+          "status": "confirmed"
+        },
+        {
+          "id": "assistant_2",
+          "name_ja": "津野 洋平",
+          "status": "confirmed"
+        },
+        {
+          "id": "fourth_official",
+          "name_ja": "山岡 良介",
+          "status": "confirmed"
+        },
+        {
+          "id": "var",
+          "name_ja": "福島 孝一郎",
+          "status": "confirmed"
+        },
+        {
+          "id": "avar",
+          "name_ja": "中澤 涼",
+          "status": "confirmed"
+        }
+      ],
+      "note": "J.League官方六名委任已公布。",
       "sources": [
         {
-          "label": "J.League官方・第18節賽程",
-          "url": "https://www.jleague.jp/j1/match/search-list/",
-          "accessed_at": "2026-12-03"
+          "label": "J.League官方・12月5日正選／完整後備／六名球證",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+          "accessed_at": "2026-12-05",
+          "published_at": "2026-12-05"
         }
       ]
     },
@@ -615,136 +654,457 @@
         ]
       },
       "lineup": {
-        "starters": [],
-        "bench": [],
-        "cues": [
+        "starters": [
           {
-            "text": "本場正選及全後備待公布；上仗名單只供負荷參考。",
+            "text": "#1 西川周作",
             "kind": "fact",
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-05",
             "sources": [
               {
-                "label": "J.League官方・第18節賽程",
-                "url": "https://www.jleague.jp/j1/match/search-list/",
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "1",
+            "player_id": "jleague_urawa_1",
+            "has_card": true,
+            "name_ja": "西川 周作",
+            "position": "GK",
+            "official_player_id": "400563"
+          },
+          {
+            "text": "#2 宮本優太",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "2",
+            "player_id": "jleague_urawa_2",
+            "has_card": true,
+            "name_ja": "宮本 優太",
+            "position": "DF",
+            "official_player_id": "1631769"
+          },
+          {
+            "text": "#5 根本健太",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "5",
+            "player_id": "jleague_urawa_5",
+            "has_card": true,
+            "name_ja": "根本 健太",
+            "position": "DF",
+            "official_player_id": "1636965"
+          },
+          {
+            "text": "#33 笹修大",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "33",
+            "player_id": "jleague_urawa_33",
+            "has_card": true,
+            "name_ja": "笹 修大",
+            "position": "DF",
+            "official_player_id": "1650534"
+          },
+          {
+            "text": "#13 渡邊凌磨",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "13",
+            "player_id": "jleague_urawa_13",
+            "has_card": true,
+            "name_ja": "渡邊 凌磨",
+            "position": "MF",
+            "official_player_id": "1500294"
+          },
+          {
+            "text": "#18 林幸多郎",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "18",
+            "player_id": "jleague_urawa_18",
+            "has_card": true,
+            "name_ja": "林 幸多郎",
+            "position": "MF",
+            "official_player_id": "1635337"
+          },
+          {
+            "text": "#37 植木颯",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "37",
+            "player_id": "jleague_urawa_37",
+            "has_card": true,
+            "name_ja": "植木 颯",
+            "position": "MF",
+            "official_player_id": "1641597"
+          },
+          {
+            "text": "#88 長沼洋一",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "88",
+            "player_id": "jleague_urawa_88",
+            "has_card": true,
+            "name_ja": "長沼 洋一",
+            "position": "MF",
+            "official_player_id": "1401506"
+          },
+          {
+            "text": "#10 馬菲奧斯·沙維奧",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "10",
+            "player_id": "jleague_urawa_10",
+            "has_card": true,
+            "name_ja": "マテウス サヴィオ",
+            "position": "FW",
+            "official_player_id": "1627458"
+          },
+          {
+            "text": "#36 肥田野蓮治",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "36",
+            "player_id": "jleague_urawa_36",
+            "has_card": true,
+            "name_ja": "肥田野 蓮治",
+            "position": "FW",
+            "official_player_id": "1643560"
+          },
+          {
+            "text": "#45 奧拿爾阿道",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "45",
+            "player_id": "jleague_urawa_45",
+            "has_card": true,
+            "name_ja": "オナイウ 阿道",
+            "position": "FW",
+            "official_player_id": "1400082"
+          }
+        ],
+        "bench": [
+          {
+            "text": "#44 新井榮聰",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "44",
+            "player_id": "jleague_urawa_44",
+            "has_card": true,
+            "name_ja": "新井 栄聡",
+            "position": "GK"
+          },
+          {
+            "text": "#3 丹尼路·保沙",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "3",
+            "player_id": "jleague_urawa_3",
+            "has_card": true,
+            "name_ja": "ダニーロ ボザ",
+            "position": "DF"
+          },
+          {
+            "text": "#15 工藤孝太",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "15",
+            "player_id": "jleague_urawa_15",
+            "has_card": true,
+            "name_ja": "工藤 孝太",
+            "position": "DF"
+          },
+          {
+            "text": "#7 金子拓郎",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "7",
+            "player_id": "jleague_urawa_7",
+            "has_card": true,
+            "name_ja": "金子 拓郎",
+            "position": "MF"
+          },
+          {
+            "text": "#12 瀨古樹",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "12",
+            "player_id": "jleague_urawa_12",
+            "has_card": true,
+            "name_ja": "瀬古 樹",
+            "position": "MF"
+          },
+          {
+            "text": "#25 安居海渡",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "25",
+            "player_id": "jleague_urawa_25",
+            "has_card": true,
+            "name_ja": "安居 海渡",
+            "position": "MF"
+          },
+          {
+            "text": "#39 早川隼平",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "39",
+            "player_id": "jleague_urawa_39",
+            "has_card": true,
+            "name_ja": "早川 隼平",
+            "position": "MF"
+          },
+          {
+            "text": "#17 小森飛絢",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "17",
+            "player_id": "jleague_urawa_17",
+            "has_card": true,
+            "name_ja": "小森 飛絢",
+            "position": "FW"
+          },
+          {
+            "text": "#42 南野遙海",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "42",
+            "player_id": "jleague_urawa_42",
+            "has_card": true,
+            "name_ja": "南野 遥海",
+            "position": "FW"
+          }
+        ],
+        "cues": [
+          {
+            "text": "官方正選11人、後備9人已全部對上現有球員卡；較上仗一隊J1有5名正選變動。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "text": "宮本優太、笹修大、渡邊凌磨、肥田野蓮治、奧拿爾阿道進入正選。金子拓郎7號在後備，不是缺陣；不推測安排原因。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              },
+              {
+                "label": "J.League官方・上仗賽果及換人",
+                "url": "https://www.jleague.jp/match/j1/2026/112803/",
                 "accessed_at": "2026-12-03"
               }
             ]
           }
-        ]
+        ],
+        "starting_changes_vs_previous_match": 5
       },
       "workload_absences": {
-        "pending": true
+        "pending": false,
+        "criteria": "正式名單已確認；本檔未有完整球季正選次數，不推算常規主力。以下只核對上仗正選而今日未入20人者；不是輪休判定。",
+        "confirmed_rest": [],
+        "unexplained": [
+          {
+            "text": "#32 片山瑛一：上仗一隊正選，今日未入20人；本次未取得官方缺席原因，不能標為輪休、傷患或停賽。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "32"
+          }
+        ]
       },
       "workload": {
         "match_date": "2026-11-28",
-        "as_of": "2026-12-03",
-        "minutes_note": "上仗J1名義分鐘（半場45、不含補時），共990分鐘；無上仗分鐘不等於確認休息；本場正選待公布。",
+        "as_of": "2026-12-05",
+        "minutes_note": "最近兩場一隊J1名義分鐘：半場45、不含補時，兩場各對帳990分鐘。0只代表該場一隊未上陣，U21／操練負荷尚未核，不等於確認輪休或體能充足。",
         "minutes": [
           {
             "number": "1",
             "name": "西川周作",
             "has_card": true,
             "minutes": 90,
-            "prior_minutes": null,
+            "prior_minutes": 90,
             "started": true,
             "appearance_last": true
           },
           {
-            "number": "5",
-            "name": "根本健太",
-            "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "15",
-            "name": "工藤孝太",
-            "has_card": true,
-            "minutes": 81,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "18",
-            "name": "林幸多郎",
-            "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "32",
-            "name": "片山瑛一",
-            "has_card": true,
-            "minutes": 69,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "7",
-            "name": "金子拓郎",
-            "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "25",
-            "name": "安居海渡",
-            "has_card": true,
-            "minutes": 69,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "37",
-            "name": "植木颯",
-            "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "88",
-            "name": "長沼洋一",
-            "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "10",
-            "name": "馬菲奧斯·沙維奧",
-            "has_card": true,
-            "minutes": 76,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "42",
-            "name": "南野遙海",
-            "has_card": true,
-            "minutes": 45,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "44",
-            "name": "新井榮聰",
+            "number": "2",
+            "name": "宮本優太",
             "has_card": true,
             "minutes": 0,
-            "prior_minutes": null,
+            "prior_minutes": 0,
             "started": false,
             "appearance_last": false
           },
@@ -753,16 +1113,52 @@
             "name": "丹尼路·保沙",
             "has_card": true,
             "minutes": 21,
-            "prior_minutes": null,
+            "prior_minutes": 90,
             "started": false,
             "appearance_last": true
+          },
+          {
+            "number": "5",
+            "name": "根本健太",
+            "has_card": true,
+            "minutes": 90,
+            "prior_minutes": 90,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "7",
+            "name": "金子拓郎",
+            "has_card": true,
+            "minutes": 90,
+            "prior_minutes": 76,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "10",
+            "name": "馬菲奧斯·沙維奧",
+            "has_card": true,
+            "minutes": 76,
+            "prior_minutes": 76,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "11",
+            "name": "古斯達臣",
+            "has_card": true,
+            "minutes": 0,
+            "prior_minutes": 69,
+            "started": false,
+            "appearance_last": false
           },
           {
             "number": "12",
             "name": "瀨古樹",
             "has_card": true,
             "minutes": 21,
-            "prior_minutes": null,
+            "prior_minutes": 90,
             "started": false,
             "appearance_last": true
           },
@@ -771,26 +1167,17 @@
             "name": "渡邊凌磨",
             "has_card": true,
             "minutes": 14,
-            "prior_minutes": null,
+            "prior_minutes": 76,
             "started": false,
             "appearance_last": true
           },
           {
-            "number": "33",
-            "name": "笹修大",
+            "number": "15",
+            "name": "工藤孝太",
             "has_card": true,
-            "minutes": 0,
-            "prior_minutes": null,
-            "started": false,
-            "appearance_last": false
-          },
-          {
-            "number": "39",
-            "name": "早川隼平",
-            "has_card": true,
-            "minutes": 9,
-            "prior_minutes": null,
-            "started": false,
+            "minutes": 81,
+            "prior_minutes": 21,
+            "started": true,
             "appearance_last": true
           },
           {
@@ -798,7 +1185,43 @@
             "name": "小森飛絢",
             "has_card": true,
             "minutes": 0,
-            "prior_minutes": null,
+            "prior_minutes": 0,
+            "started": false,
+            "appearance_last": false
+          },
+          {
+            "number": "18",
+            "name": "林幸多郎",
+            "has_card": true,
+            "minutes": 90,
+            "prior_minutes": 90,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "25",
+            "name": "安居海渡",
+            "has_card": true,
+            "minutes": 69,
+            "prior_minutes": 0,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "32",
+            "name": "片山瑛一",
+            "has_card": true,
+            "minutes": 69,
+            "prior_minutes": 0,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "33",
+            "name": "笹修大",
+            "has_card": true,
+            "minutes": 0,
+            "prior_minutes": 2,
             "started": false,
             "appearance_last": false
           },
@@ -807,7 +1230,43 @@
             "name": "肥田野蓮治",
             "has_card": true,
             "minutes": 0,
-            "prior_minutes": null,
+            "prior_minutes": 0,
+            "started": false,
+            "appearance_last": false
+          },
+          {
+            "number": "37",
+            "name": "植木颯",
+            "has_card": true,
+            "minutes": 90,
+            "prior_minutes": 14,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "39",
+            "name": "早川隼平",
+            "has_card": true,
+            "minutes": 9,
+            "prior_minutes": 14,
+            "started": false,
+            "appearance_last": true
+          },
+          {
+            "number": "42",
+            "name": "南野遙海",
+            "has_card": true,
+            "minutes": 45,
+            "prior_minutes": 14,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "44",
+            "name": "新井榮聰",
+            "has_card": true,
+            "minutes": 0,
+            "prior_minutes": 0,
             "started": false,
             "appearance_last": false
           },
@@ -816,8 +1275,17 @@
             "name": "奧拿爾阿道",
             "has_card": true,
             "minutes": 45,
-            "prior_minutes": null,
+            "prior_minutes": 88,
             "started": false,
+            "appearance_last": true
+          },
+          {
+            "number": "88",
+            "name": "長沼洋一",
+            "has_card": true,
+            "minutes": 90,
+            "prior_minutes": 90,
+            "started": true,
             "appearance_last": true
           }
         ],
@@ -826,17 +1294,29 @@
             "label": "J.League官方・上仗賽果及換人",
             "url": "https://www.jleague.jp/match/j1/2026/112803/",
             "accessed_at": "2026-12-03"
+          },
+          {
+            "label": "J.League官方・11月25日正選及換人",
+            "url": "https://www.jleague.jp/match/j1/2026/112507/",
+            "accessed_at": "2026-12-05"
           }
-        ]
+        ],
+        "baseline_match_date": "2026-11-25"
       },
       "registration_audit": {
         "as_of": "2026-12-03",
-        "summary": "官方公開名單55人：有背號33人全有卡（新增2張身份卡）；另22人無一隊背號，未虛構背號；本場選拔待公布。",
+        "summary": "官方公開名單55人：有背號33人全有卡（新增2張身份卡）；另22人無一隊背號，未虛構背號；本場官方20人已對卡。",
         "sources": [
           {
             "label": "J.League官方・球員名單及17場聯賽數據",
             "url": "https://www.jleague.jp/club/urawa/player/",
             "accessed_at": "2026-12-03"
+          },
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
           }
         ],
         "players": [
@@ -844,201 +1324,234 @@
             "number": "6",
             "name": "山根 視来",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "15",
             "name": "工藤 孝太",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "18",
             "name": "林 幸多郎",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "28",
             "name": "田中 義峯",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "31",
             "name": "稲垣 篤志",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "32",
             "name": "片山 瑛一",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "34",
             "name": "田中 玲音",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "40",
             "name": "ルカ ディドゥリカ",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "47",
             "name": "高橋 温郎",
             "registration": "二種登錄",
             "card_status": "identity_only",
-            "name_zh": "高橋温郎"
+            "name_zh": "高橋温郎",
+            "selected_for_match": false
           },
           {
             "number": "7",
             "name": "金子 拓郎",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "8",
             "name": "水沼 宏太",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "10",
             "name": "マテウス サヴィオ",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "11",
             "name": "サミュエル グスタフソン",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "12",
             "name": "瀬古 樹",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "13",
             "name": "渡邊 凌磨",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "25",
             "name": "安居 海渡",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "29",
             "name": "堀内 陽太",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "33",
             "name": "笹 修大",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "37",
             "name": "植木 颯",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "39",
             "name": "早川 隼平",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "43",
             "name": "和田 武士",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "46",
             "name": "中村 虎太郎",
             "registration": "二種登錄",
             "card_status": "identity_only",
-            "name_zh": "中村虎太郎"
+            "name_zh": "中村虎太郎",
+            "selected_for_match": false
           },
           {
             "number": "88",
             "name": "長沼 洋一",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "17",
             "name": "小森 飛絢",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "36",
             "name": "肥田野 蓮治",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "42",
             "name": "南野 遥海",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "45",
             "name": "オナイウ 阿道",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "1",
             "name": "西川 周作",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "23",
             "name": "福井 光輝",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "44",
             "name": "新井 栄聡",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "2",
             "name": "宮本 優太",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "3",
             "name": "ダニーロ ボザ",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "5",
             "name": "根本 健太",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           }
         ],
         "unnumbered": [
@@ -1218,7 +1731,8 @@
             "weight": 61,
             "registration": "官方列名；一隊背號及本場資格未確認"
           }
-        ]
+        ],
+        "selection_checked_at": "2026-12-05 11:05 HKT"
       },
       "form": [
         {
@@ -1312,7 +1826,40 @@
         }
       ],
       "injuries": [],
-      "yellow_risk": [],
+      "yellow_risk": [
+        {
+          "text": "#3 丹尼路·保沙：本季常規J1累積3黃（9月2日福岡、9月6日鹿島、11月28日清水），再領1黃達4黃停賽門檻。10月28日聯賽盃對名古屋的1黃分開計，不能加成聯賽4黃；今日在後備。",
+          "kind": "fact",
+          "as_of": "2026-12-05",
+          "sources": [
+            {
+              "label": "J.League保沙官方逐場紀錄・12月4日更新，聯賽／盃賽分列",
+              "url": "https://www.jleague.jp/player/1651281/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "浦和官方・曺貴裁12月3日記者會",
+              "url": "https://www.urawa-reds.co.jp/topteamtopics/9030469.html",
+              "accessed_at": "2026-12-05",
+              "published_at": "2026-12-03"
+            },
+            {
+              "label": "J.League官方・12月5日正選／完整後備／六名球證",
+              "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+              "accessed_at": "2026-12-05",
+              "published_at": "2026-12-05"
+            }
+          ],
+          "number": "3",
+          "competition": "J1",
+          "effective_yellows": 3,
+          "suspension_threshold": 4,
+          "remaining_to_suspension": 1,
+          "yellow_cards": 3,
+          "verification_status": "verified",
+          "active_accumulation": true
+        }
+      ],
       "transfers": [
         {
           "text": "自史葛上次9月13日評述浦和對岡山以來，現有轉會紀錄未見一隊球員離隊、外借或新成年球員加盟。11月19日公布中村虎太郎、高橋温郎、小川直澄及マルコム アレックス恵太四名青年球員職業合約，2027年1月1日生效；不等同12月5日已成為職業球員或確認入選。",
@@ -1648,6 +2195,61 @@
           "goals_for": 12,
           "goals_against": 21
         }
+      },
+      "formation": {
+        "shape": "4-1-2-3",
+        "label": "12月5日J.League正式名單陣式圖；實際跑位另觀察。",
+        "as_of": "2026-12-05",
+        "players": [
+          {
+            "number": "36",
+            "name": "肥田野蓮治"
+          },
+          {
+            "number": "45",
+            "name": "奧拿爾阿道"
+          },
+          {
+            "number": "10",
+            "name": "馬菲奧斯·沙維奧"
+          },
+          {
+            "number": "33",
+            "name": "笹修大"
+          },
+          {
+            "number": "13",
+            "name": "渡邊凌磨"
+          },
+          {
+            "number": "37",
+            "name": "植木颯"
+          },
+          {
+            "number": "18",
+            "name": "林幸多郎"
+          },
+          {
+            "number": "2",
+            "name": "宮本優太"
+          },
+          {
+            "number": "5",
+            "name": "根本健太"
+          },
+          {
+            "number": "88",
+            "name": "長沼洋一"
+          }
+        ],
+        "sources": [
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          }
+        ]
       }
     },
     "nagoya": {
@@ -2107,38 +2709,472 @@
         ]
       },
       "lineup": {
-        "starters": [],
-        "bench": [],
-        "cues": [
+        "starters": [
           {
-            "text": "本場正選及全後備待公布；上仗名單只供負荷參考。",
+            "text": "#1 舒密特・丹尼爾",
             "kind": "fact",
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-05",
             "sources": [
               {
-                "label": "J.League官方・第18節賽程",
-                "url": "https://www.jleague.jp/j1/match/search-list/",
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "1",
+            "player_id": "nagoya_1",
+            "has_card": true,
+            "name_ja": "シュミット ダニエル",
+            "position": "GK",
+            "official_player_id": "1000669"
+          },
+          {
+            "text": "#3 佐藤瑤大",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "3",
+            "player_id": "nagoya_3",
+            "has_card": true,
+            "name_ja": "佐藤 瑶大",
+            "position": "DF",
+            "official_player_id": "1630125"
+          },
+          {
+            "text": "#31 高嶺朋樹",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "31",
+            "player_id": "nagoya_31",
+            "has_card": true,
+            "name_ja": "高嶺 朋樹",
+            "position": "DF",
+            "official_player_id": "1625563"
+          },
+          {
+            "text": "#70 原輝綺",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "70",
+            "player_id": "nagoya_70",
+            "has_card": true,
+            "name_ja": "原 輝綺",
+            "position": "DF",
+            "official_player_id": "1600025"
+          },
+          {
+            "text": "#10 馬菲奧斯・卡斯度",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "10",
+            "player_id": "nagoya_10",
+            "has_card": true,
+            "name_ja": "マテウス カストロ",
+            "position": "MF",
+            "official_player_id": "1401498"
+          },
+          {
+            "text": "#14 森島司",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "14",
+            "player_id": "nagoya_14",
+            "has_card": true,
+            "name_ja": "森島 司",
+            "position": "MF",
+            "official_player_id": "1502575"
+          },
+          {
+            "text": "#15 稻垣祥",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "15",
+            "player_id": "nagoya_15",
+            "has_card": true,
+            "name_ja": "稲垣 祥",
+            "position": "MF",
+            "official_player_id": "1400047"
+          },
+          {
+            "text": "#27 中山克廣",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "27",
+            "player_id": "nagoya_27",
+            "has_card": true,
+            "name_ja": "中山 克広",
+            "position": "MF",
+            "official_player_id": "1624306"
+          },
+          {
+            "text": "#18 永井謙佑",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "18",
+            "player_id": "nagoya_18",
+            "has_card": true,
+            "name_ja": "永井 謙佑",
+            "position": "FW",
+            "official_player_id": "801348"
+          },
+          {
+            "text": "#22 木村勇大",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "22",
+            "player_id": "nagoya_22",
+            "has_card": true,
+            "name_ja": "木村 勇大",
+            "position": "FW",
+            "official_player_id": "1633622"
+          },
+          {
+            "text": "#58 小屋松知哉",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "58",
+            "player_id": "nagoya_58",
+            "has_card": true,
+            "name_ja": "小屋松 知哉",
+            "position": "FW",
+            "official_player_id": "1400056"
+          }
+        ],
+        "bench": [
+          {
+            "text": "#35 比沙奴・亞歷山大幸冬堀尾",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "35",
+            "player_id": "nagoya_35",
+            "has_card": true,
+            "name_ja": "ピサノ アレックス幸冬堀尾",
+            "position": "GK"
+          },
+          {
+            "text": "#2 野上結貴",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "2",
+            "player_id": "nagoya_2",
+            "has_card": true,
+            "name_ja": "野上 結貴",
+            "position": "DF"
+          },
+          {
+            "text": "#37 久保遙夢",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "37",
+            "player_id": "nagoya_37",
+            "has_card": true,
+            "name_ja": "久保 遥夢",
+            "position": "DF"
+          },
+          {
+            "text": "#55 德元悠平",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "55",
+            "player_id": "nagoya_55",
+            "has_card": true,
+            "name_ja": "徳元 悠平",
+            "position": "DF"
+          },
+          {
+            "text": "#17 內田宅哉",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "17",
+            "player_id": "nagoya_17",
+            "has_card": true,
+            "name_ja": "内田 宅哉",
+            "position": "MF"
+          },
+          {
+            "text": "#33 菊地泰智",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "33",
+            "player_id": "nagoya_33",
+            "has_card": true,
+            "name_ja": "菊地 泰智",
+            "position": "MF"
+          },
+          {
+            "text": "#41 小野雅史",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "41",
+            "player_id": "nagoya_41",
+            "has_card": true,
+            "name_ja": "小野 雅史",
+            "position": "MF"
+          },
+          {
+            "text": "#11 山岸祐也",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "11",
+            "player_id": "nagoya_11",
+            "has_card": true,
+            "name_ja": "山岸 祐也",
+            "position": "FW"
+          },
+          {
+            "text": "#30 杉浦駿吾",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "30",
+            "player_id": "nagoya_30",
+            "has_card": true,
+            "name_ja": "杉浦 駿吾",
+            "position": "FW"
+          }
+        ],
+        "cues": [
+          {
+            "text": "官方正選11人、後備9人已全部對上現有球員卡；較上仗一隊J1有4名正選變動。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "text": "馬菲奧斯・卡斯度、森島司、永井謙佑、小屋松知哉進入正選；和泉龍司7號與甲田英將19號未入20人，未取得官方原因，不寫成受傷或輪休。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              },
+              {
+                "label": "J.League官方・上仗賽果及換人",
+                "url": "https://www.jleague.jp/match/j1/2026/112904/",
                 "accessed_at": "2026-12-03"
               }
             ]
           }
-        ]
+        ],
+        "starting_changes_vs_previous_match": 4
       },
       "workload_absences": {
-        "pending": true
+        "pending": false,
+        "criteria": "正式名單已確認；本檔未有完整球季正選次數，不推算常規主力。以下只核對上仗正選而今日未入20人者；不是輪休判定。",
+        "confirmed_rest": [],
+        "unexplained": [
+          {
+            "text": "#7 和泉龍司：上仗一隊正選，今日未入20人；本次未取得官方缺席原因，不能標為輪休、傷患或停賽。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "7"
+          },
+          {
+            "text": "#19 甲田英將：上仗一隊正選，今日未入20人；本次未取得官方缺席原因，不能標為輪休、傷患或停賽。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ],
+            "number": "19"
+          }
+        ]
       },
       "workload": {
         "match_date": "2026-11-29",
-        "as_of": "2026-12-03",
-        "minutes_note": "上仗J1名義分鐘（半場45、不含補時），共990分鐘；無上仗分鐘不等於確認休息；本場正選待公布。",
+        "as_of": "2026-12-05",
+        "minutes_note": "最近兩場一隊J1名義分鐘：半場45、不含補時，兩場各對帳990分鐘。0只代表該場一隊未上陣，U21／操練負荷尚未核，不等於確認輪休或體能充足。",
         "minutes": [
           {
             "number": "1",
             "name": "舒密特・丹尼爾",
             "has_card": true,
             "minutes": 90,
-            "prior_minutes": null,
+            "prior_minutes": 90,
             "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "2",
+            "name": "野上結貴",
+            "has_card": true,
+            "minutes": 25,
+            "prior_minutes": 45,
+            "started": false,
             "appearance_last": true
           },
           {
@@ -2146,25 +3182,7 @@
             "name": "佐藤瑤大",
             "has_card": true,
             "minutes": 65,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "31",
-            "name": "高嶺朋樹",
-            "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "70",
-            "name": "原輝綺",
-            "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
+            "prior_minutes": 45,
             "started": true,
             "appearance_last": true
           },
@@ -2173,53 +3191,17 @@
             "name": "和泉龍司",
             "has_card": true,
             "minutes": 73,
-            "prior_minutes": null,
+            "prior_minutes": 82,
             "started": true,
             "appearance_last": true
           },
           {
-            "number": "15",
-            "name": "稻垣祥",
+            "number": "10",
+            "name": "馬菲奧斯・卡斯度",
             "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "17",
-            "name": "內田宅哉",
-            "has_card": true,
-            "minutes": 45,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "19",
-            "name": "甲田英將",
-            "has_card": true,
-            "minutes": 81,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "22",
-            "name": "木村勇大",
-            "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
-            "started": true,
-            "appearance_last": true
-          },
-          {
-            "number": "27",
-            "name": "中山克廣",
-            "has_card": true,
-            "minutes": 90,
-            "prior_minutes": null,
-            "started": true,
+            "minutes": 17,
+            "prior_minutes": 19,
+            "started": false,
             "appearance_last": true
           },
           {
@@ -2227,34 +3209,16 @@
             "name": "山岸祐也",
             "has_card": true,
             "minutes": 73,
-            "prior_minutes": null,
+            "prior_minutes": 45,
             "started": true,
             "appearance_last": true
           },
           {
-            "number": "35",
-            "name": "比沙奴・亞歷山大幸冬堀尾",
+            "number": "13",
+            "name": "藤井陽也",
             "has_card": true,
             "minutes": 0,
-            "prior_minutes": null,
-            "started": false,
-            "appearance_last": false
-          },
-          {
-            "number": "2",
-            "name": "野上結貴",
-            "has_card": true,
-            "minutes": 25,
-            "prior_minutes": null,
-            "started": false,
-            "appearance_last": true
-          },
-          {
-            "number": "55",
-            "name": "德元悠平",
-            "has_card": true,
-            "minutes": 0,
-            "prior_minutes": null,
+            "prior_minutes": 90,
             "started": false,
             "appearance_last": false
           },
@@ -2263,8 +3227,80 @@
             "name": "森島司",
             "has_card": true,
             "minutes": 45,
-            "prior_minutes": null,
+            "prior_minutes": 0,
             "started": false,
+            "appearance_last": true
+          },
+          {
+            "number": "15",
+            "name": "稻垣祥",
+            "has_card": true,
+            "minutes": 90,
+            "prior_minutes": 90,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "17",
+            "name": "內田宅哉",
+            "has_card": true,
+            "minutes": 45,
+            "prior_minutes": 8,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "18",
+            "name": "永井謙佑",
+            "has_card": true,
+            "minutes": 17,
+            "prior_minutes": 45,
+            "started": false,
+            "appearance_last": true
+          },
+          {
+            "number": "19",
+            "name": "甲田英將",
+            "has_card": true,
+            "minutes": 81,
+            "prior_minutes": 71,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "22",
+            "name": "木村勇大",
+            "has_card": true,
+            "minutes": 90,
+            "prior_minutes": 71,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "27",
+            "name": "中山克廣",
+            "has_card": true,
+            "minutes": 90,
+            "prior_minutes": 90,
+            "started": true,
+            "appearance_last": true
+          },
+          {
+            "number": "30",
+            "name": "杉浦駿吾",
+            "has_card": true,
+            "minutes": 0,
+            "prior_minutes": 0,
+            "started": false,
+            "appearance_last": false
+          },
+          {
+            "number": "31",
+            "name": "高嶺朋樹",
+            "has_card": true,
+            "minutes": 90,
+            "prior_minutes": 90,
+            "started": true,
             "appearance_last": true
           },
           {
@@ -2272,7 +3308,25 @@
             "name": "菊地泰智",
             "has_card": true,
             "minutes": 0,
-            "prior_minutes": null,
+            "prior_minutes": 0,
+            "started": false,
+            "appearance_last": false
+          },
+          {
+            "number": "35",
+            "name": "比沙奴・亞歷山大幸冬堀尾",
+            "has_card": true,
+            "minutes": 0,
+            "prior_minutes": 0,
+            "started": false,
+            "appearance_last": false
+          },
+          {
+            "number": "37",
+            "name": "久保遙夢",
+            "has_card": true,
+            "minutes": 0,
+            "prior_minutes": 0,
             "started": false,
             "appearance_last": false
           },
@@ -2281,7 +3335,16 @@
             "name": "小野雅史",
             "has_card": true,
             "minutes": 0,
-            "prior_minutes": null,
+            "prior_minutes": 0,
+            "started": false,
+            "appearance_last": false
+          },
+          {
+            "number": "55",
+            "name": "德元悠平",
+            "has_card": true,
+            "minutes": 0,
+            "prior_minutes": 0,
             "started": false,
             "appearance_last": false
           },
@@ -2290,26 +3353,17 @@
             "name": "小屋松知哉",
             "has_card": true,
             "minutes": 9,
-            "prior_minutes": null,
+            "prior_minutes": 19,
             "started": false,
             "appearance_last": true
           },
           {
-            "number": "10",
-            "name": "馬菲奧斯・卡斯度",
+            "number": "70",
+            "name": "原輝綺",
             "has_card": true,
-            "minutes": 17,
-            "prior_minutes": null,
-            "started": false,
-            "appearance_last": true
-          },
-          {
-            "number": "18",
-            "name": "永井謙佑",
-            "has_card": true,
-            "minutes": 17,
-            "prior_minutes": null,
-            "started": false,
+            "minutes": 90,
+            "prior_minutes": 90,
+            "started": true,
             "appearance_last": true
           }
         ],
@@ -2318,17 +3372,29 @@
             "label": "J.League官方・上仗賽果及換人",
             "url": "https://www.jleague.jp/match/j1/2026/112904/",
             "accessed_at": "2026-12-03"
+          },
+          {
+            "label": "J.League官方・11月25日正選及換人",
+            "url": "https://www.jleague.jp/match/j1/2026/112502/",
+            "accessed_at": "2026-12-05"
           }
-        ]
+        ],
+        "baseline_match_date": "2026-11-25"
       },
       "registration_audit": {
         "as_of": "2026-12-03",
-        "summary": "官方公開名單54人：有背號32人全有卡（新增5張身份卡）；另22人無一隊背號，未虛構背號；本場選拔待公布。",
+        "summary": "官方公開名單54人：有背號32人全有卡（新增5張身份卡）；另22人無一隊背號，未虛構背號；本場官方20人已對卡。",
         "sources": [
           {
             "label": "J.League官方・球員名單及17場聯賽數據",
             "url": "https://www.jleague.jp/club/nagoya/player/",
             "accessed_at": "2026-12-03"
+          },
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
           }
         ],
         "players": [
@@ -2336,198 +3402,230 @@
             "number": "37",
             "name": "久保 遥夢",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "44",
             "name": "白男川 羚斗",
             "registration": "二種登錄",
             "card_status": "identity_only",
-            "name_zh": "白男川羚斗"
+            "name_zh": "白男川羚斗",
+            "selected_for_match": false
           },
           {
             "number": "45",
             "name": "オディケ チソン太地",
             "registration": "二種登錄",
             "card_status": "identity_only",
-            "name_zh": "奇松·奧迪克"
+            "name_zh": "奇松·奧迪克",
+            "selected_for_match": false
           },
           {
             "number": "46",
             "name": "大磯 竜輝",
             "registration": "特別指定",
             "card_status": "identity_only",
-            "name_zh": "大磯竜輝"
+            "name_zh": "大磯竜輝",
+            "selected_for_match": false
           },
           {
             "number": "47",
             "name": "竹内 悠三",
             "registration": "二種登錄",
             "card_status": "identity_only",
-            "name_zh": "竹内悠三"
+            "name_zh": "竹内悠三",
+            "selected_for_match": false
           },
           {
             "number": "55",
             "name": "徳元 悠平",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "70",
             "name": "原 輝綺",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "7",
             "name": "和泉 竜司",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "9",
             "name": "浅野 雄也",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "14",
             "name": "森島 司",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "15",
             "name": "稲垣 祥",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "17",
             "name": "内田 宅哉",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "19",
             "name": "甲田 英將",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "27",
             "name": "中山 克広",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "31",
             "name": "高嶺 朋樹",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "33",
             "name": "菊地 泰智",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "41",
             "name": "小野 雅史",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "49",
             "name": "深谷 朔共",
             "registration": "二種登錄",
             "card_status": "identity_only",
-            "name_zh": "深谷朔共"
+            "name_zh": "深谷朔共",
+            "selected_for_match": false
           },
           {
             "number": "58",
             "name": "小屋松 知哉",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "10",
             "name": "マテウス カストロ",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "11",
             "name": "山岸 祐也",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "18",
             "name": "永井 謙佑",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "22",
             "name": "木村 勇大",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "25",
             "name": "マルクス ヴィニシウス",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "30",
             "name": "杉浦 駿吾",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "1",
             "name": "シュミット ダニエル",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "16",
             "name": "武田 洋平",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "35",
             "name": "ピサノ アレックス幸冬堀尾",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "36",
             "name": "萩 裕陽",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           },
           {
             "number": "2",
             "name": "野上 結貴",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "3",
             "name": "佐藤 瑶大",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": true
           },
           {
             "number": "13",
             "name": "藤井 陽也",
             "registration": "官方列名",
-            "card_status": "existing"
+            "card_status": "existing",
+            "selected_for_match": false
           }
         ],
         "unnumbered": [
@@ -2707,7 +3805,8 @@
             "weight": 70,
             "registration": "官方列名；一隊背號及本場資格未確認"
           }
-        ]
+        ],
+        "selection_checked_at": "2026-12-05 11:05 HKT"
       },
       "form": [
         {
@@ -3104,6 +4203,61 @@
           "goals_for": 9,
           "goals_against": 14
         }
+      },
+      "formation": {
+        "shape": "3-4-2-1",
+        "label": "12月5日J.League正式名單陣式圖；實際跑位另觀察。",
+        "as_of": "2026-12-05",
+        "players": [
+          {
+            "number": "18",
+            "name": "永井謙佑"
+          },
+          {
+            "number": "22",
+            "name": "木村勇大"
+          },
+          {
+            "number": "58",
+            "name": "小屋松知哉"
+          },
+          {
+            "number": "10",
+            "name": "馬菲奧斯・卡斯度"
+          },
+          {
+            "number": "15",
+            "name": "稻垣祥"
+          },
+          {
+            "number": "14",
+            "name": "森島司"
+          },
+          {
+            "number": "27",
+            "name": "中山克廣"
+          },
+          {
+            "number": "70",
+            "name": "原輝綺"
+          },
+          {
+            "number": "3",
+            "name": "佐藤瑤大"
+          },
+          {
+            "number": "31",
+            "name": "高嶺朋樹"
+          }
+        ],
+        "sources": [
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          }
+        ]
       }
     }
   },
@@ -4441,11 +5595,28 @@
           "category": "last_game"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "浦和・曺貴裁賽前記者會",
+      "entries": [
+        {
+          "speaker": "曺貴裁",
+          "role": "監督",
+          "published_at": "2026-12-03",
+          "outlet": "浦和官方記者會・本人回憶摘要",
+          "url": "https://www.urawa-reds.co.jp/topteamtopics/9030469.html",
+          "paraphrase_zh": "曺回憶2012年初任湘南領隊時，在宮崎與浦和踢四節30分鐘熱身，輸1–5；賽後柏度域鼓勵他繼續追求攻勢足球，這句話一直留在心中。他表示本週重點是重拾浦和自身打法，不只被動配合對手。",
+          "quote_ja": null,
+          "quote_zh": null,
+          "team_slug": "urawa",
+          "context": "pre_match",
+          "category": "upcoming"
+        }
+      ]
     }
   ],
-  "quote_status": {
-    "note": "名古屋最新訪問待補"
-  },
+  "quote_status": "保留11月28日賽後；加入12月3日曺賽前記者會摘要，發言日與查閱日分列；名古屋最新訪問仍未補齊。",
   "preview": {
     "cues": [
       {
@@ -4554,25 +5725,88 @@
             ]
           }
         ]
+      },
+      {
+        "title": "正式名單後・今日人腳觀察",
+        "paragraphs": [
+          {
+            "text": "浦和金子拓郎留後備，肥田野蓮治同奧拿爾阿道正選；名古屋馬菲奧斯・卡斯度、小屋松知哉、永井謙佑同森島司正選。呢啲係官方選拔，唔以舊前瞻或上仗名單代替。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "text": "浦和有五名、名古屋四名正選變動。先睇兩邊出波及前場接應點點樣配合；兩場分鐘只係一隊使用紀錄，唔能夠代替醫療或U21負荷資料。",
+            "kind": "analysis",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-05"
+              }
+            ]
+          }
+        ]
       }
     ]
   },
-  "opening_checks": [],
+  "opening_checks": [
+    {
+      "text": "完整40人已對卡；金子拓郎是後備，開賽後再按實際換人分辨入選與上陣。",
+      "kind": "fact",
+      "as_of": "2026-12-05",
+      "sources": [
+        {
+          "label": "J.League官方・12月5日正選／完整後備／六名球證",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+          "accessed_at": "2026-12-05",
+          "published_at": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "text": "保沙本季J1三黃與聯賽盃黃牌分開；未知缺席原因及U21額外負荷不作猜測。",
+      "kind": "fact",
+      "as_of": "2026-12-05",
+      "sources": [
+        {
+          "label": "J.League官方・12月5日正選／完整後備／六名球證",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+          "accessed_at": "2026-12-05",
+          "published_at": "2026-12-05"
+        },
+        {
+          "label": "J.League保沙官方逐場紀錄・12月4日更新，聯賽／盃賽分列",
+          "url": "https://www.jleague.jp/player/1651281/",
+          "accessed_at": "2026-12-05"
+        }
+      ]
+    }
+  ],
   "scenarios": {},
   "coverage_gaps": [
-    "12月5日正式名單、球證與判罰統計尚待官方公布。",
-    "最新傷患、累積黃牌、兩場U21額外負荷、完整盃賽路線與進階數據尚需補核。",
+    "本場完整40人及六名球證已確認；主球證完整判罰統計與球場實測天氣仍待核。",
+    "兩場一隊J1負荷已補；U21額外負荷、最新醫療、其他球員有效累積黃牌、完整盃賽路線與進階數據仍有缺口。",
     "7張新卡為身份卡；兩隊44名無背號列名不等於一隊參賽資格；完整成人履歷待確認；七人評述顯示名已獲使用者確認。"
   ],
   "section_status": {
-    "info": "已核對賽程及評述安排；球證待公布",
-    "quotes": "浦和賽後已補，名古屋待補",
+    "info": "12月5日官方40人及六名球證已核；兩場一隊分鐘已對帳，未知原因與其他缺口明示。",
+    "quotes": "新增12月3日曺賽前記者會摘要；名古屋新訪問未補齊。",
     "comparison": "官方完整榜與38輪賽程",
-    "availability": "11月30日紀律公告；傷患待核",
+    "availability": "12月5日官方40人及六名球證已核；兩場一隊分鐘已對帳，未知原因與其他缺口明示。",
     "analytics": "部分已核",
-    "rotation": "上仗990分鐘；本場選拔未公布",
-    "players": "65張有號碼卡；44名無號碼另列",
-    "preview": "初版",
+    "rotation": "12月5日官方40人及六名球證已核；兩場一隊分鐘已對帳，未知原因與其他缺口明示。",
+    "players": "12月5日官方40人及六名球證已核；兩場一隊分鐘已對帳，未知原因與其他缺口明示。",
+    "preview": "12月5日官方40人及六名球證已核；兩場一隊分鐘已對帳，未知原因與其他缺口明示。",
     "logs": "38輪聯賽；盃賽部分",
     "cup": "聯賽盃路線保留，天皇盃待完整核對"
   },
@@ -4592,41 +5826,374 @@
     }
   ],
   "research_sweep": {
-    "as_of": "2026-12-03",
-    "stage": "initial_preparation",
+    "as_of": "2026-12-05",
+    "stage": "official_lineups_verified",
     "registration_count": 65,
-    "selection_status": "pending"
+    "selection_status": "confirmed",
+    "checked_at": "2026-12-05 11:05 HKT",
+    "scope": "本場40人／六球證、兩場一隊負荷、保沙紀律與曺賽前摘要；不改永久卡或研究隊列。",
+    "matchday_handoff": {
+      "verified_selected_cards": 40,
+      "missing_cards": 0,
+      "sources": [
+        {
+          "label": "J.League官方・12月5日正選／完整後備／六名球證",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+          "accessed_at": "2026-12-05",
+          "published_at": "2026-12-05"
+        },
+        {
+          "label": "J.League保沙官方逐場紀錄・12月4日更新，聯賽／盃賽分列",
+          "url": "https://www.jleague.jp/player/1651281/",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "浦和官方・曺貴裁12月3日記者會",
+          "url": "https://www.urawa-reds.co.jp/topteamtopics/9030469.html",
+          "accessed_at": "2026-12-05",
+          "published_at": "2026-12-03"
+        }
+      ],
+      "remaining": [
+        "U21額外負荷未核",
+        "本場球證完整判罰統計待逐場覆核",
+        "名古屋7／19及浦和32缺席原因未確認",
+        "Gmail本次工具仍要求未提供的link_id，未重新讀取；保留既有已確認編排"
+      ]
+    }
   },
   "participant_card_audit": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-05",
     "teams": {
       "urawa": {
         "source": {
-          "label": "J.League官方・上仗賽果及換人",
-          "url": "https://www.jleague.jp/match/j1/2026/112803/",
-          "accessed_at": "2026-12-03"
+          "label": "J.League官方・12月5日正選／完整後備／六名球證",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+          "accessed_at": "2026-12-05",
+          "published_at": "2026-12-05"
         },
-        "actual_participants": 16,
-        "linked_cards": 16,
+        "announced_players": 20,
+        "starters": 11,
+        "bench": 9,
+        "linked_cards": 20,
         "missing_cards": [],
-        "selection_date": "2026-11-28",
-        "matchday_selection_pending": true,
-        "biography_note": "上仗20名選拔全部有卡；本場未公布。"
+        "selection_date": "2026-12-05",
+        "matchday_selection_pending": false,
+        "existing_verified_cards": 20,
+        "players": [
+          {
+            "number": "1",
+            "player_id": "jleague_urawa_1",
+            "name_ja": "西川 周作",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "2",
+            "player_id": "jleague_urawa_2",
+            "name_ja": "宮本 優太",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "5",
+            "player_id": "jleague_urawa_5",
+            "name_ja": "根本 健太",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "33",
+            "player_id": "jleague_urawa_33",
+            "name_ja": "笹 修大",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "13",
+            "player_id": "jleague_urawa_13",
+            "name_ja": "渡邊 凌磨",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "18",
+            "player_id": "jleague_urawa_18",
+            "name_ja": "林 幸多郎",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "37",
+            "player_id": "jleague_urawa_37",
+            "name_ja": "植木 颯",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "88",
+            "player_id": "jleague_urawa_88",
+            "name_ja": "長沼 洋一",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "10",
+            "player_id": "jleague_urawa_10",
+            "name_ja": "マテウス サヴィオ",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "36",
+            "player_id": "jleague_urawa_36",
+            "name_ja": "肥田野 蓮治",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "45",
+            "player_id": "jleague_urawa_45",
+            "name_ja": "オナイウ 阿道",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "44",
+            "player_id": "jleague_urawa_44",
+            "name_ja": "新井 栄聡",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "3",
+            "player_id": "jleague_urawa_3",
+            "name_ja": "ダニーロ ボザ",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "15",
+            "player_id": "jleague_urawa_15",
+            "name_ja": "工藤 孝太",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "7",
+            "player_id": "jleague_urawa_7",
+            "name_ja": "金子 拓郎",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "12",
+            "player_id": "jleague_urawa_12",
+            "name_ja": "瀬古 樹",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "25",
+            "player_id": "jleague_urawa_25",
+            "name_ja": "安居 海渡",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "39",
+            "player_id": "jleague_urawa_39",
+            "name_ja": "早川 隼平",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "17",
+            "player_id": "jleague_urawa_17",
+            "name_ja": "小森 飛絢",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "42",
+            "player_id": "jleague_urawa_42",
+            "name_ja": "南野 遥海",
+            "existing_card_status": "verified"
+          }
+        ],
+        "biography_note": "核對本場選拔與既有卡片；沒有重新認證全部傳記、沒有修改球員研究狀態。"
       },
       "nagoya": {
         "source": {
-          "label": "J.League官方・上仗賽果及換人",
-          "url": "https://www.jleague.jp/match/j1/2026/112904/",
-          "accessed_at": "2026-12-03"
+          "label": "J.League官方・12月5日正選／完整後備／六名球證",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+          "accessed_at": "2026-12-05",
+          "published_at": "2026-12-05"
         },
-        "actual_participants": 16,
-        "linked_cards": 16,
+        "announced_players": 20,
+        "starters": 11,
+        "bench": 9,
+        "linked_cards": 20,
         "missing_cards": [],
-        "selection_date": "2026-11-29",
-        "matchday_selection_pending": true,
-        "biography_note": "上仗20名選拔全部有卡；本場未公布。"
+        "selection_date": "2026-12-05",
+        "matchday_selection_pending": false,
+        "existing_verified_cards": 20,
+        "players": [
+          {
+            "number": "1",
+            "player_id": "nagoya_1",
+            "name_ja": "シュミット ダニエル",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "3",
+            "player_id": "nagoya_3",
+            "name_ja": "佐藤 瑶大",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "31",
+            "player_id": "nagoya_31",
+            "name_ja": "高嶺 朋樹",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "70",
+            "player_id": "nagoya_70",
+            "name_ja": "原 輝綺",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "10",
+            "player_id": "nagoya_10",
+            "name_ja": "マテウス カストロ",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "14",
+            "player_id": "nagoya_14",
+            "name_ja": "森島 司",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "15",
+            "player_id": "nagoya_15",
+            "name_ja": "稲垣 祥",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "27",
+            "player_id": "nagoya_27",
+            "name_ja": "中山 克広",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "18",
+            "player_id": "nagoya_18",
+            "name_ja": "永井 謙佑",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "22",
+            "player_id": "nagoya_22",
+            "name_ja": "木村 勇大",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "58",
+            "player_id": "nagoya_58",
+            "name_ja": "小屋松 知哉",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "35",
+            "player_id": "nagoya_35",
+            "name_ja": "ピサノ アレックス幸冬堀尾",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "2",
+            "player_id": "nagoya_2",
+            "name_ja": "野上 結貴",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "37",
+            "player_id": "nagoya_37",
+            "name_ja": "久保 遥夢",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "55",
+            "player_id": "nagoya_55",
+            "name_ja": "徳元 悠平",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "17",
+            "player_id": "nagoya_17",
+            "name_ja": "内田 宅哉",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "33",
+            "player_id": "nagoya_33",
+            "name_ja": "菊地 泰智",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "41",
+            "player_id": "nagoya_41",
+            "name_ja": "小野 雅史",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "11",
+            "player_id": "nagoya_11",
+            "name_ja": "山岸 祐也",
+            "existing_card_status": "verified"
+          },
+          {
+            "number": "30",
+            "player_id": "nagoya_30",
+            "name_ja": "杉浦 駿吾",
+            "existing_card_status": "verified"
+          }
+        ],
+        "biography_note": "核對本場選拔與既有卡片；沒有重新認證全部傳記、沒有修改球員研究狀態。",
+        "name_alias_note": {
+          "number": "35",
+          "official_match_name": "ピサノ アレックス幸冬堀尾",
+          "club_card_name": "ピサノ アレクサンドレ 幸冬 堀尾",
+          "note": "同一名古屋35號門將，生日2006年1月10日一致；保留既定中文顯示名。",
+          "sources": [
+            {
+              "label": "J.League本人頁",
+              "url": "https://www.jleague.jp/player/1645017/",
+              "accessed_at": "2026-12-05"
+            },
+            {
+              "label": "名古屋官方升格公告",
+              "url": "https://nagoya-grampus.jp/news/pressrelease/2023/0816u-18-31.php",
+              "accessed_at": "2026-12-05"
+            }
+          ]
+        }
       }
     },
-    "scope": "上仗實際出場者；本場選拔待公布。"
+    "scope": "本場官方22正選及18後備；尚未開賽，不稱40人實際上陣。",
+    "previous_match_audit": {
+      "as_of": "2026-12-03",
+      "teams": {
+        "urawa": {
+          "source": {
+            "label": "J.League官方・上仗賽果及換人",
+            "url": "https://www.jleague.jp/match/j1/2026/112803/",
+            "accessed_at": "2026-12-03"
+          },
+          "actual_participants": 16,
+          "linked_cards": 16,
+          "missing_cards": [],
+          "selection_date": "2026-11-28",
+          "matchday_selection_pending": true,
+          "biography_note": "上仗20名選拔全部有卡；本場未公布。"
+        },
+        "nagoya": {
+          "source": {
+            "label": "J.League官方・上仗賽果及換人",
+            "url": "https://www.jleague.jp/match/j1/2026/112904/",
+            "accessed_at": "2026-12-03"
+          },
+          "actual_participants": 16,
+          "linked_cards": 16,
+          "missing_cards": [],
+          "selection_date": "2026-11-29",
+          "matchday_selection_pending": true,
+          "biography_note": "上仗20名選拔全部有卡；本場未公布。"
+        }
+      },
+      "scope": "上仗實際出場者；本場選拔待公布。"
+    }
   }
 }
