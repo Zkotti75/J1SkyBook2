@@ -177,4 +177,13 @@ npm run match:ready -- --file=data/matches/2026-12-05-urawa-nagoya.json # expect
 npm run match:readiness -- --audit-all
 ```
 
-Browser/deployment evidence is recorded after publication below.
+Publication evidence and the remaining visual limitation follow.
+
+
+## Publication and live verification handoff
+
+- Implementation commit: `afaeaa748bbc56e1e9ae130b84476d5bd8274f26`; [Pages run 47496436020](https://github.com/Zkotti75/J1SkyBook2/actions/runs/47496436020): validate and deploy succeeded, including 107 tests. The separate strict club-quality workflow still fails at Urawa; no research gate was weakened.
+- Browser checked all 40 official selected card links from the live rotation page: 40/40 show correct heading, separate checked identity / incomplete editorial notice, season-by-season table and 2026-11-30 pre-air stats. All 44 unnumbered registration links from section09 resolve to distinct identity-only cards with explicit eligibility limits. This does not certify full biographies or make the retrospective stages complete.
+- [Live extended script](https://skybook.zkotti.com/#/match/urawa/nagoya/2026-12-05/extended-opening): 12 bold topic subtitles and 12 original paragraphs, topic jump tested to paragraph8 without changing match route; original short script, official lineup, nine core tabs and cup retained.
+- Tablet limitation: CSS has 600–1100px rules and automated regression coverage; actual browser viewport is fixed at 1363px. Local iframe harness was unreachable and data-document navigation is disallowed by browser policy, so no actual 768px visual check is claimed. Temporary test server stopped; no production hosting changes.
+- Recovery: future assigned matches must complete real preliminary/full-squad evidence 1–2 days before play and official selected-card/live-render evidence on game day. Continue named per-card remediation above through coordinated club ownership; do not count these 109 identity cards or today’s post-broadcast review as full editorial completion. No schedule or batch-completion state was changed.
