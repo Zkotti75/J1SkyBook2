@@ -6,7 +6,7 @@
   "as_of": "2026-12-05",
   "competition": "j1",
   "interview_layout": "team_columns",
-  "coverage_note": "12月5日正式名單後：兩隊各11正選9後備、40張卡及六名球證已核；補最近兩場一隊J1分鐘並各對帳990。金子在後備，保沙聯賽三黃與盃賽分列；保留既有九節版面、數據截點及研究狀態。",
+  "coverage_note": "正式40人、40張卡連結及六名球證已確認；補球證6場完整樣本、11月29日U21額外負荷、藤井手術、場地天氣預報及兩隊獨立Analytics（11月30日、17場）。空白模板省略；球會未公布的缺席原因照實保留。",
   "match_info": {
     "competition_zh": "2026/27日本J1聯賽・第18節",
     "kickoff_hkt": "13:00（日本14:00；播出12:55 HKT）",
@@ -80,7 +80,69 @@
         }
       ]
     },
-    "referee_tendencies": [],
+    "referee_tendencies": [
+      {
+        "text": "御厨貴文｜2026/27常規J1、開賽前6場完整主吹樣本：15次黃牌（包括岡山奧伯丹的第2黃）、3人被逐，其中2次直接紅牌、1次兩黃一紅；每場2.50次黃牌。只計球員，不混入春季百年構想聯賽、J2或盃賽。",
+        "kind": "fact",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34611",
+            "accessed_at": "2026-12-05"
+          },
+          {
+            "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34605",
+            "accessed_at": "2026-12-05"
+          },
+          {
+            "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34594",
+            "accessed_at": "2026-12-05"
+          },
+          {
+            "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34571",
+            "accessed_at": "2026-12-05"
+          },
+          {
+            "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34556",
+            "accessed_at": "2026-12-05"
+          },
+          {
+            "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34525",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      {
+        "text": "同一6場樣本，FOR TWELVE按Transfermarkt逐場紀錄列判罰12碼1次（8月29日神戶對大阪櫻花）；指判給次數，不是入球或互射12碼。這項數值是透明次級統計，並非J.League官方的12碼總欄。",
+        "kind": "fact",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "FOR TWELVE透明逐場統計・12月2日截點（PK取自Transfermarkt）",
+            "url": "https://fortwelve.jp/shushin/takafumi-mikuriya/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      {
+        "text": "另有10月31日岡山0–4 FC東京：官方備註列45+1分鐘由御厨改由第4球證大坪博和接任；御厨在場期間22分鐘出示1黃。這場屬中途換球證，沒有併入上述6場全場平均或12碼樣本。",
+        "kind": "fact",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "J.League Data Site・10月31日球證45+1分鐘交接",
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34638",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      }
+    ],
     "stadium_facts": [
       {
         "text": "官方容量62,040人。",
@@ -96,19 +158,47 @@
       }
     ],
     "weather": {
-      "text": "賽日球場實測待公布。",
+      "text": "埼玉2002體育場逐小時預報（12月5日05:56更新）：日本14:00約16.7°C，雨量0毫米，風速1.5米／秒，濕度56%；15:00約16.5°C。這是場地位置預報，並非開賽時球場實測。",
       "kind": "fact",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "sources": [
         {
-          "label": "J.League官方・第18節賽程",
-          "url": "https://www.jleague.jp/j1/match/search-list/",
-          "accessed_at": "2026-12-03"
+          "label": "アウトドア天気.jp・埼玉スタジアム2002逐小時預報",
+          "url": "https://www.sototenki.jp/spot/9987/1hour",
+          "accessed_at": "2026-12-05"
         }
       ]
     },
-    "events": [],
-    "visitor_travel": [],
+    "events": [
+      {
+        "text": "今日Go! Go! REDS DAY：後層東看台小中高學生指定席550日圓；官網列即日票，並非售罄或入場人數消息。",
+        "kind": "fact",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "浦和官方・12月5日比賽資訊",
+            "url": "https://www.urawa-reds.co.jp/topteamtopics/9030468.html",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          }
+        ]
+      }
+    ],
+    "visitor_travel": [
+      {
+        "text": "客隊自由席由南門客隊入口入場，日本11:30開門；官方提醒按指定路線前往客隊看台。",
+        "kind": "fact",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "浦和官方・12月5日客隊入場安排",
+            "url": "https://www.urawa-reds.co.jp/topteamtopics/9030468.html",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          }
+        ]
+      }
+    ],
     "opening_broadcast": {
       "heading": "開波廣告",
       "as_of": "2026-12-03",
@@ -142,6 +232,55 @@
           "label": "J.League官方・11月29日18:15順位表",
           "url": "https://www.jleague.jp/j1/standings/",
           "accessed_at": "2026-12-03"
+        }
+      ]
+    },
+    "referee_statistics": {
+      "competition": "2026/27 J1",
+      "as_of": "2026-12-05",
+      "complete_match_sample": 6,
+      "yellow_card_events": 15,
+      "first_yellows": 14,
+      "second_yellows": 1,
+      "dismissals": 3,
+      "straight_reds": 2,
+      "penalties_awarded_secondary": 1,
+      "partial_assignment_excluded": "2026-10-31",
+      "sources": [
+        {
+          "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34611",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34605",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34594",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34571",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34556",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League Data Site・御厨本季完整主吹比賽官方紀錄",
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34525",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "FOR TWELVE透明逐場統計・12月2日截點（PK取自Transfermarkt）",
+          "url": "https://fortwelve.jp/shushin/takafumi-mikuriya/",
+          "accessed_at": "2026-12-05"
         }
       ]
     }
@@ -491,21 +630,25 @@
           "date": "2027-03-24",
           "sort_date": "2027-03-24",
           "competition": "聯賽盃 四強首回合",
-          "venue": "待核",
-          "opponent": "柏雷素爾",
+          "venue": "主",
+          "opponent": "町田澤維亞",
           "score": null,
           "round": null,
-          "source": "https://www.jleague.jp/leaguecup/standings/"
+          "source": "https://www.urawa-reds.co.jp/game/",
+          "time_jst": "19:30",
+          "stadium": "埼玉2002體育場"
         },
         {
           "date": "2027-03-28",
           "sort_date": "2027-03-28",
           "competition": "聯賽盃 四強次回合",
-          "venue": "待核",
-          "opponent": "柏雷素爾",
+          "venue": "客",
+          "opponent": "町田澤維亞",
           "score": null,
           "round": null,
-          "source": "https://www.jleague.jp/leaguecup/standings/"
+          "source": "https://www.urawa-reds.co.jp/game/",
+          "time_jst": "14:00",
+          "stadium": "町田GION體育場"
         },
         {
           "round": 28,
@@ -1066,11 +1209,11 @@
       },
       "workload_absences": {
         "pending": false,
-        "criteria": "正式名單已確認；本檔未有完整球季正選次數，不推算常規主力。以下只核對上仗正選而今日未入20人者；不是輪休判定。",
+        "criteria": "以下按上仗正選與今日20人核對，不把未入選當成輪休。球季正選次數採Football LAB 11月30日截點，與本場選拔分開。",
         "confirmed_rest": [],
         "unexplained": [
           {
-            "text": "#32 片山瑛一：上仗一隊正選，今日未入20人；本次未取得官方缺席原因，不能標為輪休、傷患或停賽。",
+            "text": "#32 片山瑛一：上仗一隊正選，今日未入20人；球會未有公布本場缺席原因。",
             "kind": "fact",
             "as_of": "2026-12-05",
             "sources": [
@@ -1083,12 +1226,14 @@
             ],
             "number": "32"
           }
-        ]
+        ],
+        "unexplained_title": "上仗正選未入選・球會未公布原因",
+        "confirmed_rest_note": "球會未有公布輪休安排。"
       },
       "workload": {
         "match_date": "2026-11-28",
         "as_of": "2026-12-05",
-        "minutes_note": "最近兩場一隊J1名義分鐘：半場45、不含補時，兩場各對帳990分鐘。0只代表該場一隊未上陣，U21／操練負荷尚未核，不等於確認輪休或體能充足。",
+        "minutes_note": "最近兩場一隊J1名義分鐘：半場45、不含補時，兩場各對帳990分鐘。U21額外負荷另列；0只代表該場一隊未上陣，不代表沒有其他比賽或已確認休息。",
         "minutes": [
           {
             "number": "1",
@@ -1301,7 +1446,22 @@
             "accessed_at": "2026-12-05"
           }
         ],
-        "baseline_match_date": "2026-11-25"
+        "baseline_match_date": "2026-11-25",
+        "u21_as_of": "2026-11-29",
+        "supplementary": [
+          {
+            "text": "11月29日U21浦和1–2大阪飛腳的官方完整正選、後備及換人名單，沒有今日一隊20人的姓名。今日入選者在該場U21沒有比賽分鐘；操練負荷不屬公開比賽紀錄。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "J.League官方・11月29日U21浦和完整名單／換人",
+                "url": "https://www.jleague.jp/match/u-21/2026/112923/lineup/",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ]
       },
       "registration_audit": {
         "as_of": "2026-12-03",
@@ -1813,19 +1973,33 @@
       ],
       "suspensions": [
         {
-          "text": "11月30日官方停賽名單未列本隊球員；賽日前再查追加處分。",
+          "text": "12月3日J.League最新停賽公告沒有本隊球員；今日官方20人名單已公布。這只說明公布的紀律處分，不代表未入選者沒有傷患。",
           "kind": "fact",
-          "as_of": "2026-12-03",
+          "as_of": "2026-12-05",
           "sources": [
             {
-              "label": "J.League官方・11月30日停賽",
-              "url": "https://www.jleague.jp/corporate/news/article/123",
-              "accessed_at": "2026-12-03"
+              "label": "J.League官方・12月3日停賽名單",
+              "url": "https://www.jleague.jp/news/article/35529/",
+              "accessed_at": "2026-12-05"
             }
           ]
         }
       ],
-      "injuries": [],
+      "injuries": [
+        {
+          "text": "片山瑛一11月28日賽後表示，先前天皇盃受傷後已復出，清水一戰是加盟後首次聯賽正選。他說近一、兩年少有踢足90分鐘；這是當日自述，不能用作今日未入選的醫療原因。",
+          "kind": "fact",
+          "as_of": "2026-12-05",
+          "sources": [
+            {
+              "label": "浦和官方・片山11月28日賽後訪問",
+              "url": "https://www.urawa-reds.co.jp/topteamtopics/9030362.html",
+              "accessed_at": "2026-12-05",
+              "published_at": "2026-11-28"
+            }
+          ]
+        }
+      ],
       "yellow_risk": [
         {
           "text": "#3 丹尼路·保沙：本季常規J1累積3黃（9月2日福岡、9月6日鹿島、11月28日清水），再領1黃達4黃停賽門檻。10月28日聯賽盃對名古屋的1黃分開計，不能加成聯賽4黃；今日在後備。",
@@ -1884,7 +2058,309 @@
           ]
         }
       ],
-      "players_to_watch": [],
+      "players_to_watch": {
+        "stars": [
+          {
+            "number": "10",
+            "player_id": "jleague_urawa_10",
+            "description": [
+              {
+                "text": "本季聯賽5球，Football LAB累計xG 3.803。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "number": "7",
+            "player_id": "jleague_urawa_7",
+            "description": [
+              {
+                "text": "本季聯賽4球、7次助攻；今日在後備。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "foreign": [
+          {
+            "number": "45",
+            "player_id": "jleague_urawa_45",
+            "description": [
+              {
+                "text": "今日正選；最近兩場一隊J1名義分鐘45及88。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "youth": [
+          {
+            "number": "33",
+            "player_id": "jleague_urawa_33",
+            "description": [
+              {
+                "text": "本季聯賽12次上陣、3次正選、371分鐘；今日正選。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "number": "36",
+            "player_id": "jleague_urawa_36",
+            "description": [
+              {
+                "text": "本季聯賽7次上陣、1次正選、137分鐘；今日正選。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 urawa 11月30日更新",
+                    "url": "https://www.football-lab.jp/uraw",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "scorers": [
         {
           "number": "10",
@@ -1957,19 +2433,14 @@
       ],
       "analytics": [
         {
-          "text": "Football LAB：每場入球1.50（不含烏龍），xG 1.407；失球2.06、不含烏龍，xGA 1.294。",
+          "text": "Football LAB 11月30日更新、17場J1：每場xG 1.391、xGA 1.260，射門15.4次、轉化率9.2%。入球／失球率不含烏龍，與官方總入球可有差異；CBP是供應商指數，不能讀成撲救次數。",
           "kind": "fact",
-          "as_of": "2026-12-03",
+          "as_of": "2026-12-05",
           "sources": [
             {
-              "label": "Football LAB・2026/27",
+              "label": "Football LAB・2026/27 urawa 11月30日更新",
               "url": "https://www.football-lab.jp/uraw",
-              "accessed_at": "2026-12-03"
-            },
-            {
-              "label": "J.League官方・上仗賽果及換人",
-              "url": "https://www.jleague.jp/match/j1/2026/112803/",
-              "accessed_at": "2026-12-03"
+              "accessed_at": "2026-12-05"
             }
           ]
         }
@@ -2009,7 +2480,8 @@
           "number": "32",
           "name": "片山瑛一",
           "appearances": 4,
-          "goals": 0
+          "goals": 0,
+          "starts": 1
         },
         {
           "number": "34",
@@ -2248,6 +2720,290 @@
             "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
             "accessed_at": "2026-12-05",
             "published_at": "2026-12-05"
+          }
+        ]
+      },
+      "team_metrics": {
+        "basic": [
+          {
+            "label": "聯賽場次",
+            "value": 17,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "入球（官方，含烏龍）",
+            "value": 26,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "失球（官方，含烏龍）",
+            "value": 34,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "平均控球率",
+            "value": "53.1%",
+            "unit": "比例",
+            "rank": 7,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "attack": [
+          {
+            "label": "預期入球 xG",
+            "value": "1.391",
+            "unit": "每場",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "射門",
+            "value": 15.4,
+            "unit": "每場",
+            "rank": 2,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "射門轉化率",
+            "value": "9.2%",
+            "unit": "不含烏龍",
+            "rank": 12,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "入球（不含烏龍）",
+            "value": "1.41",
+            "unit": "每場",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "build_up": [
+          {
+            "label": "傳球",
+            "value": 460.3,
+            "unit": "每場",
+            "rank": 11,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "傳中",
+            "value": 15.5,
+            "unit": "每場",
+            "rank": 8,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "禁區進入",
+            "value": 14.4,
+            "unit": "每場，不含死球",
+            "rank": 6,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "defence": [
+          {
+            "label": "預期失球 xGA",
+            "value": "1.260",
+            "unit": "每場",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "失球（不含烏龍）",
+            "value": "2.00",
+            "unit": "每場",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "被射門",
+            "value": 12.8,
+            "unit": "每場",
+            "rank": 8,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "set_pieces": [
+          {
+            "label": "角球",
+            "value": 5.3,
+            "unit": "每場",
+            "rank": 4,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "死球直接入球",
+            "value": 1,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "死球配合入球",
+            "value": 6,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "goalkeeping": [
+          {
+            "label": "門將撲救CBP",
+            "value": 6.55,
+            "unit": "Football LAB累計指數，非撲救次數／成功率",
+            "rank": 12,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 urawa 11月30日更新",
+                "url": "https://www.football-lab.jp/uraw",
+                "accessed_at": "2026-12-05"
+              }
+            ]
           }
         ]
       }
@@ -3099,7 +3855,7 @@
             ]
           },
           {
-            "text": "馬菲奧斯・卡斯度、森島司、永井謙佑、小屋松知哉進入正選；和泉龍司7號與甲田英將19號未入20人，未取得官方原因，不寫成受傷或輪休。",
+            "text": "馬菲奧斯・卡斯度、森島司、永井謙佑、小屋松知哉進入正選；和泉龍司7號與甲田英將19號未入20人，球會未有公布本場缺席原因。",
             "kind": "fact",
             "as_of": "2026-12-05",
             "sources": [
@@ -3121,11 +3877,11 @@
       },
       "workload_absences": {
         "pending": false,
-        "criteria": "正式名單已確認；本檔未有完整球季正選次數，不推算常規主力。以下只核對上仗正選而今日未入20人者；不是輪休判定。",
+        "criteria": "以下按上仗正選與今日20人核對，不把未入選當成輪休。球季正選次數採Football LAB 11月30日截點，與本場選拔分開。",
         "confirmed_rest": [],
         "unexplained": [
           {
-            "text": "#7 和泉龍司：上仗一隊正選，今日未入20人；本次未取得官方缺席原因，不能標為輪休、傷患或停賽。",
+            "text": "#7 和泉龍司：上仗一隊正選，今日未入20人；球會未有公布本場缺席原因。",
             "kind": "fact",
             "as_of": "2026-12-05",
             "sources": [
@@ -3139,7 +3895,7 @@
             "number": "7"
           },
           {
-            "text": "#19 甲田英將：上仗一隊正選，今日未入20人；本次未取得官方缺席原因，不能標為輪休、傷患或停賽。",
+            "text": "#19 甲田英將：上仗一隊正選，今日未入20人；球會未有公布本場缺席原因。",
             "kind": "fact",
             "as_of": "2026-12-05",
             "sources": [
@@ -3152,12 +3908,14 @@
             ],
             "number": "19"
           }
-        ]
+        ],
+        "unexplained_title": "上仗正選未入選・球會未公布原因",
+        "confirmed_rest_note": "球會未有公布輪休安排。"
       },
       "workload": {
         "match_date": "2026-11-29",
         "as_of": "2026-12-05",
-        "minutes_note": "最近兩場一隊J1名義分鐘：半場45、不含補時，兩場各對帳990分鐘。0只代表該場一隊未上陣，U21／操練負荷尚未核，不等於確認輪休或體能充足。",
+        "minutes_note": "最近兩場一隊J1名義分鐘：半場45、不含補時，兩場各對帳990分鐘。U21額外負荷另列；0只代表該場一隊未上陣，不代表沒有其他比賽或已確認休息。",
         "minutes": [
           {
             "number": "1",
@@ -3292,7 +4050,8 @@
             "minutes": 0,
             "prior_minutes": 0,
             "started": false,
-            "appearance_last": false
+            "appearance_last": false,
+            "extra_load": "另11月29日U21踢足90分鐘"
           },
           {
             "number": "31",
@@ -3328,7 +4087,8 @@
             "minutes": 0,
             "prior_minutes": 0,
             "started": false,
-            "appearance_last": false
+            "appearance_last": false,
+            "extra_load": "另11月29日U21踢足90分鐘・89分鐘入球"
           },
           {
             "number": "41",
@@ -3379,7 +4139,28 @@
             "accessed_at": "2026-12-05"
           }
         ],
-        "baseline_match_date": "2026-11-25"
+        "baseline_match_date": "2026-11-25",
+        "u21_as_of": "2026-11-29",
+        "supplementary": [
+          {
+            "text": "11月29日U21作客清水2–3：今日後備#30杉浦駿吾與#37久保遙夢均正選踢足90分鐘，久保89分鐘入球。兩人在U21穿10及20號，按姓名核對，不把U21背號套入今日一隊；其餘今日18人不在該場完整名單。",
+            "kind": "fact",
+            "as_of": "2026-12-05",
+            "sources": [
+              {
+                "label": "名古屋官方・11月29日U21清水3–2名古屋完整紀錄",
+                "url": "https://nagoya-grampus.jp/news/game/2026/1201-3vs.php",
+                "accessed_at": "2026-12-05",
+                "published_at": "2026-12-01"
+              },
+              {
+                "label": "J.League官方・U21清水對名古屋",
+                "url": "https://www.jleague.jp/match/u-21/2026/112925/",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ]
       },
       "registration_audit": {
         "as_of": "2026-12-03",
@@ -3865,22 +4646,338 @@
       ],
       "suspensions": [
         {
-          "text": "11月30日官方停賽名單未列本隊球員；賽日前再查追加處分。",
+          "text": "12月3日J.League最新停賽公告沒有本隊球員；今日官方20人名單已公布。這只說明公布的紀律處分，不代表未入選者沒有傷患。",
           "kind": "fact",
-          "as_of": "2026-12-03",
+          "as_of": "2026-12-05",
           "sources": [
             {
-              "label": "J.League官方・11月30日停賽",
-              "url": "https://www.jleague.jp/corporate/news/article/123",
-              "accessed_at": "2026-12-03"
+              "label": "J.League官方・12月3日停賽名單",
+              "url": "https://www.jleague.jp/news/article/35529/",
+              "accessed_at": "2026-12-05"
             }
           ]
         }
       ],
-      "injuries": [],
+      "injuries": [
+        {
+          "text": "#13 藤井陽也：球會12月3日確認左脛骨內踝疲勞性骨折，12月1日接受手術；未公布復出日期。今日未入20人。",
+          "kind": "fact",
+          "as_of": "2026-12-05",
+          "sources": [
+            {
+              "label": "名古屋官方・藤井陽也傷情公告",
+              "url": "https://nagoya-grampus.jp/news/pressrelease/2026/1203post-2868.php",
+              "accessed_at": "2026-12-05",
+              "published_at": "2026-12-03"
+            }
+          ]
+        }
+      ],
       "yellow_risk": [],
       "transfers": [],
-      "players_to_watch": [],
+      "players_to_watch": {
+        "stars": [
+          {
+            "number": "22",
+            "player_id": "nagoya_22",
+            "description": [
+              {
+                "text": "本季聯賽2球、累計xG 4.160；今日正選。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                    "url": "https://www.football-lab.jp/nago",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                    "url": "https://www.football-lab.jp/nago",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "number": "31",
+            "player_id": "nagoya_31",
+            "description": [
+              {
+                "text": "官方前瞻關注他墮後接應及長傳供應；今日正選。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                    "url": "https://www.football-lab.jp/nago",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                    "url": "https://www.football-lab.jp/nago",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "foreign": [
+          {
+            "number": "10",
+            "player_id": "nagoya_10",
+            "description": [
+              {
+                "text": "本季聯賽9次上陣、1次正選、285分鐘；今日正選。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                    "url": "https://www.football-lab.jp/nago",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                    "url": "https://www.football-lab.jp/nago",
+                    "accessed_at": "2026-12-05"
+                  },
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "youth": [
+          {
+            "number": "30",
+            "player_id": "nagoya_30",
+            "description": [
+              {
+                "text": "11月29日U21對清水踢足90分鐘；今日後備。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "名古屋官方・11月29日U21清水3–2名古屋完整紀錄",
+                    "url": "https://nagoya-grampus.jp/news/game/2026/1201-3vs.php",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-01"
+                  },
+                  {
+                    "label": "J.League官方・U21清水對名古屋",
+                    "url": "https://www.jleague.jp/match/u-21/2026/112925/",
+                    "accessed_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "名古屋官方・11月29日U21清水3–2名古屋完整紀錄",
+                    "url": "https://nagoya-grampus.jp/news/game/2026/1201-3vs.php",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-01"
+                  },
+                  {
+                    "label": "J.League官方・U21清水對名古屋",
+                    "url": "https://www.jleague.jp/match/u-21/2026/112925/",
+                    "accessed_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "number": "37",
+            "player_id": "nagoya_37",
+            "description": [
+              {
+                "text": "11月29日U21對清水踢足90分鐘、89分鐘入球；今日後備。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "名古屋官方・11月29日U21清水3–2名古屋完整紀錄",
+                    "url": "https://nagoya-grampus.jp/news/game/2026/1201-3vs.php",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-01"
+                  },
+                  {
+                    "label": "J.League官方・U21清水對名古屋",
+                    "url": "https://www.jleague.jp/match/u-21/2026/112925/",
+                    "accessed_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "選拔及比賽統計只屬本場資料；完整生涯沿用永久球員卡。",
+                "kind": "fact",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "J.League官方・12月5日正選／完整後備／六名球證",
+                    "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-05"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "場上表現觀察以今日實際角色為準，不由一隊0分鐘推定休息。",
+                "kind": "analysis",
+                "as_of": "2026-12-05",
+                "sources": [
+                  {
+                    "label": "名古屋官方・11月29日U21清水3–2名古屋完整紀錄",
+                    "url": "https://nagoya-grampus.jp/news/game/2026/1201-3vs.php",
+                    "accessed_at": "2026-12-05",
+                    "published_at": "2026-12-01"
+                  },
+                  {
+                    "label": "J.League官方・U21清水對名古屋",
+                    "url": "https://www.jleague.jp/match/u-21/2026/112925/",
+                    "accessed_at": "2026-12-05"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "scorers": [
         {
           "number": "11",
@@ -3971,19 +5068,14 @@
       ],
       "analytics": [
         {
-          "text": "上仗對福岡射門9次；Football LAB控球60.1%，與J.League控球定義不同。",
+          "text": "Football LAB 11月30日更新、17場J1：每場xG 1.480、xGA 1.276，射門13.5次、轉化率7.4%。入球／失球率不含烏龍，與官方總入球可有差異；CBP是供應商指數，不能讀成撲救次數。",
           "kind": "fact",
-          "as_of": "2026-12-03",
+          "as_of": "2026-12-05",
           "sources": [
             {
-              "label": "Football LAB・2026/27",
+              "label": "Football LAB・2026/27 nagoya 11月30日更新",
               "url": "https://www.football-lab.jp/nago",
-              "accessed_at": "2026-12-03"
-            },
-            {
-              "label": "J.League官方・上仗賽果及換人",
-              "url": "https://www.jleague.jp/match/j1/2026/112904/",
-              "accessed_at": "2026-12-03"
+              "accessed_at": "2026-12-05"
             }
           ]
         }
@@ -4035,7 +5127,8 @@
           "number": "7",
           "name": "和泉龍司",
           "appearances": 17,
-          "goals": 2
+          "goals": 2,
+          "starts": 17
         },
         {
           "number": "9",
@@ -4065,7 +5158,8 @@
           "number": "19",
           "name": "甲田英將",
           "appearances": 14,
-          "goals": 0
+          "goals": 0,
+          "starts": 3
         },
         {
           "number": "27",
@@ -4256,6 +5350,290 @@
             "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
             "accessed_at": "2026-12-05",
             "published_at": "2026-12-05"
+          }
+        ]
+      },
+      "team_metrics": {
+        "basic": [
+          {
+            "label": "聯賽場次",
+            "value": 17,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "入球（官方，含烏龍）",
+            "value": 18,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "失球（官方，含烏龍）",
+            "value": 24,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "平均控球率",
+            "value": "55.3%",
+            "unit": "比例",
+            "rank": 3,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "attack": [
+          {
+            "label": "預期入球 xG",
+            "value": "1.480",
+            "unit": "每場",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "射門",
+            "value": 13.5,
+            "unit": "每場",
+            "rank": 9,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "射門轉化率",
+            "value": "7.4%",
+            "unit": "不含烏龍",
+            "rank": 19,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "入球（不含烏龍）",
+            "value": "1.00",
+            "unit": "每場",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "build_up": [
+          {
+            "label": "傳球",
+            "value": 544.3,
+            "unit": "每場",
+            "rank": 4,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "傳中",
+            "value": 17.4,
+            "unit": "每場",
+            "rank": 5,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "禁區進入",
+            "value": 14.1,
+            "unit": "每場，不含死球",
+            "rank": 7,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "defence": [
+          {
+            "label": "預期失球 xGA",
+            "value": "1.276",
+            "unit": "每場",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "失球（不含烏龍）",
+            "value": "1.41",
+            "unit": "每場",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "被射門",
+            "value": 12.8,
+            "unit": "每場",
+            "rank": 8,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "set_pieces": [
+          {
+            "label": "角球",
+            "value": 5.2,
+            "unit": "每場",
+            "rank": 6,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "死球直接入球",
+            "value": 0,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "label": "死球配合入球",
+            "value": 5,
+            "unit": "總量",
+            "rank": null,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
+          }
+        ],
+        "goalkeeping": [
+          {
+            "label": "門將撲救CBP",
+            "value": 6.66,
+            "unit": "Football LAB累計指數，非撲救次數／成功率",
+            "rank": 11,
+            "sample": "2026/27 J1・17場；11月30日來源更新",
+            "as_of": "2026-11-30",
+            "sources": [
+              {
+                "label": "Football LAB・2026/27 nagoya 11月30日更新",
+                "url": "https://www.football-lab.jp/nago",
+                "accessed_at": "2026-12-05"
+              }
+            ]
           }
         ]
       }
@@ -4536,7 +5914,7 @@
   },
   "cup_tournament": {
     "name": "2026/27 日本聯賽盃（Levain Cup）",
-    "as_of": "2026-11-25",
+    "as_of": "2026-12-05",
     "sources": [
       {
         "label": "J.League官方・2026/27聯賽盃完整籤表及52場賽果",
@@ -4574,6 +5952,16 @@
         "label": "柏官方・全季各賽事日程",
         "url": "https://www.reysol.co.jp/game/results/",
         "accessed_at": "2026-11-25"
+      },
+      {
+        "label": "浦和官方・四強兩回合主客場／時間",
+        "url": "https://www.urawa-reds.co.jp/game/",
+        "accessed_at": "2026-12-05"
+      },
+      {
+        "label": "柏官方・四強兩回合主客場／時間",
+        "url": "https://www.reysol.co.jp/game/results/",
+        "accessed_at": "2026-12-05"
       }
     ],
     "rules": [
@@ -4710,6 +6098,26 @@
         "dates": [
           "2027-03-24",
           "2027-03-28"
+        ],
+        "legs": [
+          {
+            "date": "2027-03-24",
+            "time_jst": "19:00",
+            "home": "柏太陽王",
+            "away": "鹿島鹿角",
+            "stadium": "三協Frontier柏體育場",
+            "score": null,
+            "source": "https://www.reysol.co.jp/game/results/"
+          },
+          {
+            "date": "2027-03-28",
+            "time_jst": "15:00",
+            "home": "鹿島鹿角",
+            "away": "柏太陽王",
+            "stadium": "Mercari體育場",
+            "score": null,
+            "source": "https://www.reysol.co.jp/game/results/"
+          }
         ]
       },
       {
@@ -4722,6 +6130,26 @@
         "dates": [
           "2027-03-24",
           "2027-03-28"
+        ],
+        "legs": [
+          {
+            "date": "2027-03-24",
+            "time_jst": "19:30",
+            "home": "浦和紅鑽",
+            "away": "町田澤維亞",
+            "stadium": "埼玉2002體育場",
+            "score": null,
+            "source": "https://www.urawa-reds.co.jp/game/"
+          },
+          {
+            "date": "2027-03-28",
+            "time_jst": "14:00",
+            "home": "町田澤維亞",
+            "away": "浦和紅鑽",
+            "stadium": "町田GION體育場",
+            "score": null,
+            "source": "https://www.urawa-reds.co.jp/game/"
+          }
         ]
       }
     ],
@@ -5614,6 +7042,64 @@
           "category": "upcoming"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "官方前瞻引述・本場準備與上仗反應",
+      "entries": [
+        {
+          "speaker": "金子拓郎",
+          "role": "球員",
+          "published_at": "2026-12-05",
+          "context": "pre_match",
+          "date_basis": "accessed",
+          "date_note": "訪問原日未列；官方本場賽前稿核對日12月5日。",
+          "category": "upcoming",
+          "team_slug": "urawa",
+          "outlet": "J.League賽前稿引述・沖永雄一郎",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/preview/",
+          "paraphrase_zh": "金子表示，休息後全隊談到即使連場失利也不能動搖，要重拾做得好的部分並貫徹，重新強調在對方半場踢波。今日他是後備，這段賽前發言不等於正選預告。"
+        },
+        {
+          "speaker": "柏度域",
+          "role": "監督",
+          "published_at": "2026-11-29",
+          "context": "post_match",
+          "category": "last_game",
+          "team_slug": "nagoya",
+          "outlet": "J.League本場前瞻回顧福岡賽後發言",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/preview/",
+          "paraphrase_zh": "柏度域形容福岡一戰充滿壓力，球員並不容易；隨時間推進踢得更好，最後表現值得三分。這是11月29日賽後評價，不是今日用人原因。"
+        },
+        {
+          "speaker": "和泉龍司",
+          "role": "球員",
+          "published_at": "2026-11-29",
+          "context": "post_match",
+          "category": "last_game",
+          "team_slug": "nagoya",
+          "outlet": "J.League本場前瞻回顧福岡賽後發言",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/preview/",
+          "paraphrase_zh": "和泉說無論內容如何也需要三分，主場幾個月未贏，終於能與球迷一起慶祝。今日未入選，球會未有公布原因；不可把上仗發言當成今日健康狀況。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "title": "片山回顧復出後首次聯賽正選",
+      "entries": [
+        {
+          "speaker": "片山瑛一",
+          "role": "球員",
+          "published_at": "2026-11-28",
+          "context": "post_match",
+          "category": "players",
+          "team_slug": "urawa",
+          "outlet": "浦和官方賽後訪問",
+          "url": "https://www.urawa-reds.co.jp/topteamtopics/9030362.html",
+          "paraphrase_zh": "片山說先前天皇盃受傷後復出，訓練感到狀態改善；對清水獲得加盟後首次聯賽正選。他表示近一、兩年少有踢足90分鐘，當日盡力踢到自己的限度；沒有解釋12月5日未入選原因。"
+        }
+      ]
     }
   ],
   "quote_status": "保留11月28日賽後；加入12月3日曺賽前記者會摘要，發言日與查閱日分列；名古屋最新訪問仍未補齊。",
@@ -5761,8 +7247,8 @@
   },
   "opening_checks": [
     {
-      "text": "完整40人已對卡；金子拓郎是後備，開賽後再按實際換人分辨入選與上陣。",
-      "kind": "fact",
+      "text": "先睇浦和在金子留後備時，兩邊接應與前場壓迫有何改變。",
+      "kind": "analysis",
       "as_of": "2026-12-05",
       "sources": [
         {
@@ -5774,8 +7260,8 @@
       ]
     },
     {
-      "text": "保沙本季J1三黃與聯賽盃黃牌分開；未知缺席原因及U21額外負荷不作猜測。",
-      "kind": "fact",
+      "text": "高嶺墮後出波，浦和會唔會跟出，留下中場空間？",
+      "kind": "analysis",
       "as_of": "2026-12-05",
       "sources": [
         {
@@ -5785,18 +7271,36 @@
           "published_at": "2026-12-05"
         },
         {
-          "label": "J.League保沙官方逐場紀錄・12月4日更新，聯賽／盃賽分列",
-          "url": "https://www.jleague.jp/player/1651281/",
+          "label": "J.League賽前稿・沖永雄一郎",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/preview/",
           "accessed_at": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "text": "名古屋控球與射門轉化有落差，森島正選後能否提高最後一傳質素？",
+      "kind": "analysis",
+      "as_of": "2026-12-05",
+      "sources": [
+        {
+          "label": "Football LAB名古屋",
+          "url": "https://www.football-lab.jp/nago",
+          "accessed_at": "2026-12-05"
+        },
+        {
+          "label": "J.League官方・12月5日正選／完整後備／六名球證",
+          "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+          "accessed_at": "2026-12-05",
+          "published_at": "2026-12-05"
         }
       ]
     }
   ],
   "scenarios": {},
   "coverage_gaps": [
-    "本場完整40人及六名球證已確認；主球證完整判罰統計與球場實測天氣仍待核。",
-    "兩場一隊J1負荷已補；U21額外負荷、最新醫療、其他球員有效累積黃牌、完整盃賽路線與進階數據仍有缺口。",
-    "7張新卡為身份卡；兩隊44名無背號列名不等於一隊參賽資格；完整成人履歷待確認；七人評述顯示名已獲使用者確認。"
+    "和泉龍司、甲田英將及片山瑛一今日未入20人，球會未有公布本場原因；藤井復出日期亦未公布。",
+    "球證12碼採FOR TWELVE／Transfermarkt的6場樣本，官方SFMS02沒有判給12碼總欄；10月31日中途換球證另列，不混作全場。",
+    "操練負荷並非公開逐人數據；天氣為預報。7張既有身份卡的人物研究仍未完成，不改驗證狀態。"
   ],
   "section_status": {
     "info": "12月5日官方40人及六名球證已核；兩場一隊分鐘已對帳，未知原因與其他缺口明示。",
@@ -5808,7 +7312,7 @@
     "players": "12月5日官方40人及六名球證已核；兩場一隊分鐘已對帳，未知原因與其他缺口明示。",
     "preview": "12月5日官方40人及六名球證已核；兩場一隊分鐘已對帳，未知原因與其他缺口明示。",
     "logs": "38輪聯賽；盃賽部分",
-    "cup": "聯賽盃路線保留，天皇盃待完整核對"
+    "cup": "本場盃賽背景：聯賽盃浦和四強對町田，主客場及時間按官方日程；名古屋已出局。天皇盃12月9日賽程保留。"
   },
   "head_to_head_results": [],
   "head_to_head": [
@@ -5827,11 +7331,11 @@
   ],
   "research_sweep": {
     "as_of": "2026-12-05",
-    "stage": "official_lineups_verified",
+    "stage": "final_public_sweep",
     "registration_count": 65,
     "selection_status": "confirmed",
-    "checked_at": "2026-12-05 11:05 HKT",
-    "scope": "本場40人／六球證、兩場一隊負荷、保沙紀律與曺賽前摘要；不改永久卡或研究隊列。",
+    "checked_at": "2026-12-05 11:29 HKT",
+    "scope": "只更新本場：官方選拔、六球證與明確口徑判罰樣本、U21負荷、傷情、預報、訪問及獨立球隊數據；永久卡與隊列不變。",
     "matchday_handoff": {
       "verified_selected_cards": 40,
       "missing_cards": 0,
@@ -5855,10 +7359,10 @@
         }
       ],
       "remaining": [
-        "U21額外負荷未核",
-        "本場球證完整判罰統計待逐場覆核",
-        "名古屋7／19及浦和32缺席原因未確認",
-        "Gmail本次工具仍要求未提供的link_id，未重新讀取；保留既有已確認編排"
+        "和泉龍司、甲田英將及片山瑛一今日未入20人，球會未有公布本場原因；藤井復出日期亦未公布。",
+        "球證12碼採FOR TWELVE／Transfermarkt的6場樣本，官方SFMS02沒有判給12碼總欄；10月31日中途換球證另列，不混作全場。",
+        "操練負荷並非公開逐人數據；天氣為預報。7張既有身份卡的人物研究仍未完成，不改驗證狀態。",
+        "Gmail本次工具要求未提供的link_id，保留既有已確認編排，未重新讀取。"
       ]
     }
   },
@@ -6195,5 +7699,129 @@
       },
       "scope": "上仗實際出場者；本場選拔待公布。"
     }
-  }
+  },
+  "presentation": {
+    "omit_empty_research": true,
+    "note": "只省略沒有內容的非必要模板；保留來源限制、未公布原因、登錄／傳記研究狀態及未賽賽程。"
+  },
+  "tactical_matchups": [
+    {
+      "topic": "前場壓迫與高嶺的出波",
+      "home": {
+        "text": "浦和有五名正選變動，金子在後備；先睇新前場接應能否令全隊在對方半場踢，避免前壓後中場斷開。",
+        "kind": "analysis",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          },
+          {
+            "label": "J.League賽前稿・沖永雄一郎",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/preview/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      },
+      "away": {
+        "text": "官方前瞻回顧10月盃賽，高嶺墮入後線供應長傳改變節奏；今日同樣正選，觀察能否避過浦和第一輪逼搶。",
+        "kind": "analysis",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          },
+          {
+            "label": "J.League賽前稿・沖永雄一郎",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/preview/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "邊路與入球效率",
+      "home": {
+        "text": "浦和每場射門15.4次排第2，轉化率9.2%排第12；觀察沙維奧、肥田野及奧拿爾如何把攻勢變成更好射門機會。",
+        "kind": "analysis",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "Football LAB浦和",
+            "url": "https://www.football-lab.jp/uraw",
+            "accessed_at": "2026-12-05"
+          },
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          }
+        ]
+      },
+      "away": {
+        "text": "名古屋平均控球55.3%排第3，但射門轉化率7.4%排第19；先看森島與卡斯度能否把控球接到木村及永井腳下。",
+        "kind": "analysis",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "Football LAB名古屋",
+            "url": "https://www.football-lab.jp/nago",
+            "accessed_at": "2026-12-05"
+          },
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "後備調動與額外負荷",
+      "home": {
+        "text": "金子、南野、小森均在後備，屬已確認調動選項；不預告何時或為何入替。",
+        "kind": "analysis",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          }
+        ]
+      },
+      "away": {
+        "text": "山岸及內田在後備；青年杉浦、久保另有11月29日U21各90分鐘，不能只看一隊0分鐘就稱為已休息。",
+        "kind": "analysis",
+        "as_of": "2026-12-05",
+        "sources": [
+          {
+            "label": "J.League官方・12月5日正選／完整後備／六名球證",
+            "url": "https://www.jleague.jp/match/j1/2026/120503/lineup/",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-05"
+          },
+          {
+            "label": "名古屋官方・11月29日U21清水3–2名古屋完整紀錄",
+            "url": "https://nagoya-grampus.jp/news/game/2026/1201-3vs.php",
+            "accessed_at": "2026-12-05",
+            "published_at": "2026-12-01"
+          },
+          {
+            "label": "J.League官方・U21清水對名古屋",
+            "url": "https://www.jleague.jp/match/u-21/2026/112925/",
+            "accessed_at": "2026-12-05"
+          }
+        ]
+      }
+    }
+  ]
 }
