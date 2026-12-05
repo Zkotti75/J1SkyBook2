@@ -34,6 +34,8 @@ export function auditPlayerCards({dossier:d,home,away}, snapshot, {rendererSha=p
    const usage=d.teams?.[slug]?.season_usage?.find(u=>String(u.number)===String(p.number));
    if(usage&&current){
     const cutoff=d.teams[slug].season_usage_as_of||d.teams[slug].season_usage_source?.as_of||null;
+    if(cutoff&&current.as_of<cutoff)issues.push('STALE_SEASON_SNAPSHOT');
+    if(!cutoff)issues.push('OVERLAY_CUTOFF_REVIEW');
     if(current.as_of===cutoff){for(const k of ['appearances','goals','minutes','starts'])if(usage[k]!=null&&current[k]!=null&&usage[k]!==current[k])issues.push('OVERLAY_MISMATCH:'+k);}
     else if(!qa.stat_cutoff_note)issues.push('OVERLAY_CUTOFF_REVIEW');
    }
