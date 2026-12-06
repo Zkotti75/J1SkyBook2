@@ -180,7 +180,7 @@ function quickRead(ctx) {
 function commentaryTeam(ctx) {
  const c=ctx.dossier?.match_info?.commentary;
  if(!c?.partner)return '';
- return card('本場評述拍檔',`<div class="commentary-partner"><strong>${e(c.host || '史葛')} ＋ ${e(c.partner)}</strong><small>評述編排已確認 · ${e(c.confirmed_at || '')}</small></div>${matchClaims(ctx,c.bio)}`);
+ return card('本場評述拍檔',`<div class="commentary-partner"><strong>${e(c.host || '史葛')} ＋ ${e(c.partner)}</strong><small>評述編排已確認 · ${e(c.confirmed_at || '')}</small></div>${c.show_broadcast_details===true?`<p class="broadcast-details">播出（香港時間）${e(c.broadcast_hkt)} · ${e(c.channel)} · ${e(c.studio)}；開球 ${e(c.kickoff_hkt)} HKT</p>`:''}${matchClaims(ctx,c.bio)}`);
 }
 function openingBroadcast(ctx) {
  const b=ctx.dossier?.match_info?.opening_broadcast;

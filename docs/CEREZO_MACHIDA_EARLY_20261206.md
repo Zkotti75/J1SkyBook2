@@ -61,3 +61,5 @@
 `npm test`、`npm run cards:qa -- --file=data/matches/2026-12-12-cerezo-osaka-machida.json --audit`，機器全62卡報告：`data/registration-audits/2026-12-06-cerezo-osaka-machida-card-qa.json`。正式兩階段gate因時機及四張傳記未完成維持REVIEW；提早準備不倒填成完成。Pages及實頁驗證結果隨交接回報；CI不代替來源人工覆核。
 
 來源限制：町田官網部分直接HTTP讀取403，但公開搜尋索引可讀賽程／公告正文，並由J.League、JFA及Gekisaka互核；未繞過站點限制。未讀到的內容未寫入。
+
+實頁核對：首次準備提交 `0f255d4` Pages validate/deploy成功（run47655811009），九核心＋盃賽＋加長稿11頁均等待實際內容載入後檢查；62/62球員卡從完整登錄清單進入，均顯示本場日期、最新統計、身份提示及生涯表，58既有已審／4新卡未完成。小修正把既有JSON內的Pearl12:55、Studio28及13:00開球資料在本場01拍檔卡明示；使用本場開關，其他舊頁不變。
