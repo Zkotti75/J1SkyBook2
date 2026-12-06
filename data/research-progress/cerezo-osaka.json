@@ -316,7 +316,7 @@
     {
       "id": "cerezo-osaka-registration-remediation-20261206",
       "kind": "player_research",
-      "status": "queued",
+      "status": "validation_failed",
       "capacity_points": 2,
       "players": [
         {
@@ -334,7 +334,15 @@
           "weight": 1
         }
       ],
-      "notes": "12月12日提前全名單審核新增身份卡；未領取／未宣稱完整傳記完成。尚欠獨立人物材料、個人戰術及TVB中文名確認，來源及具名缺口見docs/CEREZO_MACHIDA_EARLY_20261206.md。"
+      "notes": [
+        "12月12日提前全名單審核新增身份卡；未領取／未宣稱完整傳記完成。尚欠獨立人物材料、個人戰術及TVB中文名確認，來源及具名缺口見docs/CEREZO_MACHIDA_EARLY_20261206.md。",
+        {
+          "date": "2026-12-06",
+          "text": "已補木村JFA早期隊／大學獎項及戰術人物；前田青年入球及生日來源矛盾。兩卡完整總審未完成；前田2024及三項個人戰術仍待核，保持research_incomplete。"
+        }
+      ],
+      "started_at": "2026-12-06",
+      "completed_at": null
     }
   ],
   "status_tag_stage": {
