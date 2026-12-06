@@ -1,0 +1,985 @@
+{
+  "as_of": "2026-12-06",
+  "stage": "early_preparation_only",
+  "baseline_commit": "526fdb37738cff834bf55ad8ee0b19d33e965db2",
+  "note": "Existing strict structural/editorial gates do not independently reverify every historical citation. Match-day freshness findings are expected six days before play; preliminary completion is prohibited until the December9 cup matches are reflected.",
+  "player_renderer_sha256": "5438556263eccf7bca71dc5fc6265e2cfa1804edd6df7420c6c899ec0c730610",
+  "clubs": {
+    "cerezo-osaka": {
+      "registered": 31,
+      "identity_reconciled": 31,
+      "unnumbered": 0,
+      "club_sha256": "af22a22ac1fa87d679135bfadb4597c40dd081aa2d981a4da9d44e2e6e02c548",
+      "sources": [
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
+        }
+      ],
+      "players": [
+        {
+          "id": "cerezo_1",
+          "official_id": "1624840",
+          "number": "1",
+          "name": "上林豪",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "8b2f4ed0b2a4f178adff4a01f2980e362a7e595420f45335afeff4f3d0382c1e",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_23",
+          "official_id": "1300080",
+          "number": "23",
+          "name": "中村航輔",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "6961c40759179062e553f9a8724dc438344fe7328e282144bb2be3fbbf057db0",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_31",
+          "official_id": "1611147",
+          "number": "31",
+          "name": "阿部航斗",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "1141997a41aaf8b7750b1a60c552f626c31327de921a7c785c8b257506e902af",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_46",
+          "official_id": "1646291",
+          "number": "46",
+          "name": "伊斯保拳",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "6f9c3a133a5f132f3477edcae140d7d44cc6c7359ffd1dd750af991e79ac9c8c",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_2",
+          "official_id": "1624315",
+          "number": "2",
+          "name": "中村拓海",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "95a167cb0989e08411c94690083936c515b877b3352d088eab7bc075f6503812",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_4",
+          "official_id": "1500812",
+          "number": "4",
+          "name": "井上黎生人",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "7ca9bb48a3bc860c9a5344a49d861a852260623edf38b142a5e81b18b7f1da14",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_6",
+          "official_id": "900097",
+          "number": "6",
+          "name": "登里享平",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "aaaf5bf9fa77fed206b11a071318ca4c1074d0cd82cc148f67579e0e60bedc2d",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_15",
+          "official_id": "1658776",
+          "number": "15",
+          "name": "靴蘭迪斯",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "d848805bfb74faf007042c2f6587ecf7d5c5143fff753d35697e5f2f0a42bed7",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_16",
+          "official_id": "1626010",
+          "number": "16",
+          "name": "奧田勇斗",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "335aae3c87028e257ef9cf03547e89008bf158311034e64a2a85134c7b0df665",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_27",
+          "official_id": "1635585",
+          "number": "27",
+          "name": "迪安・古爾斯",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "8c9a6ca61bc8b9322504ade8ab37d35d7e2a4e9205478de9dd7dcbe2fac1648d",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_43",
+          "official_id": "1651719",
+          "number": "43",
+          "name": "艾澤莫克韋・奇梅茲耶・海",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "c1fd1017cae0bb541b4763786f3bb02776439b0120442df712cd7db2cdf65755",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_44",
+          "official_id": "1200623",
+          "number": "44",
+          "name": "畠中槙之輔",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "00aa74d7dcb0cc58e21da6def0e419c40ea8ec7192a5123eaf9685f11a583bee",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_66",
+          "official_id": "1627553",
+          "number": "66",
+          "name": "大畑步夢",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "23136488ae1b0cea4d232f7cc9a97d2b52fc4dcb2696f3630c214afb5953b175",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_97",
+          "official_id": "1635375",
+          "number": "97",
+          "name": "鷹啄・查維斯",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "d7389f9ea7925b7e3e7ab675b079a026212575eaaec7780da14c0e37457657da",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": {
+            "published_card": {
+              "height": 187,
+              "weight": 89
+            },
+            "league_list": {
+              "height": 187,
+              "weight": 86
+            },
+            "decision": "保留可讀現行球會官方量度，明列聯盟差異，不作平均。"
+          },
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_7",
+          "official_id": "1600232",
+          "number": "7",
+          "name": "上門知樹",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "43fe6f975d072b3ebadaf4bc559d4974c922b2ebd9d185408dc4c872e5f8daa4",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_8",
+          "official_id": "600064",
+          "number": "8",
+          "name": "香川真司",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "a5bcb9dd49923d3a28256c928cdccd0e88d378056012f3ae77dbc85e6f3cdd3a",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_10",
+          "official_id": "1626013",
+          "number": "10",
+          "name": "田中駿汰",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "7f9fa4fb323f437262b2b779409535d6b57f919b31fb0cb500c201c7f2dfb8ff",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_14",
+          "official_id": "1642028",
+          "number": "14",
+          "name": "橫山夢樹",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "129d8dfc8fa8bff440b7c342c4757d442d96b690fa63a43d2dcbe20f1c49118e",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_17",
+          "official_id": "1640497",
+          "number": "17",
+          "name": "阪田澪哉",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "5838fcdbe6c8aa4d120bc5f08886aef19d756557a383d74af89ccc8bd24c0ab0",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_28",
+          "official_id": "1630179",
+          "number": "28",
+          "name": "岡澤昂星",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "f38bc593111e847fbf957fc5852bc629ef346c3336eedc157d846a8f4eefcf13",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_36",
+          "official_id": "1605304",
+          "number": "36",
+          "name": "艾雲",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "e5b8fef0fbe21fe57e9fb10adb4f9d944224fc85b172352ef3bb9b2ac3bb90cd",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_42",
+          "official_id": "1656065",
+          "number": "42",
+          "name": "鹽尻哲平",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "e1f30ce3ec342081fe94a928c7791dee2d1e7321c43364f1eaaeb34c2472530d",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": {
+            "published_card": {
+              "height": 173,
+              "weight": 70
+            },
+            "league_list": {
+              "height": 172,
+              "weight": 67
+            },
+            "decision": "保留可讀現行球會官方量度，明列聯盟差異，不作平均。"
+          },
+          "dob_source_difference": {
+            "club_profile": "2008-04-13",
+            "league_and_club_registration_announcements": "2008-04-14",
+            "decision": "採兩次有日期球會公告及聯盟一致的4月14日；保留球員頁4月13日差異。"
+          }
+        },
+        {
+          "id": "cerezo_48",
+          "official_id": "1631738",
+          "number": "48",
+          "name": "柴山昌也",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "b62e78824af538ab38ed462ef3e2ecf314aa76b5edf0021af7ac9f152117ad99",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_77",
+          "official_id": "1624314",
+          "number": "77",
+          "name": "盧卡斯・費蘭迪斯",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "a3eb52c8b527b90ca0a1df24177d04f0b3126348e294e062cda40758f8c84da4",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_9",
+          "official_id": "1629394",
+          "number": "9",
+          "name": "櫻川所羅門",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "b9cdeb38953849145d1777c837ba95e3d32419ac65d0b90882c7dd0e17e6e926",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_11",
+          "official_id": "1650806",
+          "number": "11",
+          "name": "堤亞高・安達迪",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "ef843a3a7bc1431d3e277dc93bb75fc5ef0d400a7397593b7253655008193a1e",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_19",
+          "official_id": "1646038",
+          "number": "19",
+          "name": "沙巴治",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "55f92181cb13cbbe5acb3d00cb82258b60f658bd30d2eca12574c3da6e569946",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_41",
+          "official_id": "1632203",
+          "number": "41",
+          "name": "小見洋太",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "bfbbc0e7459fedbfd8d730c0ef499963f4a9f0961f85da5a799ce6babd9aab45",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "cerezo_45",
+          "official_id": "1656841",
+          "number": "45",
+          "name": "永添功樹",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "0afca28a5c2095bd4c2d8ac595a9b3337c0e119eb7dd4578cc7660566c0530bc",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "jleague_cerezo-osaka_33",
+          "official_id": "1658778",
+          "number": "33",
+          "name": "木村 誠之輔",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "1150794061a5b742fd326274b69a9cb244265edd242e279d3cb47de8b8b8a16d",
+          "editorial_gate": "REVIEW",
+          "editorial_issues": [
+            "#33 木村 誠之輔: verification_status is not verified",
+            "#33 木村 誠之輔: verified_at is missing or invalid",
+            "#33 木村 誠之輔: full career route has not been explicitly audited against an early-youth source",
+            "#33 木村 誠之輔: insufficient concrete milestones",
+            "#33 木村 誠之輔: fewer than three player-specific tactical observations",
+            "#33 木村 誠之輔: human-interest research is missing"
+          ],
+          "coverage": [
+            "#33 木村 誠之輔: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "jleague_cerezo-osaka_40",
+          "official_id": "1659461",
+          "number": "40",
+          "name": "前田 遼介",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "b13723dc1bf53e0f5ccad48c8e48f3d685b6d8d7fd3017a02daabbd5834e3457",
+          "editorial_gate": "REVIEW",
+          "editorial_issues": [
+            "#40 前田 遼介: verification_status is not verified",
+            "#40 前田 遼介: verified_at is missing or invalid",
+            "#40 前田 遼介: full career route has not been explicitly audited against an early-youth source",
+            "#40 前田 遼介: insufficient concrete milestones",
+            "#40 前田 遼介: fewer than three player-specific tactical observations",
+            "#40 前田 遼介: human-interest research is missing"
+          ],
+          "coverage": [
+            "#40 前田 遼介: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        }
+      ],
+      "editorial_pass": 29
+    },
+    "machida": {
+      "registered": 31,
+      "identity_reconciled": 31,
+      "unnumbered": 0,
+      "club_sha256": "82de3eac6c500c6491d527b022c14f181ac7cf746382f81281fb23e63f020d18",
+      "sources": [
+        {
+          "url": "https://www.jleague.jp/club/machida/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
+        }
+      ],
+      "players": [
+        {
+          "id": "machida_1",
+          "official_id": "1602204",
+          "number": "1",
+          "name": "谷晃生",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "9e312d2db4975db5fee0939f8a9b92b031c7836a496e103e5ca9a73498cc2808",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#1 谷晃生: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_2",
+          "official_id": "1658865",
+          "number": "2",
+          "name": "奧華查",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "2d1926748e805daf6da4e6559c50a26216edbcf8caef148c5d713a4bc9e58a97",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#2 奧華查: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_3",
+          "official_id": "1100212",
+          "number": "3",
+          "name": "昌子源",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "a95f897ed00cd0fe5096d2295326b19184c34e78b642147b37c1fffb95f6d9c4",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#3 昌子源: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_4",
+          "official_id": "1624302",
+          "number": "4",
+          "name": "菊池大衛流帆",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "0dc629c5de6417166fec5719057487298c6c6ff78feaaabcf170c1aa821353bf",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#4 菊池大衛流帆: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_5",
+          "official_id": "1645998",
+          "number": "5",
+          "name": "迪沙域",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "5fef21809c57e6917fe2d27cb6cacddfc749fbb31625a47533507c8ec3a501e2",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#5 迪沙域: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_6",
+          "official_id": "1635501",
+          "number": "6",
+          "name": "望月亨利海輝",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "04e203bcd4a6efb36a12d3f8fda154ed8bfe8b6557cac6403e651aa7343ae555",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#6 望月亨利海輝: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_7",
+          "official_id": "1604777",
+          "number": "7",
+          "name": "相馬勇紀",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "c9d31f4622cf1d44d3a5358039d7b9ec64accd295edd30cfcfe5569b64dbe078",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#7 相馬勇紀: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_8",
+          "official_id": "1607204",
+          "number": "8",
+          "name": "仙頭啓矢",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "58bff4a5ce608b4011a7759e607f1b797ac9eda706c734e9d620d7341843484f",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#8 仙頭啓矢: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_9",
+          "official_id": "1600008",
+          "number": "9",
+          "name": "小川航基",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "bbf9d55184d2d1673889ad6df4c59c46463834547be4ec79b7e00aab985fe2a2",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#9 小川航基: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_13",
+          "official_id": "900072",
+          "number": "13",
+          "name": "守田達彌",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "017686c6d8dfb6ca0472d1eced7b1c9e2223b11376a4e6d6294cc4f4e72432e5",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#13 守田達彌: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_14",
+          "official_id": "1626167",
+          "number": "14",
+          "name": "松尾佑介",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "7b6f37a2649652cfaf548533e2f1e25cda19c84222e09aafc780dd1392ce6a71",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#14 松尾佑介: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_15",
+          "official_id": "1300318",
+          "number": "15",
+          "name": "米切爾・杜克",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "67c6a967f768d5d9b3b19e9affb20f1a54ff4b310b26b017552a4351406cf8b0",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#15 米切爾・杜克: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_16",
+          "official_id": "1400075",
+          "number": "16",
+          "name": "前寬之",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "cca8e42662bc868fa686df86124b58b7026e719b1c137d2982d0a34577433b36",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#16 前寬之: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_18",
+          "official_id": "1400049",
+          "number": "18",
+          "name": "下田北斗",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "db9408823e9c29a423e6925ee6f9676eb3265bd0ea4ba032abab07d5fe343efa",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#18 下田北斗: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_20",
+          "official_id": "1500452",
+          "number": "20",
+          "name": "西村拓真",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "1b2d55aab8c5b99bae7bc2023002c26e46aeebf76458aa3405955dcec50d4dfc",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#20 西村拓真: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_23",
+          "official_id": "1200059",
+          "number": "23",
+          "name": "白崎凌兵",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "25baf6b248d5aaebace8ad909c0faadcaf2ad2af96439a1a0fa00977479c8506",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#23 白崎凌兵: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_24",
+          "official_id": "1500538",
+          "number": "24",
+          "name": "金眠泰",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "de0a40826a7839ca55b054842d1f5f19f1182e805fd3e6b1e4d6f389c2059faf",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#24 金眠泰: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_28",
+          "official_id": "1650543",
+          "number": "28",
+          "name": "車濟勳",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "3a9cbdeeebdda2f15523507aa407890b83f6febd27f5b8b24f3ce23f30fc3776",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#28 車濟勳: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_29",
+          "official_id": "1641608",
+          "number": "29",
+          "name": "西川楓人",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "bba404208fc600aff5df26e0ab80474504815d72b28f721e4197ae637d5c8bd6",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#29 西川楓人: status tags not yet audited"
+          ],
+          "measurement_difference": {
+            "published_card": {
+              "height": 185,
+              "weight": 79
+            },
+            "league_list": {
+              "height": 185,
+              "weight": 76
+            },
+            "decision": "保留可讀現行球會官方量度，明列聯盟差異，不作平均。"
+          },
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_31",
+          "official_id": "1640980",
+          "number": "31",
+          "name": "尼達・拉維",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "f9c412a598c9513ce8b1614a5f2dbd6616b5ddd55ca2310f80febfca3444ae04",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#31 尼達・拉維: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_33",
+          "official_id": "1629442",
+          "number": "33",
+          "name": "明本考浩",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "f81f48086dce0ae7dabc139950f7f3cbc3e2d612c10be630c782448b424f90f1",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#33 明本考浩: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_34",
+          "official_id": "1654126",
+          "number": "34",
+          "name": "德村楓大",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "6e2bbb441bca7fb9748306cb05ca1dbf4d4521e4bb8a3a77e812e0cfaff5a41f",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#34 德村楓大: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_50",
+          "official_id": "1500301",
+          "number": "50",
+          "name": "岡村大八",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "001cde412ddee6c5fd75c91f6eb34459502aeee8111341a17159f1974f08d905",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#50 岡村大八: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_60",
+          "official_id": "1648369",
+          "number": "60",
+          "name": "真也加 大夢",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "f86525232c3610b5aeece83ac52279edcfd7ed96263d3993724fd429686d16e8",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#60 真也加 大夢: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_66",
+          "official_id": "1657457",
+          "number": "66",
+          "name": "小林亞基高治",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "870c18e37a0bb3d1f1ca90af6650f9b4c875e040bb8402261c2228facb664661",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#66 小林亞基高治: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_79",
+          "official_id": "1651511",
+          "number": "79",
+          "name": "三國基士文",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "b7a77f78e47b1a9697cfdb90c4a05f4cf9bf7eb671941ecf0a7d2136153d65cb",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#79 三國基士文: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_88",
+          "official_id": "1627745",
+          "number": "88",
+          "name": "中村帆高",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "28e8de95aa02fad7c56701ae1a013fe3ddb6eb7443316145863ed3f1c4484eb4",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#88 中村帆高: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_89",
+          "official_id": "1643521",
+          "number": "89",
+          "name": "尼古拉斯・洛迪古斯",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "aff6f3e82e8a135a622726b0c8d0fcc44dcc168d84935384c92ca0865be7fff6",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#89 尼古拉斯・洛迪古斯: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "machida_99",
+          "official_id": "1656011",
+          "number": "99",
+          "name": "泰迪・恩基",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "5a8fcff8adea4bd78869324cac5ac749019196da60a45b67ae2cbd1dd3326d28",
+          "editorial_gate": "PASS",
+          "editorial_issues": [],
+          "coverage": [
+            "#99 泰迪・恩基: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "jleague_machida_39",
+          "official_id": "1648155",
+          "number": "39",
+          "name": "田島 慎之佑",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "d51b6cdd5eadf0ceedbefef3fa75f90276596c521d8785e90a6c88b3fcbd1070",
+          "editorial_gate": "REVIEW",
+          "editorial_issues": [
+            "#39 田島 慎之佑: verification_status is not verified",
+            "#39 田島 慎之佑: verified_at is missing or invalid",
+            "#39 田島 慎之佑: full career route has not been explicitly audited against an early-youth source",
+            "#39 田島 慎之佑: insufficient concrete milestones",
+            "#39 田島 慎之佑: fewer than three player-specific tactical observations",
+            "#39 田島 慎之佑: human-interest research is missing"
+          ],
+          "coverage": [
+            "#39 田島 慎之佑: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        },
+        {
+          "id": "jleague_machida_77",
+          "official_id": "1659287",
+          "number": "77",
+          "name": "原 櫻太",
+          "identity_checked_at": "2026-12-06",
+          "card_sha256": "da361b07207c86a464a4fd6cdf955196c80d152e86ca8d847faaf85a9a20f2c1",
+          "editorial_gate": "REVIEW",
+          "editorial_issues": [
+            "#77 原 櫻太: verification_status is not verified",
+            "#77 原 櫻太: verified_at is missing or invalid",
+            "#77 原 櫻太: full career route has not been explicitly audited against an early-youth source",
+            "#77 原 櫻太: insufficient concrete milestones",
+            "#77 原 櫻太: fewer than three player-specific tactical observations",
+            "#77 原 櫻太: human-interest research is missing"
+          ],
+          "coverage": [
+            "#77 原 櫻太: status tags not yet audited"
+          ],
+          "measurement_difference": null,
+          "dob_source_difference": null
+        }
+      ],
+      "editorial_pass": 29
+    }
+  }
+}

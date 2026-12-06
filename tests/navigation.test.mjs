@@ -112,7 +112,7 @@ test('league assignments retain the separate cup tab and allow its deep link',as
  assert.ok(element('#detail').innerHTML.includes('全部 52 場'));
 });
 test('today optional extended opening deep link stays selected and is the final menu tab',async()=>{
- location.hash=route('extended-opening');await settled();assert.equal(hash,route('extended-opening'));const ids=[...element('#match-nav').innerHTML.matchAll(/data-match-page="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(ids.slice(-2),['cup','extended-opening']);assert.ok(element('#detail').innerHTML.includes('開賽廣告加長版'));assert.ok(element('#detail').innerHTML.includes('七號金子拓郎今場先列後備'));
+ location.hash=route('extended-opening');await settled();assert.equal(hash,route('extended-opening'));const ids=[...element('#match-nav').innerHTML.matchAll(/data-match-page="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(ids.slice(-2),['cup','extended-opening']);assert.ok(element('#detail').innerHTML.includes('開賽廣告加長版'));const f=index.fixtures.find(f=>f.date===featured.date&&f.home===featured.home&&f.away===featured.away);const current=JSON.parse(await readFile(new URL('../data/matches/'+f.file,import.meta.url),'utf8'));assert.ok(element('#detail').innerHTML.includes(current.match_info.extended_opening_broadcast.paragraphs[0]));
 });
 
 

@@ -18,7 +18,7 @@
     },
     "season": "2026/27",
     "season_start": "2026-08-07",
-    "roster_as_of": "2026-09-19",
+    "roster_as_of": "2026-12-06",
     "data_status": "verified",
     "sources": [
       {
@@ -121,23 +121,32 @@
       {
         "season": "2026/27",
         "competition": "J1",
-        "finish": "第10名（3勝1和3負、截至2026-09-17）"
+        "finish": "16位；19分／18場，12月6日截點"
       }
     ],
     "current_season": {
+      "rank": 16,
+      "slug": "cerezo-osaka",
+      "name_zh": "大阪櫻花",
+      "points": 19,
+      "played": 18,
+      "matches": 18,
+      "wins": 4,
+      "draws": 7,
+      "losses": 7,
+      "goals_for": 20,
+      "goals_against": 35,
+      "goal_difference": -15,
       "season": "2026/27",
-      "competition": "明治安田J1 League",
-      "manager": "Pablo Machín",
-      "matches": 8,
-      "wins": 3,
-      "draws": 2,
-      "losses": 3,
-      "points": 11,
-      "goals_for": 7,
-      "goals_against": 12,
-      "goal_difference": -5,
-      "rank": 11,
-      "as_of": "2026-09-19"
+      "competition": "J1",
+      "as_of": "2026-12-06",
+      "sources": [
+        {
+          "url": "https://www.jleague.jp/j1/standings/",
+          "label": "J.League・12月6日18:10 JST完整20隊聯賽榜",
+          "accessed_at": "2026-12-06"
+        }
+      ]
     },
     "leadership": {
       "captain": "田中駿汰",
@@ -148,11 +157,12 @@
       "note": "2026/27官方隊長團。"
     },
     "roster_notes": [
-      "Current squad 29人；逐張球員資料於2026-10-24完成研究。#42鹽尻及#45永添為二種；#43艾澤莫克韋已公告2026/27起職業合約，球會及Data Site仍有二種標記，差異見球員核查註記。",
+      "12月6日完整官方登錄31人，均有號碼及穩定永久卡；29份既有完整研究保留，新增2份身份卡人物研究仍未完成。",
+      "12月12日正式正選及後備尚未公布；12月9日天皇盃後須重查登錄／傷停及負荷。",
       "8月新增：#36 Jackson Irvine、#19 Pablo Sabbag、#15 Javi Hernández。",
       "已不在current squad：#5喜田陽（8/25完全轉會JEF）、#22高橋仁胡（8/12外借Holstein Kiel）、#26久保瑛史（8/27外借Rayluck Shiga）。",
-      "#33木村誠之輔已公布2027年1月加入內定，但截至本audit未正式加入current squad。",
-      "#15靴蘭迪斯、#19沙巴治、#36艾雲：香港中文顯示名由用戶於2026-10-24直接確認。"
+      "#15靴蘭迪斯、#19沙巴治、#36艾雲：香港中文顯示名由用戶於2026-10-24直接確認。",
+      "#33木村誠之輔現為JFA特別指定學生；2027年正式加盟內定與現行參賽資格分開。"
     ],
     "commentary_notes": [
       "Pablo Machín上任後最大可視化變化是4-back轉3-back：wing-back要上下全線、外側CB敢前頂、前場爭第一點後立即搶second ball。",
@@ -1142,6 +1152,11 @@
               "url": "https://www.cerezo.jp/news/2026-0627-1300/",
               "accessed_at": "2026-10-24",
               "published_at": "2026-06-27"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -1191,17 +1206,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
+          "team": "大阪櫻花",
           "appearances": 0,
           "goals": 0,
-          "as_of": "2026-10-23",
-          "notes": "官方頁更新2026-10-23；並非以歷史表橫線推斷。",
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：上林豪逐季紀錄；頁面更新2026-10-23 06:15",
-              "url": "https://www.jleague.jp/player/1624840/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -1289,6 +1317,16 @@
           "url": "https://www.yamaga-fc.com/archives/545793",
           "accessed_at": "2026-10-24",
           "published_at": "2026-05-22"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -1399,7 +1437,52 @@
           "accessed_at": "2026-10-24",
           "published_at": "2024-04-29"
         }
-      ]
+      ],
+      "official_player_id": "1624840",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_23",
@@ -1911,7 +1994,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 11,
+          "appearances": 15,
           "goals": 0,
           "status": "正式球員",
           "notes": "截至10月21日11次踢足共990分鐘，4場清白之身見聯賽頁。",
@@ -1921,6 +2004,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -1987,16 +2075,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 11,
+          "team": "大阪櫻花",
+          "appearances": 15,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 15,
+          "minutes": 1350,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -2072,6 +2174,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -2174,7 +2286,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1300080",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_31",
@@ -2501,7 +2658,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 0,
+          "appearances": 3,
           "goals": 0,
           "status": "外借",
           "notes": "10月21日仍無聯賽出場；10月14日盃賽有上陣，不混作J1。",
@@ -2511,6 +2668,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -2561,16 +2723,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 0,
+          "team": "大阪櫻花",
+          "appearances": 3,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 3,
+          "minutes": 270,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -2626,6 +2802,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -2716,7 +2902,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1611147",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_46",
@@ -2967,6 +3198,11 @@
               "label": "J.League：Isibor育成及出場",
               "url": "https://www.jleague.jp/player/1646291/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -3017,16 +3253,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
+          "team": "大阪櫻花",
           "appearances": 0,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：Isibor育成及出場",
-              "url": "https://www.jleague.jp/player/1646291/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -3076,6 +3326,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -3166,7 +3426,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1646291",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_2",
@@ -3511,7 +3816,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 5,
+          "appearances": 8,
           "goals": 0,
           "status": "正式球員",
           "notes": "官方現季匯總5場0球；歷史球季表未填，不把其橫線當作零。",
@@ -3521,6 +3826,11 @@
               "label": "J.League：中村拓海逐季及現季紀錄；更新2026-10-23 06:15",
               "url": "https://www.jleague.jp/player/1624315/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -3575,19 +3885,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 5,
+          "team": "大阪櫻花",
+          "appearances": 8,
           "goals": 0,
-          "as_of": "2026-10-23",
-          "notes": "現季匯總，更新2026-10-23 06:15。",
+          "starts": 6,
+          "minutes": 444,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：中村拓海逐季及現季紀錄；更新2026-10-23 06:15",
-              "url": "https://www.jleague.jp/player/1624315/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
           ],
-          "minutes": 381,
-          "assists": 0
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -3651,6 +3972,16 @@
           "label": "J.League Data Site：2026/27大阪櫻花登錄、履歷及累計數據",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -3751,7 +4082,52 @@
           "url": "https://www.cerezo.jp/team/players/takumi_nakamura/",
           "accessed_at": "2026-10-24"
         }
-      ]
+      ],
+      "official_player_id": "1624315",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_4",
@@ -4170,8 +4546,8 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 11,
-          "goals": 0,
+          "appearances": 18,
+          "goals": 2,
           "status": "正式球員",
           "notes": "現季匯總截至2026-10-23 06:15；11場全部正選踢足。",
           "verification_status": "verified",
@@ -4180,6 +4556,11 @@
               "label": "J.League：井上黎生人逐季及現季紀錄；更新2026-10-23 06:15",
               "url": "https://www.jleague.jp/player/1500812/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -4233,19 +4614,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 11,
-          "goals": 0,
-          "as_of": "2026-10-23",
-          "notes": "官方現季逐場表11次正選，每場90分鐘；更新2026-10-23 06:15。",
+          "team": "大阪櫻花",
+          "appearances": 18,
+          "goals": 2,
+          "starts": 18,
+          "minutes": 1620,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：井上黎生人逐季及現季紀錄；更新2026-10-23 06:15",
-              "url": "https://www.jleague.jp/player/1500812/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
           ],
-          "minutes": 990,
-          "assists": 0
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -4302,6 +4694,16 @@
           "label": "J.League Data Site：2026/27大阪櫻花登錄、履歷及累計數據",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -4393,7 +4795,52 @@
           "accessed_at": "2026-10-24",
           "published_at": "2022-01-15"
         }
-      ]
+      ],
+      "official_player_id": "1500812",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_6",
@@ -4971,7 +5418,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 2,
+          "appearances": 3,
           "goals": 0,
           "status": "正式球員",
           "notes": "兩次後備：8月15日6分鐘、8月22日1分鐘；截至2026-10-23 06:15。",
@@ -4981,6 +5428,11 @@
               "label": "J.League：登里享平逐季、現季及獎項；更新2026-10-23 06:15",
               "url": "https://www.jleague.jp/player/900097/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -5055,19 +5507,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 2,
+          "team": "大阪櫻花",
+          "appearances": 3,
           "goals": 0,
-          "as_of": "2026-10-23",
-          "notes": "兩次後備合共7分鐘；更新2026-10-23 06:15。",
+          "starts": 0,
+          "minutes": 24,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：登里享平逐季、現季及獎項；更新2026-10-23 06:15",
-              "url": "https://www.jleague.jp/player/900097/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
           ],
-          "minutes": 7,
-          "assists": 0
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -5140,6 +5603,16 @@
           "label": "J.League Data Site：2026/27大阪櫻花登錄、履歷及累計數據",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -5236,7 +5709,52 @@
           "accessed_at": "2026-10-24",
           "published_at": "2025-11-28"
         }
-      ]
+      ],
+      "official_player_id": "900097",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_15",
@@ -5680,8 +6198,8 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 4,
-          "goals": 0,
+          "appearances": 9,
+          "goals": 1,
           "status": "外借",
           "notes": "截至10月21日278分鐘；Opta279的計時差不改出場數。",
           "verification_status": "verified",
@@ -5690,6 +6208,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場紀錄，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -5770,16 +6293,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 4,
-          "goals": 0,
-          "as_of": "2026-10-23",
+          "team": "大阪櫻花",
+          "appearances": 9,
+          "goals": 1,
+          "starts": 5,
+          "minutes": 456,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場紀錄，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -5852,6 +6389,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "用戶 Scott Yang 於2026-10-24直接確認的TVB香港中文顯示名。",
@@ -5954,7 +6501,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1658776",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_16",
@@ -6275,8 +6867,8 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 8,
-          "goals": 0,
+          "appearances": 13,
+          "goals": 1,
           "status": "正式球員",
           "notes": "截至10月21日552分鐘。",
           "verification_status": "verified",
@@ -6285,6 +6877,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場紀錄，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -6335,16 +6932,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 8,
-          "goals": 0,
-          "as_of": "2026-10-23",
+          "team": "大阪櫻花",
+          "appearances": 13,
+          "goals": 1,
+          "starts": 11,
+          "minutes": 1002,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場紀錄，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -6407,6 +7018,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -6498,7 +7119,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1626010",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_27",
@@ -6958,7 +7624,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 11,
+          "appearances": 17,
           "goals": 0,
           "status": "正式球員",
           "notes": "截至10月21日990分鐘。",
@@ -6968,6 +7634,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -7018,16 +7689,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 11,
+          "team": "大阪櫻花",
+          "appearances": 17,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 17,
+          "minutes": 1530,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -7098,6 +7783,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -7193,7 +7888,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1635585",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_43",
@@ -7384,6 +8124,11 @@
               "url": "https://www.cerezo.jp/news/2026-0624-1000/",
               "accessed_at": "2026-10-24",
               "published_at": "2026-06-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -7420,22 +8165,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
+          "team": "大阪櫻花",
           "appearances": 0,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：艾澤莫克韋履歷",
-              "url": "https://www.jleague.jp/player/1651719/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             },
             {
-              "label": "Cerezo：2026/27起職業合約",
-              "url": "https://www.cerezo.jp/news/2026-0624-1000/",
-              "accessed_at": "2026-10-24",
-              "published_at": "2026-06-24"
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -7491,6 +8244,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -7576,7 +8339,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1651719",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_44",
@@ -8068,7 +8876,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 8,
+          "appearances": 10,
           "goals": 0,
           "status": "正式球員",
           "notes": "10月21日619分鐘。",
@@ -8078,6 +8886,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -8128,16 +8941,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 8,
+          "team": "大阪櫻花",
+          "appearances": 10,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 10,
+          "minutes": 799,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -8181,6 +9008,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -8276,7 +9113,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1200623",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_66",
@@ -8592,7 +9474,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 10,
+          "appearances": 17,
           "goals": 0,
           "status": "正式球員",
           "notes": "10月21日688分鐘；FBref686分鐘口徑差異保留採Data Site。",
@@ -8602,6 +9484,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -8686,16 +9573,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 10,
+          "team": "大阪櫻花",
+          "appearances": 17,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 13,
+          "minutes": 1154,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -8755,6 +9656,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -8849,7 +9760,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1627553",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_97",
@@ -8902,7 +9858,8 @@
         "2024枚方JFL 26場3球；2025轉水戶，保留職業前一年的實際層級。（wiki）",
         "2025 J2冠軍、優秀選手，2026-01-03公布永久加盟大阪。（J.League；Cerezo）",
         "2026-02-13接受腰椎手術，3月本人寫復康心情。（Cerezo；Note）",
-        "2026/27至10月21日J1三場，不將春季零上陣視為全年數字。（Data Site）"
+        "2026/27至10月21日J1三場，不將春季零上陣視為全年數字。（Data Site）",
+        "櫻花現行球員頁187cm／89kg；聯盟表187cm／86kg（2026年12月6日來源差異覆核）。"
       ],
       "tactical_traits": [
         "高身形、空中爭頂及正面對抗是訪問導言明確指出的武器，並非由身高單一推斷。（2025-04-14 Ibanavi，ibanavi.net）",
@@ -9080,7 +10037,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 3,
+          "appearances": 5,
           "goals": 0,
           "status": "正式球員",
           "notes": "10月21日217分鐘；10月10日37分鐘後備、之後兩場踢足。",
@@ -9090,6 +10047,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -9152,16 +10114,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 3,
+          "team": "大阪櫻花",
+          "appearances": 5,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 4,
+          "minutes": 383,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -9230,6 +10206,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -9327,7 +10313,68 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1635375",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-07-16",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.cerezo.jp/team/players/travis_takahashi/",
+            "label": "櫻花現行球員頁187cm／89kg；聯盟表187cm／86kg",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。",
+        "source_difference": {
+          "published_card": {
+            "height": 187,
+            "weight": 89
+          },
+          "league_list": {
+            "height": 187,
+            "weight": 86
+          },
+          "decision": "保留可讀現行球會官方量度，明列聯盟差異，不作平均。"
+        }
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_7",
@@ -9630,7 +10677,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 4,
+          "appearances": 11,
           "goals": 1,
           "status": "正式球員",
           "notes": "逐場表有8/8、9/12、9/19、10/21四場；10/20更新的匯總仍為3場，採較新逐場表計4，非混入盃賽。",
@@ -9640,6 +10687,11 @@
               "label": "J.League：上門知樹逐季表及現季逐場表",
               "url": "https://www.jleague.jp/player/1600232/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -9690,16 +10742,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 4,
+          "team": "大阪櫻花",
+          "appearances": 11,
           "goals": 1,
-          "as_of": "2026-10-23",
+          "starts": 3,
+          "minutes": 327,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：上門知樹逐季表及現季逐場表",
-              "url": "https://www.jleague.jp/player/1600232/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -9749,6 +10815,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -9838,7 +10914,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1600232",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_8",
@@ -10537,7 +11658,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 10,
+          "appearances": 12,
           "goals": 0,
           "status": "正式球員",
           "notes": "",
@@ -10547,6 +11668,11 @@
               "label": "J.League：香川真司逐季、現季及獎項",
               "url": "https://www.jleague.jp/player/600064/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -10597,16 +11723,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 10,
+          "team": "大阪櫻花",
+          "appearances": 12,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 6,
+          "minutes": 421,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：香川真司逐季、現季及獎項",
-              "url": "https://www.jleague.jp/player/600064/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -10678,6 +11818,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -10783,7 +11933,52 @@
           "accessed_at": "2026-10-24",
           "published_at": "2025-07-21"
         }
-      ]
+      ],
+      "official_player_id": "600064",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_10",
@@ -11088,7 +12283,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 11,
+          "appearances": 18,
           "goals": 0,
           "status": "正式球員",
           "notes": "",
@@ -11098,6 +12293,11 @@
               "label": "J.League：田中逐季、現季及獎項",
               "url": "https://www.jleague.jp/player/1626013/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -11148,17 +12348,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 11,
+          "team": "大阪櫻花",
+          "appearances": 18,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 18,
+          "minutes": 1601,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：田中逐季、現季及獎項",
-              "url": "https://www.jleague.jp/player/1626013/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
           ],
-          "assists": 1
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -11214,6 +12427,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -11309,7 +12532,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1626013",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_14",
@@ -11545,8 +12813,8 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 9,
-          "goals": 1,
+          "appearances": 16,
+          "goals": 2,
           "status": "正式球員",
           "notes": "截至10月21日，473分鐘。",
           "verification_status": "verified",
@@ -11555,6 +12823,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場紀錄，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -11605,16 +12878,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 9,
-          "goals": 1,
-          "as_of": "2026-10-23",
+          "team": "大阪櫻花",
+          "appearances": 16,
+          "goals": 2,
+          "starts": 9,
+          "minutes": 814,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場紀錄，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -11675,6 +12962,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -11766,7 +13063,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1642028",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_17",
@@ -11966,8 +13308,8 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 1,
-          "goals": 0,
+          "appearances": 5,
+          "goals": 1,
           "status": "正式球員",
           "notes": "截至10月21日1分鐘；9月29日盃賽為復出，不能混入聯賽場數。",
           "verification_status": "verified",
@@ -11976,6 +13318,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -12026,16 +13373,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 1,
-          "goals": 0,
-          "as_of": "2026-10-23",
+          "team": "大阪櫻花",
+          "appearances": 5,
+          "goals": 1,
+          "starts": 3,
+          "minutes": 228,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -12092,6 +13453,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -12182,7 +13553,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1640497",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_28",
@@ -12533,7 +13949,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 6,
+          "appearances": 8,
           "goals": 0,
           "status": "正式球員",
           "notes": "10月21日278分鐘；聯賽歷史表仍把當季列藤枝，採現役名單及Data Site。",
@@ -12543,6 +13959,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -12593,16 +14014,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 6,
+          "team": "大阪櫻花",
+          "appearances": 8,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 3,
+          "minutes": 348,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -12647,6 +14082,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -12737,7 +14182,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1630179",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_36",
@@ -13221,7 +14711,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 9,
+          "appearances": 14,
           "goals": 0,
           "status": "正式球員",
           "notes": "截至10月21日760分鐘；不沿用Opta早期5場快照。",
@@ -13231,6 +14721,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -13267,16 +14762,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 9,
+          "team": "大阪櫻花",
+          "appearances": 14,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 13,
+          "minutes": 1210,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -13334,6 +14843,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "用戶 Scott Yang 於2026-10-24直接確認的TVB香港中文顯示名。",
@@ -13418,7 +14937,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1605304",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_42",
@@ -13465,7 +15029,9 @@
       "milestones": [
         "2020大阪U-12決賽由邊路帶入射門，被門將擋出。（JFA決賽報道）",
         "2024 U-16日本代表土耳其遠征名單10號。（JFA）",
-        "2026-02-13二種登錄，一隊號碼42。（Cerezo）"
+        "2026-02-13二種登錄，一隊號碼42。（Cerezo）",
+        "櫻花11月18日升格公告173cm／70kg；聯盟表172cm／67kg（2026年12月6日來源差異覆核）。",
+        "出生日期來源差異：球員頁寫2008年4月13日；球會2月13日二種公告、11月18日升格公告及J.League寫4月14日，現保留4月14日，差異未隱去。"
       ],
       "tactical_traits": [
         "U-12決賽由左角附近帶入射門，提供確實的邊路推進例子；只屬2020青年賽。（JFA，jfa.jp）",
@@ -13574,7 +15140,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 0,
+          "appearances": 2,
           "goals": 0,
           "status": "二種",
           "notes": "聯賽官方10月16日快照；未用盃賽名單推算聯賽。",
@@ -13584,6 +15150,11 @@
               "label": "J.League：鹽尻履歷及零出場",
               "url": "https://www.jleague.jp/player/1656065/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -13606,16 +15177,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 0,
+          "team": "大阪櫻花",
+          "appearances": 2,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 0,
+          "minutes": 4,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：鹽尻履歷及零出場",
-              "url": "https://www.jleague.jp/player/1656065/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -13670,6 +15255,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -13754,7 +15349,73 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1656065",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.cerezo.jp/academy/news/2026-1118-1500/",
+            "label": "櫻花11月18日升格公告173cm／70kg；聯盟表172cm／67kg",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。",
+        "source_difference": {
+          "published_card": {
+            "height": 173,
+            "weight": 70
+          },
+          "league_list": {
+            "height": 172,
+            "weight": 67
+          },
+          "decision": "保留可讀現行球會官方量度，明列聯盟差異，不作平均。"
+        },
+        "dob_source_difference": {
+          "club_profile": "2008-04-13",
+          "league_and_club_registration_announcements": "2008-04-14",
+          "decision": "採兩次有日期球會公告及聯盟一致的4月14日；保留球員頁4月13日差異。"
+        }
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_48",
@@ -14050,6 +15711,11 @@
               "label": "J.League：柴山逐季",
               "url": "https://www.jleague.jp/player/1631738/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -14100,16 +15766,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
+          "team": "大阪櫻花",
           "appearances": 0,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：柴山逐季",
-              "url": "https://www.jleague.jp/player/1631738/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -14160,6 +15840,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -14249,7 +15939,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1631738",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_77",
@@ -14808,7 +16543,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 9,
+          "appearances": 14,
           "goals": 2,
           "status": "正式球員",
           "notes": "10月21日458分鐘。",
@@ -14818,6 +16553,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -14874,16 +16614,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 9,
+          "team": "大阪櫻花",
+          "appearances": 14,
           "goals": 2,
-          "as_of": "2026-10-23",
+          "starts": 10,
+          "minutes": 834,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -14984,6 +16738,16 @@
           "url": "https://www.gazetadealagoas.com.br/esportes/142283/alagoas-estreia-muito-bem-na-copinha?_=amp",
           "accessed_at": "2026-10-24",
           "published_at": "2014-01-07"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -15085,7 +16849,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1624314",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_9",
@@ -15352,8 +17161,8 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 10,
-          "goals": 3,
+          "appearances": 15,
+          "goals": 5,
           "status": "正式球員",
           "notes": "",
           "verification_status": "verified",
@@ -15362,6 +17171,11 @@
               "label": "J.League：櫻川逐季及現季紀錄",
               "url": "https://www.jleague.jp/player/1629394/",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -15412,16 +17226,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 10,
-          "goals": 3,
-          "as_of": "2026-10-23",
+          "team": "大阪櫻花",
+          "appearances": 15,
+          "goals": 5,
+          "starts": 10,
+          "minutes": 995,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League：櫻川逐季及現季紀錄",
-              "url": "https://www.jleague.jp/player/1629394/",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -15483,6 +17311,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -15578,7 +17416,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1629394",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-12-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_11",
@@ -15996,7 +17879,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 8,
+          "appearances": 12,
           "goals": 1,
           "status": "正式球員",
           "notes": "截至10月21日，302分鐘；非盃賽合計。",
@@ -16006,6 +17889,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場紀錄，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -16122,16 +18010,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 8,
+          "team": "大阪櫻花",
+          "appearances": 12,
           "goals": 1,
-          "as_of": "2026-10-23",
+          "starts": 6,
+          "minutes": 609,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場紀錄，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -16202,6 +18104,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -16302,7 +18214,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1650806",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-12-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_19",
@@ -16793,8 +18750,8 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 9,
-          "goals": 1,
+          "appearances": 12,
+          "goals": 3,
           "status": "正式球員",
           "notes": "截至10月21日282分鐘；10月21日對名古屋首個J1入球。",
           "verification_status": "verified",
@@ -16803,6 +18760,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -16877,16 +18839,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 9,
-          "goals": 1,
-          "as_of": "2026-10-23",
+          "team": "大阪櫻花",
+          "appearances": 12,
+          "goals": 3,
+          "starts": 5,
+          "minutes": 479,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -16969,6 +18945,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "用戶 Scott Yang 於2026-10-24直接確認的TVB香港中文顯示名。",
@@ -17067,7 +19053,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1646038",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-12-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_41",
@@ -17399,7 +19430,7 @@
           "season": "2026/27",
           "team": "大阪櫻花",
           "competition": "J1",
-          "appearances": 7,
+          "appearances": 14,
           "goals": 1,
           "status": "外借",
           "notes": "10月21日389分鐘。",
@@ -17409,6 +19440,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -17473,16 +19509,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 7,
+          "team": "大阪櫻花",
+          "appearances": 14,
           "goals": 1,
-          "as_of": "2026-10-23",
+          "starts": 9,
+          "minutes": 777,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -17538,6 +19588,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -17628,7 +19688,52 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1632203",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-12-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     },
     {
       "id": "cerezo_45",
@@ -17806,6 +19911,11 @@
               "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
               "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
               "accessed_at": "2026-10-24"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
             }
           ]
         }
@@ -17828,16 +19938,30 @@
         {
           "season": "2026/27",
           "competition": "J1",
+          "team": "大阪櫻花",
           "appearances": 0,
           "goals": 0,
-          "as_of": "2026-10-23",
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-12-06",
           "sources": [
             {
-              "label": "J.League Data Site：2026/27大阪櫻花出場，2026-10-21更新",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%EF%BC%A3%E5%A4%A7%E9%98%AA&team_id=20&team_id_ex=20",
-              "accessed_at": "2026-10-24"
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
             }
-          ]
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
         }
       ],
       "sources": [
@@ -17893,6 +20017,16 @@
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
           "url": "https://data.j-league.or.jp/SFIX02/search?lang=ja&selectValue=1&selectValueTeam=20",
           "accessed_at": "2026-10-24"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -17973,7 +20107,502 @@
           "accessed_at": "2026-10-24"
         }
       ],
-      "status_tags_reviewed_at": "2026-10-24"
+      "status_tags_reviewed_at": "2026-10-24",
+      "official_player_id": "1656841",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-12-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "complete",
+        "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
+      },
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jleague_cerezo-osaka_33",
+      "number": "33",
+      "name_ja": "木村 誠之輔",
+      "name_zh": "木村 誠之輔",
+      "name_en": "KIMURA Seinosuke",
+      "display_name_basis": "沿用官方日文，TVB指定中文名未確認",
+      "position": "DF",
+      "dob": "2004-06-15",
+      "birthplace": "兵庫県",
+      "height": 186,
+      "weight": 76,
+      "nationality": "日本",
+      "verification_status": "research_incomplete",
+      "verified_at": null,
+      "sources": [
+        {
+          "url": "https://www.jleague.jp/player/1658778/",
+          "label": "J.League・具名球員身份及生涯",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://www.jfa.jp/about_jfa/news/00036666/",
+          "label": "JFA・8月25日木村誠之輔特別指定認定",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
+        }
+      ],
+      "registration_note": "JFA特別指定學生；正式加盟內定不等於已成職業球員",
+      "status_tags": [
+        {
+          "label": "特別指定"
+        }
+      ],
+      "career": [
+        {
+          "season": null,
+          "team": "フィオーレ兵庫尼崎F.C",
+          "competition": "青年／大學",
+          "appearances": null,
+          "goals": null,
+          "status": "育成所屬紀錄",
+          "notes": "公告列路線；年份與數字未公布，不推算。",
+          "sources": [
+            {
+              "url": "https://www.jfa.jp/about_jfa/news/00036666/",
+              "label": "JFA・8月25日木村誠之輔特別指定認定",
+              "accessed_at": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "season": null,
+          "team": "大阪櫻花西U-15",
+          "competition": "青年／大學",
+          "appearances": null,
+          "goals": null,
+          "status": "育成所屬紀錄",
+          "notes": "公告列路線；年份與數字未公布，不推算。",
+          "sources": [
+            {
+              "url": "https://www.jfa.jp/about_jfa/news/00036666/",
+              "label": "JFA・8月25日木村誠之輔特別指定認定",
+              "accessed_at": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "season": null,
+          "team": "大阪櫻花U-18",
+          "competition": "青年／大學",
+          "appearances": null,
+          "goals": null,
+          "status": "育成所屬紀錄",
+          "notes": "公告列路線；年份與數字未公布，不推算。",
+          "sources": [
+            {
+              "url": "https://www.jfa.jp/about_jfa/news/00036666/",
+              "label": "JFA・8月25日木村誠之輔特別指定認定",
+              "accessed_at": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "season": null,
+          "team": "立命館大學",
+          "competition": "青年／大學",
+          "appearances": null,
+          "goals": null,
+          "status": "育成所屬紀錄",
+          "notes": "公告列路線；年份與數字未公布，不推算。",
+          "sources": [
+            {
+              "url": "https://www.jfa.jp/about_jfa/news/00036666/",
+              "label": "JFA・8月25日木村誠之輔特別指定認定",
+              "accessed_at": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "season": "2026/27",
+          "team": "大阪櫻花",
+          "competition": "J1",
+          "appearances": 0,
+          "goals": 0,
+          "status": "JFA特別指定學生；正式加盟內定不等於已成職業球員",
+          "notes": "登錄資格與職業合約／正式加盟分開；並非本場入選。",
+          "sources": [
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+              "label": "J.League Data Site・12月4日更新正式登錄表",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/player/1658778/",
+              "label": "J.League・具名球員身份及生涯",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jfa.jp/about_jfa/news/00036666/",
+              "label": "JFA・8月25日木村誠之輔特別指定認定",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            }
+          ]
+        }
+      ],
+      "milestones": [
+        "JFA特別指定學生；正式加盟內定不等於已成職業球員（來源及日期見資料來源）。",
+        "截至12月6日官方2026/27 J1總欄為0次上陣；未公布本場選拔。"
+      ],
+      "tactical_traits": [],
+      "research_gaps": [
+        "完整獨立人物傳記及個人戰術研究未完成",
+        "TVB指定中文顯示名未確認；沿用官方日文",
+        "學校／青年年份及賽季數字未由公告完整公布，保持空白"
+      ],
+      "player_image": "https://www.jleague.jp/img/cache/2026/cosaka/player/main/1658778_l.webp",
+      "intro": "木村 誠之輔，2004-06-15出生，JFA特別指定學生；正式加盟內定不等於已成職業球員。官方列號碼為33、位置DF；登錄不等於12月12日入選。公告所列育成路線見下表，沒有把學生／青年紀錄寫成已完成職業生涯。",
+      "official_player_id": "1658778",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-09-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "needs_review",
+        "note": "新登錄身份資料已核；完整人物研究未完成。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "大阪櫻花",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-12-06",
+          "sources": [
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
+            }
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+        }
+      ],
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jleague_cerezo-osaka_40",
+      "number": "40",
+      "name_ja": "前田 遼介",
+      "name_zh": "前田 遼介",
+      "name_en": "MAEDA Ryosuke",
+      "display_name_basis": "沿用官方日文，TVB指定中文名未確認",
+      "position": "MF",
+      "dob": "2008-08-14",
+      "birthplace": "和歌山県",
+      "height": 172,
+      "weight": 72,
+      "nationality": "日本",
+      "verification_status": "research_incomplete",
+      "verified_at": null,
+      "sources": [
+        {
+          "url": "https://www.jleague.jp/player/1659461/",
+          "label": "J.League・具名球員身份及生涯",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://www.cerezo.jp/news/2026-1204-1400/",
+          "label": "櫻花官方・12月4日前田遼介二種登錄",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://www.jleague.jp/club/cosaka/player/",
+          "label": "J.League・現行完整球會列名／賽季總數",
+          "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+          "label": "J.League Data Site・12月4日更新正式登錄表",
+          "accessed_at": "2026-12-06"
+        }
+      ],
+      "registration_note": "二種登錄；大阪櫻花U-18",
+      "status_tags": [
+        {
+          "label": "二種登錄"
+        }
+      ],
+      "career": [
+        {
+          "season": null,
+          "team": "岩出FC Azul",
+          "competition": "青年／大學",
+          "appearances": null,
+          "goals": null,
+          "status": "育成所屬紀錄",
+          "notes": "公告列路線；年份與數字未公布，不推算。",
+          "sources": [
+            {
+              "url": "https://www.cerezo.jp/news/2026-1204-1400/",
+              "label": "櫻花官方・12月4日前田遼介二種登錄",
+              "accessed_at": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "season": null,
+          "team": "大阪櫻花和歌山U-15",
+          "competition": "青年／大學",
+          "appearances": null,
+          "goals": null,
+          "status": "育成所屬紀錄",
+          "notes": "公告列路線；年份與數字未公布，不推算。",
+          "sources": [
+            {
+              "url": "https://www.cerezo.jp/news/2026-1204-1400/",
+              "label": "櫻花官方・12月4日前田遼介二種登錄",
+              "accessed_at": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "season": null,
+          "team": "大阪櫻花U-18",
+          "competition": "青年／大學",
+          "appearances": null,
+          "goals": null,
+          "status": "育成所屬紀錄",
+          "notes": "公告列路線；年份與數字未公布，不推算。",
+          "sources": [
+            {
+              "url": "https://www.cerezo.jp/news/2026-1204-1400/",
+              "label": "櫻花官方・12月4日前田遼介二種登錄",
+              "accessed_at": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "season": "2026/27",
+          "team": "大阪櫻花",
+          "competition": "J1",
+          "appearances": 0,
+          "goals": 0,
+          "status": "二種登錄；大阪櫻花U-18",
+          "notes": "登錄資格與職業合約／正式加盟分開；並非本場入選。",
+          "sources": [
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+              "label": "J.League Data Site・12月4日更新正式登錄表",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/player/1659461/",
+              "label": "J.League・具名球員身份及生涯",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.cerezo.jp/news/2026-1204-1400/",
+              "label": "櫻花官方・12月4日前田遼介二種登錄",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            }
+          ]
+        }
+      ],
+      "milestones": [
+        "二種登錄；大阪櫻花U-18（來源及日期見資料來源）。",
+        "截至12月6日官方2026/27 J1總欄為0次上陣；未公布本場選拔。"
+      ],
+      "tactical_traits": [],
+      "research_gaps": [
+        "完整獨立人物傳記及個人戰術研究未完成",
+        "TVB指定中文顯示名未確認；沿用官方日文",
+        "學校／青年年份及賽季數字未由公告完整公布，保持空白"
+      ],
+      "player_image": "https://www.jleague.jp/img/cache/2026/cosaka/player/main/1659461_l.webp",
+      "intro": "前田 遼介，2008-08-14出生，二種登錄；大阪櫻花U-18。官方列號碼為40、位置MF；登錄不等於12月12日入選。公告所列育成路線見下表，沒有把學生／青年紀錄寫成已完成職業生涯。",
+      "official_player_id": "1659461",
+      "vitals_audit": {
+        "checked_at": "2026-12-06",
+        "source_updated_at": "2026-12-04",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・現行完整球會列名／賽季總數",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・12月4日更新正式登錄表",
+            "accessed_at": "2026-12-06"
+          }
+        ],
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+      },
+      "card_qa": {
+        "identity": "checked",
+        "identity_checked_at": "2026-12-06",
+        "editorial": "needs_review",
+        "note": "新登錄身份資料已核；完整人物研究未完成。"
+      },
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "team": "大阪櫻花",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0,
+          "as_of": "2026-12-06",
+          "sources": [
+            {
+              "url": "https://www.jleague.jp/club/cosaka/player/",
+              "label": "J.League・現行完整球會列名／賽季總數",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.football-lab.jp/c-os",
+              "label": "Football LAB・11月30日更新本會聯賽樣本",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
+              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
+              "accessed_at": "2026-12-06"
+            }
+          ],
+          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+        }
+      ],
+      "match_week": {
+        "fixture_date": "2026-12-12",
+        "as_of": "2026-12-06",
+        "opponent": "町田澤維亞",
+        "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
+        "matchup_notes": [
+          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cerezo.jp/matches/result/2026121202/",
+            "label": "櫻花官方・12月12日町田戰賽程",
+            "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/",
+            "label": "J.League・12月12日J1第19輪",
+            "accessed_at": "2026-12-06"
+          }
+        ]
+      }
     }
   ]
 }

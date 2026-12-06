@@ -2,9 +2,9 @@
   "schema_version": 1,
   "club": "cerezo-osaka",
   "club_name_zh": "大阪櫻花",
-  "player_research_status": "completed",
-  "updated_at": "2026-10-24",
-  "roster_players": 29,
+  "player_research_status": "in_progress",
+  "updated_at": "2026-12-06",
+  "roster_players": 31,
   "baseline_complete_players": [],
   "batches": [
     {
@@ -312,11 +312,34 @@
           "text": "All eight batches complete: 29/29 players. Strict Cerezo validation: 0 errors, 0 warnings, 0 blockers; 89 optional coverage gaps retained rather than inferred. Site tests 30/30. Shiojiri and Nagasoe preferred foot remain explicitly unconfirmed."
         }
       ]
+    },
+    {
+      "id": "cerezo-osaka-registration-remediation-20261206",
+      "kind": "player_research",
+      "status": "queued",
+      "capacity_points": 2,
+      "players": [
+        {
+          "id": "jleague_cerezo-osaka_33",
+          "number": "33",
+          "name_zh": "木村 誠之輔",
+          "name_en": "KIMURA Seinosuke",
+          "weight": 1
+        },
+        {
+          "id": "jleague_cerezo-osaka_40",
+          "number": "40",
+          "name_zh": "前田 遼介",
+          "name_en": "MAEDA Ryosuke",
+          "weight": 1
+        }
+      ],
+      "notes": "12月12日提前全名單審核新增身份卡；未領取／未宣稱完整傳記完成。尚欠獨立人物材料、個人戰術及TVB中文名確認，來源及具名缺口見docs/CEREZO_MACHIDA_EARLY_20261206.md。"
     }
   ],
   "status_tag_stage": {
     "status": "scheduled",
     "reviewed_players": 0,
-    "total_players": 29
+    "total_players": 31
   }
 }

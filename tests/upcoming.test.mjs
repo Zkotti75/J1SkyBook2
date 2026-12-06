@@ -50,9 +50,9 @@ test('matchday lineups, bans and returnee agree with player cards',()=>{
  assert.ok(d.teams.fukuoka.lineup.starters.some(x=>x.text.startsWith('#11 ')));
  const p=home.players.find(p=>p.number==='60');
  assert.deepEqual(evaluatePlayerCard(p,'machida').issues,[]);
- assert.equal(p.career.find(r=>r.season==='2026/27').appearances,null);
+ const fresh=p.season_stats.find(r=>r.season==='2026/27'&&r.competition==='J1');assert.ok(fresh.as_of>=d.date);assert.equal(p.career.find(r=>r.season==='2026/27').appearances,fresh.appearances);assert.ok(fresh.sources.some(s=>s.url==='https://www.jleague.jp/club/machida/player/'));
  assert.ok(p.sources.some(s=>s.url.includes('news-363694')));
- assert.ok(p.match_week.selection_status.includes('待公布') || p.match_week.selection_status.includes('未列'));
+ assert.ok(/待公布|未列|尚未.*(?:公布|發表)/.test(p.match_week.selection_status));
  assert.equal(d.match_info.referee,'飯田淳平');
  assert.equal(d.teams.machida.stats.rank,4);
  for(const slug of ['machida','fukuoka'])assert.equal(d.teams[slug].game_log.find(r=>r.date===d.date).score,null);
