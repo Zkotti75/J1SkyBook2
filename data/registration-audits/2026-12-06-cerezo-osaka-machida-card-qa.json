@@ -2,14 +2,14 @@
   "as_of": "2026-12-06",
   "stage": "early_preparation_only",
   "baseline_commit": "526fdb37738cff834bf55ad8ee0b19d33e965db2",
-  "note": "Existing strict structural/editorial gates do not independently reverify every historical citation. Match-day freshness findings are expected six days before play; preliminary completion is prohibited until the December9 cup matches are reflected.",
+  "note": "Existing strict structural/editorial gates do not independently reverify every historical citation. Match-day freshness findings are expected six days before play; preliminary completion is prohibited until the December9 cup matches are reflected. 同日四卡補修後重算資料／問題清單；不代表1–2天或賽日門檻完成。",
   "player_renderer_sha256": "5438556263eccf7bca71dc5fc6265e2cfa1804edd6df7420c6c899ec0c730610",
   "clubs": {
     "cerezo-osaka": {
       "registered": 31,
       "identity_reconciled": 31,
       "unnumbered": 0,
-      "club_sha256": "af22a22ac1fa87d679135bfadb4597c40dd081aa2d981a4da9d44e2e6e02c548",
+      "club_sha256": "8e615fb48994361391db1654cf46c7599ada4476ff1ba9fa3ccf88c44708c399",
       "sources": [
         {
           "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -430,15 +430,11 @@
           "number": "33",
           "name": "木村 誠之輔",
           "identity_checked_at": "2026-12-06",
-          "card_sha256": "1150794061a5b742fd326274b69a9cb244265edd242e279d3cb47de8b8b8a16d",
+          "card_sha256": "5bc24f6881d29c685088d83598d351a66a1f225e1141297a28c6f8c97c0b701d",
           "editorial_gate": "REVIEW",
           "editorial_issues": [
             "#33 木村 誠之輔: verification_status is not verified",
-            "#33 木村 誠之輔: verified_at is missing or invalid",
-            "#33 木村 誠之輔: full career route has not been explicitly audited against an early-youth source",
-            "#33 木村 誠之輔: insufficient concrete milestones",
-            "#33 木村 誠之輔: fewer than three player-specific tactical observations",
-            "#33 木村 誠之輔: human-interest research is missing"
+            "#33 木村 誠之輔: verified_at is missing or invalid"
           ],
           "coverage": [
             "#33 木村 誠之輔: status tags not yet audited"
@@ -452,21 +448,19 @@
           "number": "40",
           "name": "前田 遼介",
           "identity_checked_at": "2026-12-06",
-          "card_sha256": "b13723dc1bf53e0f5ccad48c8e48f3d685b6d8d7fd3017a02daabbd5834e3457",
+          "card_sha256": "ab493207ade9a744779823ae1470755b8a4764e91795e6031aaaff23a1195a70",
           "editorial_gate": "REVIEW",
           "editorial_issues": [
             "#40 前田 遼介: verification_status is not verified",
             "#40 前田 遼介: verified_at is missing or invalid",
-            "#40 前田 遼介: full career route has not been explicitly audited against an early-youth source",
-            "#40 前田 遼介: insufficient concrete milestones",
-            "#40 前田 遼介: fewer than three player-specific tactical observations",
-            "#40 前田 遼介: human-interest research is missing"
+            "#40 前田 遼介: career table omits 2024",
+            "#40 前田 遼介: fewer than three player-specific tactical observations"
           ],
           "coverage": [
             "#40 前田 遼介: status tags not yet audited"
           ],
           "measurement_difference": null,
-          "dob_source_difference": null
+          "dob_source_difference": "球會個人頁寫2008-08-13；12月4日二種登錄公告及J.League ID1659461均2008-08-14。本卡暫採兩個一致的登錄來源14日，個人頁差異未獲球會解釋；不隱去矛盾。"
         }
       ],
       "editorial_pass": 29
@@ -475,7 +469,7 @@
       "registered": 31,
       "identity_reconciled": 31,
       "unnumbered": 0,
-      "club_sha256": "82de3eac6c500c6491d527b022c14f181ac7cf746382f81281fb23e63f020d18",
+      "club_sha256": "5cdbd4243411e76e9c670b144f7a214324ad881bf58107b6a6c9cd65704be099",
       "sources": [
         {
           "url": "https://www.jleague.jp/club/machida/player/",
@@ -940,15 +934,11 @@
           "number": "39",
           "name": "田島 慎之佑",
           "identity_checked_at": "2026-12-06",
-          "card_sha256": "d51b6cdd5eadf0ceedbefef3fa75f90276596c521d8785e90a6c88b3fcbd1070",
+          "card_sha256": "99a677120529589a573b38849aac2452547d918f85986983ddc6fa1650f93a98",
           "editorial_gate": "REVIEW",
           "editorial_issues": [
             "#39 田島 慎之佑: verification_status is not verified",
-            "#39 田島 慎之佑: verified_at is missing or invalid",
-            "#39 田島 慎之佑: full career route has not been explicitly audited against an early-youth source",
-            "#39 田島 慎之佑: insufficient concrete milestones",
-            "#39 田島 慎之佑: fewer than three player-specific tactical observations",
-            "#39 田島 慎之佑: human-interest research is missing"
+            "#39 田島 慎之佑: verified_at is missing or invalid"
           ],
           "coverage": [
             "#39 田島 慎之佑: status tags not yet audited"
@@ -962,15 +952,12 @@
           "number": "77",
           "name": "原 櫻太",
           "identity_checked_at": "2026-12-06",
-          "card_sha256": "da361b07207c86a464a4fd6cdf955196c80d152e86ca8d847faaf85a9a20f2c1",
+          "card_sha256": "73e7f46d477b5022541cf1d52ade0fd1daba3bff5acf7fe799631101f66b7025",
           "editorial_gate": "REVIEW",
           "editorial_issues": [
             "#77 原 櫻太: verification_status is not verified",
             "#77 原 櫻太: verified_at is missing or invalid",
-            "#77 原 櫻太: full career route has not been explicitly audited against an early-youth source",
-            "#77 原 櫻太: insufficient concrete milestones",
-            "#77 原 櫻太: fewer than three player-specific tactical observations",
-            "#77 原 櫻太: human-interest research is missing"
+            "#77 原 櫻太: fewer than three player-specific tactical observations"
           ],
           "coverage": [
             "#77 原 櫻太: status tags not yet audited"
