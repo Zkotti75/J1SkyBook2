@@ -1211,25 +1211,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -1440,8 +1435,8 @@
       ],
       "official_player_id": "1624840",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -1452,23 +1447,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -1481,7 +1486,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -2080,25 +2118,20 @@
           "goals": 0,
           "starts": 15,
           "minutes": 1350,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -2289,8 +2322,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1300080",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -2301,23 +2334,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -2330,7 +2373,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -2728,25 +2804,20 @@
           "goals": 0,
           "starts": 3,
           "minutes": 270,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -2905,8 +2976,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1611147",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -2917,23 +2988,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -2946,7 +3027,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -3258,25 +3372,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -3429,8 +3538,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1646291",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -3441,23 +3550,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -3470,7 +3589,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -3890,25 +4042,20 @@
           "goals": 0,
           "starts": 6,
           "minutes": 444,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -4085,8 +4232,8 @@
       ],
       "official_player_id": "1624315",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -4097,23 +4244,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -4126,7 +4283,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -4619,25 +4809,20 @@
           "goals": 2,
           "starts": 18,
           "minutes": 1620,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -4798,8 +4983,8 @@
       ],
       "official_player_id": "1500812",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -4810,23 +4995,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -4839,7 +5034,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 14,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -5512,25 +5740,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 24,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -5712,8 +5935,8 @@
       ],
       "official_player_id": "900097",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -5724,23 +5947,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -5753,7 +5986,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -6298,25 +6564,20 @@
           "goals": 1,
           "starts": 5,
           "minutes": 456,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -6504,8 +6765,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1658776",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -6516,23 +6777,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -6545,7 +6816,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 76,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -6937,25 +7241,20 @@
           "goals": 1,
           "starts": 11,
           "minutes": 1002,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -7122,8 +7421,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1626010",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -7134,23 +7433,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -7163,7 +7472,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -7694,25 +8036,20 @@
           "goals": 0,
           "starts": 17,
           "minutes": 1530,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -7891,8 +8228,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1635585",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -7903,23 +8240,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -7932,7 +8279,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -8170,25 +8550,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -8254,6 +8629,12 @@
           "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
           "label": "J.League Data Site・12月4日更新正式登錄表",
           "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://www.cerezo.jp/news/2026-0624-1000/",
+          "label": "球會6月24日職業合約及更新身份185/88・4月2日",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-06-24"
         }
       ],
       "name_source": "TVB「J1 球員評述主資料庫」既有香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
@@ -8331,7 +8712,9 @@
           "慣用腳由Soccer King及Sponichi左利き原稿交叉確認；TM頁亦主動檢索。"
         ]
       },
-      "research_gaps": [],
+      "research_gaps": [
+        "球會個人頁生日4月1日／舊身高體重與正式合約／聯盟不同；保留6月24日公告與現行登錄一致的4月2日及185/88，未聲稱個人頁已更正。"
+      ],
       "status_tag_sources": [
         {
           "label": "J.League Data Site：大阪櫻花現役登錄及累計紀錄",
@@ -8342,8 +8725,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1651719",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -8354,23 +8737,41 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.cerezo.jp/news/2026-0624-1000/",
+            "label": "球會6月24日職業合約及更新身份185/88・4月2日",
+            "accessed_at": "2026-12-10",
+            "published_at": "2026-06-24"
           }
         ],
-        "note": "核對現行官方身份；學校／青年及正式選拔分開。"
+        "note": "核對現行官方身份；學校／青年及正式選拔分開。",
+        "source_difference": "球會個人頁仍183/82（與2月登錄舊值同）；6月24日球會職業合約公告及12月8日聯盟均185/88，保留較新正式公告／登錄值。",
+        "dob_source_difference": "個人頁4月1日，6月24日球會合約公告、4月20日代表選拔公告及聯盟均4月2日。本卡採正式合約與登錄一致的2009-04-02，個人頁差異保留。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -8383,7 +8784,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -8946,25 +9380,20 @@
           "goals": 0,
           "starts": 10,
           "minutes": 799,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -9116,8 +9545,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1200623",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -9128,23 +9557,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -9157,7 +9596,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -9578,25 +10050,20 @@
           "goals": 0,
           "starts": 13,
           "minutes": 1154,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -9763,8 +10230,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1627553",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -9775,23 +10242,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -9804,7 +10281,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -10119,25 +10629,20 @@
           "goals": 0,
           "starts": 4,
           "minutes": 383,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -10316,8 +10821,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1635375",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -10333,6 +10838,16 @@
             "url": "https://www.cerezo.jp/team/players/travis_takahashi/",
             "label": "櫻花現行球員頁187cm／89kg；聯盟表187cm／86kg",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。",
@@ -10350,17 +10865,17 @@
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -10373,7 +10888,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -10747,25 +11295,20 @@
           "goals": 1,
           "starts": 3,
           "minutes": 327,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -10917,8 +11460,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1600232",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -10929,23 +11472,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -10958,7 +11511,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 76,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -11728,25 +12314,20 @@
           "goals": 0,
           "starts": 6,
           "minutes": 421,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -11936,8 +12517,8 @@
       ],
       "official_player_id": "600064",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -11948,23 +12529,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -11977,7 +12568,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -12353,25 +12977,20 @@
           "goals": 0,
           "starts": 18,
           "minutes": 1601,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -12535,8 +13154,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1626013",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -12547,23 +13166,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -12576,7 +13205,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -12883,25 +13545,20 @@
           "goals": 2,
           "starts": 9,
           "minutes": 814,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -13066,8 +13723,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1642028",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -13078,23 +13735,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -13107,7 +13774,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 84,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -13378,25 +14078,20 @@
           "goals": 1,
           "starts": 3,
           "minutes": 228,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -13556,8 +14251,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1640497",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -13568,23 +14263,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -13597,7 +14302,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 14,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -14019,25 +14757,20 @@
           "goals": 0,
           "starts": 3,
           "minutes": 348,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -14185,8 +14918,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1630179",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -14197,23 +14930,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -14226,7 +14969,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -14767,25 +15543,20 @@
           "goals": 0,
           "starts": 13,
           "minutes": 1210,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -14940,8 +15711,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1605304",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -14952,23 +15723,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -14981,7 +15762,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -15181,26 +15995,21 @@
           "appearances": 2,
           "goals": 0,
           "starts": 0,
-          "minutes": 4,
-          "as_of": "2026-12-06",
+          "minutes": 5,
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -15352,8 +16161,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1656065",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -15369,6 +16178,16 @@
             "url": "https://www.cerezo.jp/academy/news/2026-1118-1500/",
             "label": "櫻花11月18日升格公告173cm／70kg；聯盟表172cm／67kg",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。",
@@ -15391,17 +16210,17 @@
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -15414,7 +16233,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 69,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -15771,25 +16623,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -15942,8 +16789,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1631738",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -15954,23 +16801,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -15983,7 +16840,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -16619,25 +17509,20 @@
           "goals": 2,
           "starts": 10,
           "minutes": 834,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -16852,8 +17737,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1624314",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -16864,23 +17749,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -16893,7 +17788,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 6,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -17231,25 +18159,20 @@
           "goals": 5,
           "starts": 10,
           "minutes": 995,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -17419,8 +18342,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1629394",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -17431,23 +18354,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -17460,7 +18393,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 15,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -18014,26 +18980,21 @@
           "appearances": 12,
           "goals": 1,
           "starts": 6,
-          "minutes": 609,
-          "as_of": "2026-12-06",
+          "minutes": 608,
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -18217,8 +19178,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1650806",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -18229,23 +19190,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -18258,7 +19229,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -18844,25 +19848,20 @@
           "goals": 3,
           "starts": 5,
           "minutes": 479,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -19056,8 +20055,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1646038",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -19068,23 +20067,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -19097,7 +20106,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -19514,25 +20556,20 @@
           "goals": 1,
           "starts": 9,
           "minutes": 777,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -19691,8 +20728,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1632203",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -19703,23 +20740,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -19732,7 +20779,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 6,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -19943,25 +21023,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -20110,8 +21185,8 @@
       "status_tags_reviewed_at": "2026-10-24",
       "official_player_id": "1656841",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -20122,23 +21197,33 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -20151,7 +21236,40 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
+      },
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
       }
     },
     {
@@ -20167,8 +21285,8 @@
       "height": 186,
       "weight": 76,
       "nationality": "日本",
-      "verification_status": "research_incomplete",
-      "verified_at": null,
+      "verification_status": "verified",
+      "verified_at": "2026-12-10",
       "sources": [
         {
           "url": "https://www.jleague.jp/player/1658778/",
@@ -20385,16 +21503,16 @@
         "在中堅位置組織防線，也可踢閘位；不能由多功能直接推斷本場位置。（2026-09-02，立命館大學）"
       ],
       "research_gaps": [
-        "完整人物傳記最終人工總審／代表歷史及早期起年補核尚未完成，暫不升verified",
-        "TVB指定中文顯示名未確認；沿用官方日文",
-        "本輪2019 JFA動態名單未返回其個人列，未採3場280分鐘；慣用腳未取得指定數據來源"
+        "TVB指定中文名未確認；沿用官方日文",
+        "慣用腳指定數據來源及早期開始年份未公布；左腳長傳僅作有來源技術描述",
+        "未找到可採正式青年代表上陣總表，不推論從未入選；大學全年總數保持空白"
       ],
       "player_image": "https://www.jleague.jp/img/cache/2026/cosaka/player/main/1658778_l.webp",
       "intro": "木村誠之輔是櫻花青訓出身、在立命館大學成長的中堅，現為特別指定學生，正式加盟內定為2027年1月。2025隨大學贏關西二部並獲優秀選手賞；186cm高空爭頂及左腳長傳是大學介紹的特點，不把學生選拔等同已成職業主力。",
       "official_player_id": "1658778",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-09-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -20405,15 +21523,25 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
-        "editorial": "needs_review",
-        "note": "12月6日具名補修已增來源、育成及人物材料；未通過完整人工總審，維持research_incomplete。"
+        "identity_checked_at": "2026-12-10",
+        "editorial": "complete",
+        "note": "育成／大學／特別指定逐段審核，獎項、三項個人技術及人物材料有獨立來源；學生資料缺全年數字不虛填。TVB中文未確認沿用官方日文。"
       },
       "season_stats": [
         {
@@ -20424,34 +21552,29 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -20464,12 +21587,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "career_audit": {
-        "reviewed_at": "2026-12-06",
+        "reviewed_at": "2026-12-10",
         "earliest_known_year": 2016,
-        "scope": "JFA早期同生日名單及J.League逐年育成；未將2027正式加盟寫成已發生；2019動態賽事表本輪未讀到木村列，未採3場280分鐘。",
+        "scope": "完成來源角色及全路線人工覆核：JFA2016同生日早期隊、Elite Class未定年、聯盟2017-2022青訓及2023起大學；2026混合特別指定逐季列。代表歷史查閱未找到可採正式國際上陣表，不寫成零青年caps。",
         "sources": [
           {
             "url": "https://www.jfa.jp/youth_development/JFAffp2016/team.pdf#page=8",
@@ -20491,10 +21630,45 @@
         ]
       },
       "trivia": [
-        "在加盟感言回顧櫻花從小學發掘他、培育七年，重披櫻花球衣有回家意味；為本人感言轉述。（2026-09-02，立命館大學）",
-        "共同主將談2026目標：承接二部冠軍與升班，從自身弱點出發逐場爭勝。（2026-07-03，立命館大學）"
+        {
+          "text": "在加盟感言回顧櫻花從小學發掘他、培育七年，重披櫻花球衣有回家意味；為本人感言轉述。（2026-09-02，立命館大學）",
+          "reliability": "reported",
+          "source": {
+            "url": "https://www.ritsumei.ac.jp/sports-culture/sports/topics/detail/?id=1026",
+            "label": "立命館大學・木村加盟內定及個人特點",
+            "accessed_at": "2026-12-06",
+            "published_at": "2026-09-02"
+          }
+        },
+        {
+          "text": "共同主將談2026目標：承接二部冠軍與升班，從自身弱點出發逐場爭勝。（2026-07-03，立命館大學）",
+          "reliability": "reported",
+          "source": {
+            "url": "https://www.ritsumei.ac.jp/sports-culture/sports/topics/detail/?id=1016",
+            "label": "立命館大學・共同主將及本人年度目標",
+            "accessed_at": "2026-12-06",
+            "published_at": "2026-07-03"
+          }
+        }
       ],
-      "preferred_foot": null
+      "preferred_foot": null,
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "jleague_cerezo-osaka_40",
@@ -20548,6 +21722,18 @@
           "label": "JFA・2026關西Prince第14輪產大附屬0–5櫻花",
           "accessed_at": "2026-12-06",
           "published_at": "2026-09-27"
+        },
+        {
+          "url": "https://web.gekisaka.jp/news/youth/detail/?460098-460098-fl=",
+          "label": "Gekisaka・吉田太郎具名前田訪問及教練評語",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-10-01"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=30989",
+          "label": "J.League Data Site・2024青年盃大阪打吡名單",
+          "accessed_at": "2026-12-10",
+          "published_at": "2024-05-26"
         }
       ],
       "registration_note": "二種登錄；大阪櫻花U-18",
@@ -20595,13 +21781,13 @@
           ]
         },
         {
-          "season": "2025-2026",
+          "season": "2024-2025",
           "team": "大阪櫻花U-18",
           "competition": "青年／大學",
           "appearances": null,
           "goals": null,
           "status": "育成所屬紀錄",
-          "notes": "僅兩季有比賽表確證；2024升隊年份本輪未找到可採原始列，不按年齡推算。2025青年盃對名古屋15分鐘入球；2026-09-27對產大附屬1分鐘入球。",
+          "notes": "2024-05-26官方青年盃列MF44號後備；2025-05-24對名古屋15分鐘入球。非一隊聯賽數字。",
           "sources": [
             {
               "url": "https://www.cerezo.jp/news/2026-1204-1400/",
@@ -20619,6 +21805,52 @@
               "label": "JFA・2026關西Prince第14輪產大附屬0–5櫻花",
               "accessed_at": "2026-12-06",
               "published_at": "2026-09-27"
+            },
+            {
+              "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=30989",
+              "label": "J.League Data Site・2024青年盃大阪打吡名單",
+              "accessed_at": "2026-12-10",
+              "published_at": "2024-05-26"
+            }
+          ]
+        },
+        {
+          "season": "2026",
+          "team": "大阪櫻花U-18",
+          "competition": "青年／大學",
+          "appearances": null,
+          "goals": null,
+          "status": "青年隊；二種登錄並行",
+          "notes": "9月27日關西Prince先開紀錄；10月1日訪問談中路受壓接應及組織；12月4日另獲一隊二種登錄。",
+          "sources": [
+            {
+              "url": "https://www.cerezo.jp/news/2026-1204-1400/",
+              "label": "櫻花官方・12月4日前田遼介二種登錄",
+              "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=32641",
+              "label": "J.League Data Site・2025青年盃對名古屋3–3",
+              "accessed_at": "2026-12-06",
+              "published_at": "2025-05-24"
+            },
+            {
+              "url": "https://www.jfa.jp/match_47fa/106_kansai/takamado_jfa_u18_prince2026/kansai1/match_page/m70.html",
+              "label": "JFA・2026關西Prince第14輪產大附屬0–5櫻花",
+              "accessed_at": "2026-12-06",
+              "published_at": "2026-09-27"
+            },
+            {
+              "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=30989",
+              "label": "J.League Data Site・2024青年盃大阪打吡名單",
+              "accessed_at": "2026-12-10",
+              "published_at": "2024-05-26"
+            },
+            {
+              "url": "https://web.gekisaka.jp/news/youth/detail/?460098-460098-fl=",
+              "label": "Gekisaka・吉田太郎具名前田訪問及教練評語",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-10-01"
             }
           ]
         },
@@ -20664,18 +21896,21 @@
         "2026-09-27：關西Prince第14輪對產大附屬，1分鐘先開紀錄，櫻花U18贏5–0。（JFA賽果）",
         "2026-12-04：完成二種登錄，MF40號；J1現季官方總欄仍0場，不能稱已完成一隊地標。（櫻花／J.League）"
       ],
-      "tactical_traits": [],
+      "tactical_traits": [
+        "在狹窄中路受壓仍接波組織，不因被逼而避開中央；為記者及本人訪問觀察。（2026-10-01，吉田太郎／Gekisaka）",
+        "與另一防中手嶋蒼介互相連結，以左腳向前傳球；不由此推定本場站位或慣用腳欄。（2026-10-01，吉田太郎／Gekisaka）",
+        "防守轉換積極，並練習後上入禁區一腳完成；教練稱讚其控制中路。（2026-10-01，吉田太郎／Gekisaka）"
+      ],
       "research_gaps": [
-        "生日個人頁13日與登錄公告／聯盟14日矛盾未獲官方說明",
-        "仍欠三項有證據的個人戰術特點及可互核人物材料；青年入球本身不足以推論踢法",
-        "2024青年升隊年份與最早岩出起年待核；TVB中文名未確認"
+        "生日球會個人頁8月13日與登錄公告／聯盟8月14日矛盾尚未有官方解釋；保留8月14日工作值並維持research_incomplete",
+        "TVB中文名及指定來源慣用腳未確認；岩出最早起年與青年全年數字保持空白"
       ],
       "player_image": "https://www.jleague.jp/img/cache/2026/cosaka/player/main/1659461_l.webp",
-      "intro": "前田遼介是大阪櫻花U-18中場，12月4日完成二種登錄，並非已簽正式職業合約或已入選12月12日。官方青年賽事表可確認兩個入球：2025青年盃對名古屋及2026關西Prince對產大附屬。球會個人頁生日與登錄公告相差一日，工作值保留8月14日並明示差異。",
+      "intro": "前田遼介是櫻花和歌山U15出身的組織中場，2024官方青年盃已列名，12月4日完成二種登錄。具名青年訪問談到受壓仍在中路接球、左腳向前輸送及參考巴塞站位。兩個已核青年入球與J1尚無上陣分開；出生日期個人頁13日與登錄／聯盟14日仍有差異，因此完整已核實標籤暫不授予。",
       "official_player_id": "1659461",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
@@ -20701,6 +21936,16 @@
             "url": "https://www.jleague.jp/player/1659461/",
             "label": "J.League・具名球員身份及生涯",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。",
@@ -20708,9 +21953,9 @@
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "needs_review",
-        "note": "12月6日具名補修已增來源、育成及人物材料；未通過完整人工總審，維持research_incomplete。"
+        "note": "已補2024路線、具名三項技術及學習故事；生日官方來源仍矛盾，故人物傳記未升verified。"
       },
       "season_stats": [
         {
@@ -20721,34 +21966,29 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/cosaka/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "町田澤維亞",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -20761,12 +22001,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "career_audit": {
-        "reviewed_at": "2026-12-06",
+        "reviewed_at": "2026-12-10",
         "earliest_known_year": null,
-        "scope": "最早岩出FC Azul起年未知；J.League列2020曾在隊，2021-2023和歌山U15；2024青年升隊年份仍待補核，保留未完成。",
+        "scope": "岩出起年未知，聯盟2020岩出、2021-2023和歌山U15，官方青年盃補核2024，2025-2026賽表及具名同校同年級訪問互核。",
         "sources": [
           {
             "url": "https://www.jleague.jp/player/1659461/",
@@ -20789,13 +22045,51 @@
             "label": "JFA・2026關西Prince第14輪產大附屬0–5櫻花",
             "accessed_at": "2026-12-06",
             "published_at": "2026-09-27"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=30989",
+            "label": "J.League Data Site・2024青年盃大阪打吡名單",
+            "accessed_at": "2026-12-10",
+            "published_at": "2024-05-26"
+          },
+          {
+            "url": "https://web.gekisaka.jp/news/youth/detail/?460098-460098-fl=",
+            "label": "Gekisaka・吉田太郎具名前田訪問及教練評語",
+            "accessed_at": "2026-12-10",
+            "published_at": "2026-10-01"
           }
         ]
       },
       "trivia": [
-        "已查同名訪問、人物、慣用腳及Wikipedia檢索，尚未取得可按生日／育成身份互核的獨立生活故事；不採同名未證實青年報道。（檢索2026-12-06）"
+        {
+          "text": "自述參考巴塞球員的站位磨練組織；仍希望決定更快、向前傳得更多。這是青年球員的學習方向，並非已達一隊水平。（2026-10-01，吉田太郎／Gekisaka）",
+          "reliability": "reported",
+          "source": {
+            "url": "https://web.gekisaka.jp/news/youth/detail/?460098-460098-fl=",
+            "label": "Gekisaka・吉田太郎具名前田訪問及教練評語",
+            "accessed_at": "2026-12-10",
+            "published_at": "2026-10-01"
+          }
+        }
       ],
-      "preferred_foot": null
+      "preferred_foot": null,
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/cosaka/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/c-os",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     }
   ]
 }
