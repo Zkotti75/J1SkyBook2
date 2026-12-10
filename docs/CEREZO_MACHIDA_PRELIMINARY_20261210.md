@@ -34,4 +34,6 @@
 
 ## 驗證
 
-`npm test`：116/116 tests pass；一般資料驗證0 errors。新增四項盃賽／990分鐘／分析cutoff／真實缺口回歸；既有日期測試更新到本次資料。町田整隊strict 0 errors（140 coverage gaps不當作已填數據）。整體match readiness保留真實REVIEW，因賽日選拔／球證未發布及前田生日衝突；不是失敗就改寫為PASS。
+`npm test`：117/117 tests pass；一般資料驗證0 errors。新增五項盃賽／990分鐘／分析cutoff／真實缺口回歸；既有日期測試更新到本次資料。町田整隊strict 0 errors（140 coverage gaps不當作已填數據）。整體match readiness保留真實REVIEW，因賽日選拔／球證未發布及前田生日衝突；不是失敗就改寫為PASS。
+
+實頁驗證補修：天氣原寫成陣列，現有Info顯示器需要單一claim物件，已修正並新增真正渲染最高／最低溫及預報限制的測試。分析入球模式日文標籤改為香港繁體用語，數值及來源不變。
