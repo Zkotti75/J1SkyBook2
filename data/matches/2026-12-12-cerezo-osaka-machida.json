@@ -3,21 +3,21 @@
   "home": "cerezo-osaka",
   "away": "machida",
   "date": "2026-12-12",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-10",
   "competition": "j1",
   "interview_layout": "team_columns",
   "presentation": {
     "omit_empty_research": true
   },
-  "coverage_note": "12月6日提前準備：兩會完整登錄各31人，62張卡可連結；58份既有完整研究保留、4份新登錄身份卡人物研究未完成。聯賽榜12月6日18:10 JST；Football LAB進階數據為11月30日17／16場樣本。12月9日天皇盃後須重新核分鐘／傷停；本場正選後備及球證尚無官方委任。不是賽前1–2天初審或最終版。",
+  "coverage_note": "12月10日盃賽後初審：兩隊完整登錄各31人、62張卡；12月9日兩場各對帳990分鐘，櫻花0–2鹿島、町田3–2東京綠茵，均無加時。61卡通過人物結構門檻，前田生日來源矛盾仍未完成。球證及12月12日選拔尚無官方公布；不是賽日最終版。",
   "match_info": {
     "kickoff_hkt": "13:00",
     "kickoff_jst": "14:00",
     "broadcast_hkt": "12:55",
     "stadium": "YANMAR HANASAKA STADIUM（原Yodoko Sakura Stadium／長居球技場）",
     "competition_zh": "2026/27 J1第19輪",
-    "lineups_as_of": null,
-    "selection_note": "12月12日正選、完整後備及球證尚未公布；下列既有賽事只作實際負荷參考，不是預測或確認本場選拔。",
+    "lineups_as_of": "2026-12-10",
+    "selection_note": "12月12日正式正選及全後備未公布；12月9日實際名單只用於近期負荷。",
     "sources": [
       {
         "url": "https://www.cerezo.jp/matches/result/2026121202/",
@@ -68,37 +68,40 @@
       "sources": [
         {
           "url": "https://www.jleague.jp/match/j1/2026/121202/",
-          "label": "J.League・12月12日J1第19輪",
-          "accessed_at": "2026-12-06"
+          "label": "J.League・12月12日正式賽程／未公布選拔",
+          "accessed_at": "2026-12-10"
         }
       ],
-      "note": "12月6日官方賽事頁尚無本場球證委任；識別主球證後即核歷史黃紅牌／12碼，毋須等開波。"
+      "note": "12月10日讀取聯盟summary及lineup，尚無可採球證委任；識別後即另核黃紅牌／12碼、樣本及截點，不等開波。"
     },
     "referee_tendencies": [
       {
-        "text": "主球證身份尚未獲官方公布，不能把上一場球證或其統計套入本場。獲委任後另列賽事、樣本、黃牌事件、被逐、12碼及截點。",
+        "text": "本場主球證尚無可採官方委任，不能沿用12月9日盃賽球證；身份確立後才套用其具名賽季黃紅牌／12碼樣本。",
         "kind": "fact",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "sources": [
           {
             "url": "https://www.jleague.jp/match/j1/2026/121202/",
-            "label": "J.League・12月12日J1第19輪",
-            "accessed_at": "2026-12-06"
+            "label": "J.League・12月12日正式賽程／未公布選拔",
+            "accessed_at": "2026-12-10"
           }
         ]
       }
     ],
-    "weather": {
-      "text": "距離比賽六日；本次不將長程城市預報寫成球場天氣，較接近比賽時再核日期／來源。",
-      "as_of": "2026-12-06",
-      "sources": [
-        {
-          "url": "https://www.cerezo.jp/matches/result/2026121202/",
-          "label": "櫻花官方・12月12日町田戰賽程",
-          "accessed_at": "2026-12-06"
-        }
-      ]
-    },
+    "weather": [
+      {
+        "text": "大阪市東住吉區週間預報（12月10日07:00 JST發布）：12月12日多雲間晴，最高16°C、最低10°C，降雨機率10%。這是全日區域預報，不是14:00球場實測或逐小時溫度；賽日再核。",
+        "kind": "forecast",
+        "as_of": "2026-12-10",
+        "sources": [
+          {
+            "url": "https://weather.yahoo.co.jp/weather/jp/27/6200/27121.html",
+            "label": "Yahoo天氣／Weather Map・東住吉區12月10日07:00週間預報",
+            "accessed_at": "2026-12-10"
+          }
+        ]
+      }
+    ],
     "stadium_facts": [
       {
         "text": "長居球技場自2026年4月1日起冠名YANMAR HANASAKA STADIUM；這是原Yodoko Sakura Stadium更名，不是搬入新球場。冠名合約至2031年6月30日。",
@@ -147,35 +150,37 @@
       }
     ],
     "extended_opening_broadcast": {
-      "status": "draft_pre_cup",
-      "as_of": "2026-12-06",
+      "status": "draft_post_cup_pending_matchday",
+      "as_of": "2026-12-10",
       "estimated_duration_minutes": 5,
-      "note": "12月6日提前稿；12月9日盃賽後及正式名單公布後須更新涉時效段落。題目小標不讀出。",
+      "note": "約五分鐘粵語連續講稿；粗體題目不讀出，12月10日已按周中盃賽改稿，賽日須按正式名單再調整。",
       "topic_titles": [
-        "主場更名・不是新球場",
-        "積分與補賽・不同賽數",
-        "櫻花近況・後備追和",
-        "一球拆解・口袋與左腳",
-        "町田門將・右腳救一分",
-        "連續尾段搶分・兩場對照",
-        "數據截點・模型不是預言",
-        "中場出波・別套季初陣式",
-        "周中盃賽・負荷與輪換",
-        "新登錄球員・資格不是選拔",
-        "聖誕主場・開波觀察"
+        "開場・同一球場新冠名",
+        "形勢・兩隊不同目標",
+        "周中盃賽・一喜一憂",
+        "大畑停賽・左邊重組",
+        "櫻花中場・接波與保護",
+        "町田回歸・松尾與菊池",
+        "連戰之下・距離與節奏",
+        "白崎後點・盯人與落點",
+        "谷晃生・右腳救一分",
+        "數字對照・不同球會樣本",
+        "年輕球員・學院與一隊",
+        "頭十五分鐘・一起看比賽"
       ],
       "paragraphs": [
-        "各位觀眾，午安！歡迎收睇日本職業足球聯賽。今日大阪櫻花主場迎戰町田澤維亞，香港時間一點開波。我係史葛，今日同高志超一齊睇呢場波。先同大家講清楚個場名：YANMAR HANASAKA STADIUM，就係大家熟悉嘅長居球技場，之前叫Yodoko Sakura Stadium。四月開始換咗冠名，唔係搬去一個新球場。場名有變，熟悉嘅主場環境同近距離睇波嘅感覺，仍然係櫻花球迷嘅重要支持。",
-        "先睇兩隊喺上一輪之後嘅形勢。櫻花踢咗十八場，十九分；町田踢咗十七場，三十四分。兩隊賽數唔一樣，所以唔可以只睇第幾輪，就當大家踢咗一樣多場。對櫻花嚟講，每一分都關係住同後面球隊嘅距離；町田就要繼續追住上面，尤其聯賽仲有補賽，十二月十六號要作客鹿島，十九號再去大阪飛腳。今日絕對唔係佢哋今年最後一場聯賽。",
-        "櫻花上一場主場對水戶，又係落後之下搶返一分。五十一分鐘失守，到八十六分鐘先由靴蘭迪斯追成一比一。呢球係佢喺J1嘅第一個入球。登里享平同靴蘭迪斯都係七十三分鐘先落場，兩個後備合力扭轉比分，值得記住。不過追和之後，櫻花都冇將一分變成三分；自從十一月八號贏大阪打吡，之後四場聯賽兩和兩負，今場點樣將好嘅進攻段落變成勝利，係重要問題。",
-        "講返追和嗰球，唔止係最後一腳射得靚。古爾斯見到上門走入右路口袋位置，上門用頭落返個波，登里再送去靴蘭迪斯嘅左腳。登里賽後解釋，自己都有諗過射門，但條路畀人封住，所以揀咗傳。呢個就係睇波好有趣嘅地方：接波之前有冇望清楚，隊友走入邊個空位，最後一刻係自己射，定交畀角度更好嗰個。今日都可以沿住呢條線睇櫻花。",
-        "町田嗰邊，上場對岡山就更加戲劇性。踢到八十八分鐘先失波，眼睇就要輸，補時九十二分鐘，守門員谷晃生都攻埋上去，接相馬勇紀由左邊開入嘅角球，用右腳伸出去追成一比一。係右腳入球，唔係頭槌！谷賽後話，嗰一刻只係諗住要觸到個波。不過佢冇因為自己入波就滿足，仍然覺得球隊應該贏。守門員救咗一分，前面把握機會嘅問題，仍然要面對。",
-        "而且呢個已經唔係町田嗰個星期第一次喺尾段改寫比分。十二月三號踢ACL Two對淡濱尼，先輸一球，去到八十七分鐘泰迪・恩基追和，再由西村拓真喺補時奠勝，二比一反勝，拎住小組首名出線。三日之後又喺補時搶分，睇得出球隊唔肯放棄。不過呢個係兩場實際比賽嘅故事，唔係一條必然定律；今日如果早段機會嚟到，町田更加想及早把握，唔使又等到最後。",
-        "數字方面，要分清楚樣本。十一月三十號嗰份Football LAB統計，櫻花計十七場，町田計十六場，唔包括啱啱講嗰兩場十二月聯賽。櫻花每場預期入球一點一七六，預期失球一點六四三；町田就分別係一點六零七同一點零七四。呢啲係模型對機會質素嘅估算，唔係今日比分預測。睇返場上，櫻花有冇減少禁區前失波後畀人反擊，町田有冇真正製造到高質素起腳，先係我哋要對照嘅畫面。",
-        "櫻花上場喺持球時，田中駿汰落到單防中，上門行前一步，官方戰報形容係四三三。下半場登里亦喺中場幫手，所以唔好只憑季初印象，就當佢哋永遠踢同一個形。對住町田，上門接波時身邊有冇壓力，登里會唔會用一腳傳球改變方向，兩邊翼位推前之後，後面由邊個保護，都係開波頭段值得留意嘅問題。",
-        "體力方面，兩隊今周都夾住天皇盃：櫻花編咗作客鹿島，町田就主場對東京綠茵。周中有幾多主力踢足、有冇加時，同今日邊個負責出波，係兩邊排陣要面對嘅問題。比賽分鐘可以幫我哋理解使用情況，但唔等於醫療診斷；球員冇入某一場名單，亦唔可以單憑呢樣就話佢受傷或者教練特登畀佢休息。",
-        "年輕人方面，櫻花十二月四號為十八歲中場前田遼介完成二種登錄，背號四十。佢由岩出FC Azul、櫻花和歌山U十五再到U十八，一步一步行上嚟。二種登錄代表有機會參加一隊正式比賽，但唔等於今日一定入名單，更唔等於一定落場。如果獲得機會，大家可以睇吓年輕球員喺節奏同對抗之下點樣作決定；町田同樣有特別指定及青年登錄球員，呢啲細節都唔應該漏睇。",
-        "今日球場亦有聖誕氣氛，櫻花為呢場主場波安排咗聖誕合照同場外DJ活動。場外可以輕鬆一啲，場內就每個選擇都重要。櫻花要搵返三分，町田要延續追趕嘅力度；一邊要將追和變成贏波，一邊希望唔使次次等到補時先搶返分數。頭十五分鐘，先睇中場點出波、邊路點接應、死球第二點由邊個搶。我哋一齊睇落去。"
+        "各位觀眾，歡迎收睇日職。今日喺大阪，櫻花主場迎戰町田澤維亞。我係史葛，同我一齊評述嘅係高志超。球場而家叫YANMAR HANASAKA STADIUM，大家以前熟悉嘅Yodoko Sakura Stadium、長居球技場，就係同一個地方，今季只係更換冠名，唔係搬咗去新場。場外有聖誕活動，場內兩隊爭嘅，就係返入冬歇前非常重要嘅三分。",
+        "先睇形勢。櫻花十八場十九分，排第十六；町田十七場三十四分，排第三，落後榜首FC東京七分，不過少踢一場。兩隊爭取積分嘅理由唔同：櫻花想離開後段位置，町田想繼續追前面。町田十二月十六號仲要補賽作客鹿島，再去大阪飛腳，所以今日並唔係佢哋今年最後一場聯賽。由呢度開始嘅作客行程，仲有幾關要過。",
+        "兩隊今個星期三都踢咗天皇盃，但係結果一喜一憂。櫻花作客鹿島，十八分鐘同四十九分鐘各失一球，零比二出局；町田喺自己主場，先失一球，再連入三球，最終三比二淘汰東京綠茵。兩場都係九十分鐘內分勝負，冇踢加時，亦冇互射十二碼。今日係中兩日再戰，點樣調配人手，同邊個可以保持比賽節奏，值得一開波就睇清楚。",
+        "櫻花最肯定嘅一個變化，就係六十六號大畑步夢今場累積黃牌停賽。佢星期三喺天皇盃踢足九十分鐘，唔代表今場聯賽可以踢，兩項賽事係分開計。少咗佢，左邊向前嘅跑動由邊個接手？閘位一推上去，後面由邊個保護？町田會唔會針對呢一邊落腳？呢幾條問題，比起單睇紙面陣式更加實際。",
+        "中場亦係櫻花一個重點。馬真喺周中之前講過，防中位置人手不足，香川、岡澤同艾雲上場對水戶都缺席，所以要諗辦法將唔同位置嘅球員放入中場。上門同登里都做過呢個工作。睇波時可以留意，接第一腳波嗰個身邊有幾多壓力，另外兩個人係咪一齊搵到傳球角度；如果中間被封，會唔會適時用長波越過第一輪逼搶。",
+        "町田周中就有一個幾鼓舞嘅消息：松尾佑介半場入替，八分鐘之後就入波。菊池大衛流帆亦喺八十七分鐘入場。黑田話，兩個都係由傷患回歸，依家逐步試用。松尾當晚踢咗四十五分鐘，菊池就係名義三分鐘，呢啲數字話畀我哋知佢哋用咗幾多，但唔代表已經百分百回復。若果今場有機會，睇佢哋點樣帶動節奏，會比直接講一句完全康復準確。",
+        "不過，町田贏波背後都有要改善嘅地方。黑田形容星期三係六連戰嘅第六場，球員口頭上好有鬥志，但場上睇到身體有啲重。佢亦提到臨時調配翼衛未必配合得咁順，以及球隊面對身後波同反擊時，未能保持足夠緊湊。櫻花可唔可以趁對手壓上嗰一刻，第一時間搵到前面嘅接應？町田又可唔可以用控球，令自己唔使來回跑得咁多？",
+        "死球同傳中後點，係另一個有故事嘅位置。白崎凌兵周中四十四分鐘頭槌追和，佢賽後解釋，見到負責盯自己嘅對手較矮，就覺得高球去後點會有機會。嗰球係下田北斗傳中，白崎接應頂入。所以今日唔好只係追住個波睇，亦要留意最遠嗰邊邊個企住、邊個跟住。第一點頂唔到，第二落點又由邊個搶，隨時就決定下一腳起腳。",
+        "町田最近另一個難忘畫面，當然係谷晃生。十二月六號對岡山，補時第二分鐘，守門員攻上前，接相馬角球以右腳追成一比一。係右腳入球，唔係頭槌！再之前踢ACL Two，町田又試過八十七分鐘先追和，再喺補時反勝淡濱尼。呢啲係球隊堅持到最後嘅實際故事，但今日佢哋應該更加想早啲把握機會，唔使又等最後一下先搶返分數。",
+        "用數字對照，十二月七號Football LAB嗰份聯賽樣本，櫻花十八場每場預期入球一點一七五，預期失球一點五九八；町田十七場就分別係一點六五零同一點零六三。呢啲係機會質素模型，唔係比分預言，亦冇將天皇盃混埋一齊計。櫻花要減少危險區失波後畀人反擊，町田就要將較好嘅機會變成入球；場上每次出波同起腳，先係我哋真正要睇嘅內容。",
+        "年輕人方面，櫻花十二月四號為四十號前田遼介完成二種登錄。佢喺青年隊踢組織中場，訪問講過，受壓都要繼續喺中間接波。但青年隊十二月十一號同十三號又有升班附加賽安排，馬真都話要兼顧學院。所以青年球員有登錄資格，同今場獲唔獲選，係兩件事；若果得到上陣機會，再睇佢哋喺一隊節奏下點樣處理第一腳、點樣同身邊隊友配合。",
+        "櫻花喺聯賽已經四場未贏，上一場靠靴蘭迪斯八十六分鐘追和水戶，今次想將追和嘅韌力變成三分；町田帶住盃賽晉級嘅結果作客，但要處理連戰同防守距離。開波頭十五分鐘，先睇櫻花中場接波、町田後點走位，再睇兩隊失波之後第一時間點反應。聖誕氣氛可以喺場外慢慢感受，場內每一腳都要夠清醒。我哋一齊睇，大阪櫻花對町田澤維亞。"
       ],
       "sources": [
         {
@@ -237,14 +242,59 @@
           "url": "https://www.football-lab.jp/mcd",
           "label": "Football LAB町田11月30日",
           "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+          "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.jleague.jp/news/article/35563/",
+          "label": "J.League・12月7日正式停賽公告",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-07"
+        },
+        {
+          "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+          "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+          "label": "町田官方・12月9日黑田及白崎賽後訪問",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.cerezo.jp/news/2026-1208-1900/",
+          "label": "櫻花官方・12月8日馬真及登里賽前訪問",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.cerezo.jp/matches/result/2026120902/",
+          "label": "櫻花官方・12月9日賽果頁",
+          "accessed_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.football-lab.jp/c-os",
+          "label": "Football LAB・12月7日櫻花18場",
+          "accessed_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.football-lab.jp/mcd",
+          "label": "Football LAB・12月7日町田17場",
+          "accessed_at": "2026-12-10"
         }
       ]
     },
     "opening_broadcast": {
       "heading": "開波廣告",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-10",
       "paragraphs": [
-        "櫻花上一場八十六分鐘追和水戶，町田就由守門員谷晃生九十二分鐘救返一分。兩隊今周仲夾住天皇盃，今日先睇中場點出波、邊路點接應同死球第二點。YANMAR HANASAKA STADIUM係原有長居球技場更換冠名，唔係新球場；香港時間一點，櫻花對町田。"
+        "櫻花周中零比二不敵鹿島，町田就三比二贏東京綠茵；兩邊都係中兩日再戰。大畑步夢今場停賽，櫻花左路同中場要點樣重組？町田松尾回歸即入波，白崎後點搵高空優勢，櫻花又點應付？香港時間一點，喺原有長居球技場換咗冠名嘅YANMAR HANASAKA STADIUM，大阪櫻花對町田澤維亞。"
       ],
       "sources": [
         {
@@ -271,13 +321,48 @@
           "url": "https://www.zelvia.co.jp/match/game/series/2026-27/",
           "label": "町田官方・2026/27賽程（公開正文覆核）",
           "accessed_at": "2026-12-06"
+        },
+        {
+          "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+          "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.jleague.jp/news/article/35563/",
+          "label": "J.League・12月7日正式停賽公告",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-07"
+        },
+        {
+          "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+          "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+          "label": "町田官方・12月9日黑田及白崎賽後訪問",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.cerezo.jp/news/2026-1208-1900/",
+          "label": "櫻花官方・12月8日馬真及登里賽前訪問",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.cerezo.jp/matches/result/2026120902/",
+          "label": "櫻花官方・12月9日賽果頁",
+          "accessed_at": "2026-12-10"
         }
       ]
     }
   },
   "teams": {
     "cerezo-osaka": {
-      "previous_match_date": "2026-12-05",
+      "previous_match_date": "2026-12-09",
       "stats": {
         "rank": 16,
         "slug": "cerezo-osaka",
@@ -293,12 +378,12 @@
         "goal_difference": -15,
         "season": "2026/27",
         "competition": "J1",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "sources": [
           {
             "url": "https://www.jleague.jp/j1/standings/",
-            "label": "J.League・12月6日18:10 JST完整20隊聯賽榜",
-            "accessed_at": "2026-12-06"
+            "label": "J.League・12月10日讀取完整20隊排名榜，聯賽至12月6日",
+            "accessed_at": "2026-12-10"
           }
         ]
       },
@@ -585,9 +670,9 @@
           "round": "ラウンド１６",
           "venue": "客",
           "opponent": "鹿島鹿角",
-          "score": null,
-          "comment": "メルカリスタジアム",
-          "source": "https://www.cerezo.jp/matches/"
+          "score": "0–2",
+          "comment": "90分鐘完場；無加時／互射12碼。櫻花16強出局。",
+          "source": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html"
         },
         {
           "round": 19,
@@ -832,29 +917,24 @@
         "status": "unannounced",
         "starters": [],
         "bench": [],
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "sources": [
           {
             "url": "https://www.jleague.jp/match/j1/2026/121202/",
-            "label": "J.League・12月12日J1第19輪",
-            "accessed_at": "2026-12-06"
+            "label": "J.League・12月12日正式賽程／未公布選拔",
+            "accessed_at": "2026-12-10"
           }
         ],
         "cues": [
           {
-            "text": "官方尚未公布12月12日名單；12月9日天皇盃尚未踢，不從最新正選名單推定本場人腳。",
+            "text": "12月12日正式正選與全後備尚未公布；以下近期上陣資料只屬12月9日，未冒充本場選拔。",
             "kind": "fact",
-            "as_of": "2026-12-06",
+            "as_of": "2026-12-10",
             "sources": [
               {
                 "url": "https://www.jleague.jp/match/j1/2026/121202/",
-                "label": "J.League・12月12日J1第19輪",
-                "accessed_at": "2026-12-06"
-              },
-              {
-                "url": "https://www.cerezo.jp/matches/",
-                "label": "櫻花官方・2026/27全季賽程及盃賽",
-                "accessed_at": "2026-12-06"
+                "label": "J.League・12月12日正式賽程／未公布選拔",
+                "accessed_at": "2026-12-10"
               }
             ]
           }
@@ -940,14 +1020,6 @@
           "goals": 0,
           "starts": 17,
           "minutes": 1530
-        },
-        {
-          "number": "33",
-          "name": "木村 誠之輔",
-          "appearances": 0,
-          "goals": 0,
-          "starts": 0,
-          "minutes": 0
         },
         {
           "number": "43",
@@ -1038,20 +1110,12 @@
           "minutes": 1210
         },
         {
-          "number": "40",
-          "name": "前田 遼介",
-          "appearances": 0,
-          "goals": 0,
-          "starts": 0,
-          "minutes": 0
-        },
-        {
           "number": "42",
           "name": "鹽尻哲平",
           "appearances": 2,
           "goals": 0,
           "starts": 0,
-          "minutes": 4
+          "minutes": 5
         },
         {
           "number": "48",
@@ -1083,7 +1147,7 @@
           "appearances": 12,
           "goals": 1,
           "starts": 6,
-          "minutes": 609
+          "minutes": 608
         },
         {
           "number": "19",
@@ -1108,22 +1172,38 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0
+        },
+        {
+          "number": "33",
+          "name": "木村 誠之輔",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0
+        },
+        {
+          "number": "40",
+          "name": "前田 遼介",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0
         }
       ],
-      "season_usage_as_of": "2026-12-06",
+      "season_usage_as_of": "2026-12-10",
       "registration_audit": {
-        "as_of": "2026-12-06",
-        "summary": "完整登錄31人全部有永久卡；新增2張身份卡人物研究未完成。登錄、盃賽資格、當場選拔及實際上陣分開。",
+        "as_of": "2026-12-10",
+        "summary": "完整登錄31人均有永久卡；木村人物補修完成，前田生日來源矛盾保留人物未完成。登錄、盃賽資格及當場選拔分開。",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
-            "label": "J.League・現行完整球會列名／賽季總數",
-            "accessed_at": "2026-12-06"
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
           },
           {
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
-            "label": "J.League Data Site・12月4日更新正式登錄表",
-            "accessed_at": "2026-12-06"
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "players": [
@@ -1132,217 +1212,217 @@
             "name": "上林 豪",
             "official_id": "1624840",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "23",
             "name": "中村 航輔",
             "official_id": "1300080",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "31",
             "name": "阿部 航斗",
             "official_id": "1611147",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "46",
             "name": "イシボウ 拳",
             "official_id": "1646291",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "2",
             "name": "中村 拓海",
             "official_id": "1624315",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "4",
             "name": "井上 黎生人",
             "official_id": "1500812",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "6",
             "name": "登里 享平",
             "official_id": "900097",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "15",
             "name": "ハビ エルナンデス",
             "official_id": "1658776",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "16",
             "name": "奥田 勇斗",
             "official_id": "1626010",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "27",
             "name": "ディオン クールズ",
             "official_id": "1635585",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "33",
             "name": "木村 誠之輔",
             "official_id": "1658778",
             "registration": "JFA特別指定學生；正式加盟內定不等於已成職業球員",
-            "card_status": "identity_only"
+            "card_status": "editorial_complete"
           },
           {
             "number": "43",
             "name": "エゼモクェ チメヅェ海",
             "official_id": "1651719",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "44",
             "name": "畠中 槙之輔",
             "official_id": "1200623",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "66",
             "name": "大畑 歩夢",
             "official_id": "1627553",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "97",
             "name": "鷹啄 トラビス",
             "official_id": "1635375",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "7",
             "name": "上門 知樹",
             "official_id": "1600232",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "8",
             "name": "香川 真司",
             "official_id": "600064",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "10",
             "name": "田中 駿汰",
             "official_id": "1626013",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "14",
             "name": "横山 夢樹",
             "official_id": "1642028",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "17",
             "name": "阪田 澪哉",
             "official_id": "1640497",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "28",
             "name": "岡澤 昂星",
             "official_id": "1630179",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "36",
             "name": "ジャクソン アーバイン",
             "official_id": "1605304",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "40",
             "name": "前田 遼介",
             "official_id": "1659461",
             "registration": "二種登錄；大阪櫻花U-18",
-            "card_status": "identity_only"
+            "card_status": "needs_review"
           },
           {
             "number": "42",
             "name": "塩尻 哲平",
             "official_id": "1656065",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "48",
             "name": "柴山 昌也",
             "official_id": "1631738",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "77",
             "name": "ルーカス フェルナンデス",
             "official_id": "1624314",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "9",
             "name": "櫻川 ソロモン",
             "official_id": "1629394",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "11",
             "name": "チアゴ アンドラーデ",
             "official_id": "1650806",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "19",
             "name": "パブロ サバック",
             "official_id": "1646038",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "41",
             "name": "小見 洋太",
             "official_id": "1632203",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "45",
             "name": "永添 功樹",
             "official_id": "1656841",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           }
         ],
         "unnumbered": []
@@ -1355,43 +1435,43 @@
             "value": "1.1",
             "rank": 12,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "射門",
-            "value": "13.1",
-            "rank": 11,
+            "value": "13.2",
+            "rank": 10,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "中目標射門",
-            "value": "3.8",
+            "value": "3.7",
             "rank": 15,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -1400,58 +1480,58 @@
             "value": "1.1",
             "rank": 20,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "預期入球 xG",
-            "value": "1.176",
+            "value": "1.175",
             "rank": null,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "射門轉化率",
-            "value": "8.6",
+            "value": "8.4",
             "rank": 16,
             "unit": "%",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "機會構築率",
-            "value": "10.8",
+            "value": "10.9",
             "rank": 11,
             "unit": "%",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           }
@@ -1459,121 +1539,121 @@
         "build_up": [
           {
             "label": "傳球",
-            "value": "498.8",
-            "rank": 7,
+            "value": "510.6",
+            "rank": 6,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "傳中",
-            "value": "15.9",
+            "value": "16.2",
             "rank": 7,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "界外球",
-            "value": "21.7",
+            "value": "21.9",
             "rank": 5,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "盤球",
-            "value": "11.8",
+            "value": "12.3",
             "rank": 4,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "進入最後30米",
-            "value": "36.5",
-            "rank": 11,
+            "value": "37.9",
+            "rank": 10,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "進入禁區",
-            "value": "11.3",
+            "value": "11.8",
             "rank": 11,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "進攻次數",
-            "value": "120.5",
+            "value": "120.7",
             "rank": 1,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "控球率",
-            "value": "51.7%",
-            "rank": 11,
+            "value": "52.6%",
+            "rank": 9,
             "unit": "%",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           }
@@ -1581,31 +1661,31 @@
         "defence": [
           {
             "label": "搶截",
-            "value": "16.4",
-            "rank": 11,
+            "value": "16.5",
+            "rank": 9,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "解圍",
-            "value": "24.4",
+            "value": "24.1",
             "rank": 15,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -1614,58 +1694,58 @@
             "value": "1.8",
             "rank": 8,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "黃牌事件（來源統計口徑）",
             "value": "2.2",
-            "rank": 2,
+            "rank": 1,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "被逐",
             "value": "0.1",
-            "rank": 11,
+            "rank": 12,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "預期失球 xGA",
-            "value": "1.643",
+            "value": "1.598",
             "rank": null,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -1674,28 +1754,28 @@
             "value": "15.8",
             "rank": 20,
             "unit": "%",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "被射門",
-            "value": "12.7",
-            "rank": 7,
+            "value": "12.3",
+            "rank": 6,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -1704,150 +1784,160 @@
             "value": "4",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(11.4 % )"
           },
           {
             "label": "失球方式・セットプレー直接",
             "value": "0",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(0.0 % )"
           },
           {
             "label": "失球方式・セットプレーから",
             "value": "4",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(11.4 % )"
           },
           {
             "label": "失球方式・クロスから",
             "value": "6",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(17.1 % )"
           },
           {
             "label": "失球方式・スルーパスから",
             "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(5.7 % )"
           },
           {
             "label": "失球方式・30m未満のパスから",
             "value": "7",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(20.0 % )"
           },
           {
             "label": "失球方式・30m以上のパスから",
             "value": "1",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(2.9 % )"
           },
           {
             "label": "失球方式・ドリブルから",
             "value": "4",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(11.4 % )"
           },
           {
             "label": "失球方式・こぼれ球から",
             "value": "5",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(14.3 % )"
           },
           {
             "label": "失球方式・その他",
-            "value": "1",
+            "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(5.7 % )"
           }
         ],
         "set_pieces": [
@@ -1856,28 +1946,28 @@
             "value": "0.2",
             "rank": 1,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "直接罰球",
-            "value": "11.9",
-            "rank": 6,
+            "value": "11.8",
+            "rank": 5,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -1886,13 +1976,13 @@
             "value": "3.6",
             "rank": 2,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -1901,13 +1991,13 @@
             "value": "5.1",
             "rank": 7,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -1916,163 +2006,173 @@
             "value": "3",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(15.0 % )"
           },
           {
             "label": "入球方式・セットプレー直接",
             "value": "0",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(0.0 % )"
           },
           {
             "label": "入球方式・セットプレーから",
             "value": "3",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(15.0 % )"
           },
           {
             "label": "入球方式・クロスから",
             "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(10.0 % )"
           },
           {
             "label": "入球方式・スルーパスから",
             "value": "3",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(15.0 % )"
           },
           {
             "label": "入球方式・30m未満のパスから",
-            "value": "2",
+            "value": "3",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(15.0 % )"
           },
           {
             "label": "入球方式・30m以上のパスから",
             "value": "1",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(5.0 % )"
           },
           {
             "label": "入球方式・ドリブルから",
             "value": "3",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(15.0 % )"
           },
           {
             "label": "入球方式・こぼれ球から",
             "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(10.0 % )"
           },
           {
             "label": "入球方式・その他",
             "value": "0",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 17場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 18場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/c-os",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(0.0 % )"
           }
         ],
         "timing": [],
         "goalkeeping": []
       },
       "workload": {
-        "baseline_match_date": "2026-11-28",
-        "match_date": "2026-12-05",
-        "baseline_opponent": "京都不死鳥",
-        "opponent": "水戶蜀葵",
+        "baseline_match_date": "2026-12-05",
+        "match_date": "2026-12-09",
+        "baseline_opponent": "水戶蜀葵",
+        "opponent": "鹿島鹿角",
         "baseline_competition": "J1",
-        "competition": "J1",
-        "minutes_note": "最近兩場實際正式比賽，90分鐘口徑、不含補時，兩場各對帳990分鐘。補時換入者可記0分鐘但仍是實際上陣；本場未公布名單，未列者不是本場缺陣。12月9日之後須更新這份樣本。",
+        "competition": "天皇盃",
+        "minutes_note": "12月9日天皇盃與前一仗J1逐人名義分鐘；90分鐘口徑、不含補時，兩場各990分鐘。沒有加時／互射12碼。中2日再戰；分鐘不是疲勞診斷。本場未公布選拔，不把上仗未列名者稱確認休息。12月11日U18仍須另核。",
         "minutes": [
           {
             "number": "1",
@@ -2114,52 +2214,52 @@
             "number": "2",
             "name": "中村拓海",
             "normal_starts": 6,
-            "prior_minutes": 4,
-            "minutes": 0,
-            "started": false,
-            "appeared_latest": false
+            "prior_minutes": 0,
+            "minutes": 90,
+            "started": true,
+            "appeared_latest": true
           },
           {
             "number": "4",
             "name": "井上黎生人",
             "normal_starts": 18,
             "prior_minutes": 90,
-            "minutes": 90,
-            "started": true,
+            "minutes": 14,
+            "started": false,
             "appeared_latest": true
           },
           {
             "number": "6",
             "name": "登里享平",
             "normal_starts": 0,
-            "prior_minutes": 0,
-            "minutes": 17,
-            "started": false,
+            "prior_minutes": 17,
+            "minutes": 90,
+            "started": true,
             "appeared_latest": true
           },
           {
             "number": "15",
             "name": "靴蘭迪斯",
             "normal_starts": 5,
-            "prior_minutes": 77,
-            "minutes": 17,
-            "started": false,
+            "prior_minutes": 17,
+            "minutes": 76,
+            "started": true,
             "appeared_latest": true
           },
           {
             "number": "16",
             "name": "奧田勇斗",
             "normal_starts": 11,
-            "prior_minutes": 90,
-            "minutes": 0,
-            "started": false,
-            "appeared_latest": false
+            "prior_minutes": 0,
+            "minutes": 90,
+            "started": true,
+            "appeared_latest": true
           },
           {
             "number": "27",
             "name": "迪安・古爾斯",
             "normal_starts": 17,
-            "prior_minutes": 0,
+            "prior_minutes": 90,
             "minutes": 90,
             "started": true,
             "appeared_latest": true
@@ -2178,16 +2278,16 @@
             "name": "畠中槙之輔",
             "normal_starts": 10,
             "prior_minutes": 90,
-            "minutes": 90,
-            "started": true,
-            "appeared_latest": true
+            "minutes": 0,
+            "started": false,
+            "appeared_latest": false
           },
           {
             "number": "66",
             "name": "大畑步夢",
             "normal_starts": 13,
-            "prior_minutes": 13,
-            "minutes": 73,
+            "prior_minutes": 73,
+            "minutes": 90,
             "started": true,
             "appeared_latest": true
           },
@@ -2196,16 +2296,16 @@
             "name": "鷹啄・查維斯",
             "normal_starts": 4,
             "prior_minutes": 0,
-            "minutes": 0,
-            "started": false,
-            "appeared_latest": false
+            "minutes": 90,
+            "started": true,
+            "appeared_latest": true
           },
           {
             "number": "7",
             "name": "上門知樹",
             "normal_starts": 3,
-            "prior_minutes": 27,
-            "minutes": 90,
+            "prior_minutes": 90,
+            "minutes": 76,
             "started": true,
             "appeared_latest": true
           },
@@ -2222,27 +2322,27 @@
             "number": "10",
             "name": "田中駿汰",
             "normal_starts": 18,
-            "prior_minutes": 90,
-            "minutes": 73,
-            "started": true,
-            "appeared_latest": true
+            "prior_minutes": 73,
+            "minutes": 0,
+            "started": false,
+            "appeared_latest": false
           },
           {
             "number": "14",
             "name": "橫山夢樹",
             "normal_starts": 9,
-            "prior_minutes": 27,
-            "minutes": 29,
-            "started": false,
+            "prior_minutes": 29,
+            "minutes": 84,
+            "started": true,
             "appeared_latest": true
           },
           {
             "number": "17",
             "name": "阪田澪哉",
             "normal_starts": 3,
-            "prior_minutes": 86,
-            "minutes": 61,
-            "started": true,
+            "prior_minutes": 61,
+            "minutes": 14,
+            "started": false,
             "appeared_latest": true
           },
           {
@@ -2258,7 +2358,7 @@
             "number": "36",
             "name": "艾雲",
             "normal_starts": 13,
-            "prior_minutes": 90,
+            "prior_minutes": 0,
             "minutes": 0,
             "started": false,
             "appeared_latest": false
@@ -2267,8 +2367,8 @@
             "number": "42",
             "name": "鹽尻哲平",
             "normal_starts": 0,
-            "prior_minutes": 4,
-            "minutes": 0,
+            "prior_minutes": 0,
+            "minutes": 69,
             "started": false,
             "appeared_latest": true
           },
@@ -2285,9 +2385,9 @@
             "number": "77",
             "name": "盧卡斯・費蘭迪斯",
             "normal_starts": 10,
-            "prior_minutes": 63,
-            "minutes": 90,
-            "started": true,
+            "prior_minutes": 90,
+            "minutes": 6,
+            "started": false,
             "appeared_latest": true
           },
           {
@@ -2295,18 +2395,18 @@
             "name": "櫻川所羅門",
             "normal_starts": 10,
             "prior_minutes": 0,
-            "minutes": 0,
-            "started": false,
-            "appeared_latest": false
+            "minutes": 15,
+            "started": true,
+            "appeared_latest": true
           },
           {
             "number": "11",
             "name": "堤亞高・安達迪",
             "normal_starts": 6,
-            "prior_minutes": 86,
-            "minutes": 90,
-            "started": true,
-            "appeared_latest": true
+            "prior_minutes": 90,
+            "minutes": 0,
+            "started": false,
+            "appeared_latest": false
           },
           {
             "number": "19",
@@ -2321,9 +2421,9 @@
             "number": "41",
             "name": "小見洋太",
             "normal_starts": 9,
-            "prior_minutes": 63,
-            "minutes": 90,
-            "started": true,
+            "prior_minutes": 90,
+            "minutes": 6,
+            "started": false,
             "appeared_latest": true
           },
           {
@@ -2356,18 +2456,22 @@
         ],
         "sources": [
           {
-            "url": "https://www.jleague.jp/match/j1/2026/112807/lineup/",
-            "label": "J.League・前仗實際正選／換人",
-            "accessed_at": "2026-12-06"
+            "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+            "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+            "accessed_at": "2026-12-10",
+            "published_at": "2026-12-09"
           },
           {
-            "url": "https://www.jleague.jp/match/j1/2026/120505/lineup/",
-            "label": "J.League・上仗實際正選／換人",
-            "accessed_at": "2026-12-06"
+            "url": "https://www.jleague.jp/match/j1/2026/120505/",
+            "label": "J.League・本會前一仗J1",
+            "accessed_at": "2026-12-10"
           }
         ]
       },
-      "workload_absences": [],
+      "workload_absences": {
+        "pending": true,
+        "note": "12月12日正式選拔未公布，不能確認獲休息的常規主力；停賽與傷情獨立列02。"
+      },
       "transfers": [
         {
           "text": "新增永久卡：#33木村誠之輔為立命館大學特別指定學生；#40前田遼介於12月4日二種登錄，2008年8月14日出生、MF、172cm／72kg。正式職業加盟與參賽登錄分開。",
@@ -2392,29 +2496,70 @@
           ]
         }
       ],
-      "suspensions": [],
-      "injuries": [
+      "suspensions": [
         {
-          "text": "馬真在12月5日賽後稱田中駿汰因有不適被換下，堤亞高末段因傷離場；沒有公開診斷或12月12日確定缺陣結論。",
+          "text": "大畑步夢因累積黃牌停賽，12月12日J1第19輪不能上陣；他12月9日盃賽踢足90分鐘，兩項賽事資格分開。",
           "kind": "fact",
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
-              "url": "https://www.cerezo.jp/matches/result/2026120505/",
-              "label": "櫻花官方・12月5日賽後教練及球員發言",
-              "accessed_at": "2026-12-06"
+              "url": "https://www.jleague.jp/news/article/35563/",
+              "label": "J.League・12月7日正式停賽公告",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-07"
+            },
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。櫻川所羅門15分鐘由鹽尻哲平入替；鹽尻84分鐘再被換走，兩次原因未有可採正式說明，不能自動稱傷退。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
             }
           ]
         },
         {
-          "text": "同一發言稱櫻川所羅門、沙巴治尚未歸隊；未給復出日。艾雲該仗未入名單，這段發言未提供他的缺席原因；不推定傷病或輪休。",
+          "text": "12月8日馬真說防中人手短缺，香川、岡澤及艾雲缺席水戶一戰，並談及上門／登里跨位置支援；這段發言不是12月12日所有人的醫療診斷。",
           "kind": "fact",
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
-              "url": "https://www.cerezo.jp/matches/result/2026120505/",
-              "label": "櫻花官方・12月5日賽後教練及球員發言",
-              "accessed_at": "2026-12-06"
+              "url": "https://www.cerezo.jp/news/2026-1208-1900/",
+              "label": "櫻花官方・12月8日馬真及登里賽前訪問",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "text": "櫻川已在12月9日復出正選15分鐘；田中列後備未上陣。此前12月5日不適／未歸隊的說法不能繼續當最新確定缺席；堤亞高、香川、岡澤、艾雲、沙巴治本場狀態未有足夠正式新診斷。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            },
+            {
+              "url": "https://www.cerezo.jp/news/2026-1208-1900/",
+              "label": "櫻花官方・12月8日馬真及登里賽前訪問",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-08"
             }
           ]
         }
@@ -2422,14 +2567,34 @@
       "yellow_risk": [],
       "discipline_notes": [
         {
-          "text": "本場聯賽停賽及有效累積3黃須按12月9日後最新紀律公告再核；未建立可信名單時不寫成「無停賽／無風險」，亦不把盃賽黃牌併入J1。",
+          "text": "大畑步夢因累積黃牌停賽，12月12日J1第19輪不能上陣；他12月9日盃賽踢足90分鐘，兩項賽事資格分開。",
           "kind": "fact",
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
-              "url": "https://www.jleague.jp/match/j1/2026/121202/",
-              "label": "J.League・12月12日J1第19輪",
-              "accessed_at": "2026-12-06"
+              "url": "https://www.jleague.jp/news/article/35563/",
+              "label": "J.League・12月7日正式停賽公告",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-07"
+            },
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "text": "盃賽黃牌與J1累積分開；本次只採聯盟明列大畑停賽，不聲稱所有其他人沒有有效3黃。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://www.jleague.jp/news/article/35563/",
+              "label": "J.League・12月7日正式停賽公告",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-07"
             }
           ]
         }
@@ -2503,6 +2668,19 @@
       },
       "form": [
         {
+          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。櫻川所羅門15分鐘由鹽尻哲平入替；鹽尻84分鐘再被換走，兩次原因未有可採正式說明，不能自動稱傷退。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        },
+        {
           "text": "最新聯賽1–1水戶；自11月8日大阪打吡3–2勝大阪飛腳後，四場J1兩和兩負。",
           "kind": "fact",
           "as_of": "2026-12-06",
@@ -2536,19 +2714,77 @@
       ],
       "analytics": [
         {
-          "text": "11月30日17場樣本：xG每場1.176、xGA1.643；射門13.1次、轉化率8.6%，實際失球每場2.00（不含烏龍）。這不是含12月5日的18場新樣本。",
+          "text": "12月7日更新18場J1：每場xG1.175、xGA1.598、射門13.2、轉化率8.4%；實際失球高於模型，樣本不含天皇盃。",
           "kind": "fact",
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.football-lab.jp/c-os",
-              "label": "Football LAB・櫻花11月30日17場",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ]
         }
       ],
       "storylines": [
+        {
+          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。櫻川所羅門15分鐘由鹽尻哲平入替；鹽尻84分鐘再被換走，兩次原因未有可採正式說明，不能自動稱傷退。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "text": "大畑步夢因累積黃牌停賽，12月12日J1第19輪不能上陣；他12月9日盃賽踢足90分鐘，兩項賽事資格分開。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://www.jleague.jp/news/article/35563/",
+              "label": "J.League・12月7日正式停賽公告",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-07"
+            },
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "text": "12月8日馬真說防中人手短缺，香川、岡澤及艾雲缺席水戶一戰，並談及上門／登里跨位置支援；這段發言不是12月12日所有人的醫療診斷。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://www.cerezo.jp/news/2026-1208-1900/",
+              "label": "櫻花官方・12月8日馬真及登里賽前訪問",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "text": "U18在12月11日11:00 JST於廣島對千葉U18，勝方12月13日再戰；青年球員若參與，須另核實際分鐘，不能把空白當作休息。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://www.cerezo.jp/academy/news/2026-1207-1700/",
+              "label": "櫻花學院・12月11／13日升班附加賽安排",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-07"
+            }
+          ]
+        },
         {
           "text": "靴蘭迪斯73分鐘後備入場，86分鐘追和水戶，是其J1首個入球；登里同於73分鐘入場並送出最後一傳。",
           "kind": "fact",
@@ -2626,85 +2862,203 @@
         }
       },
       "recent_actual_xi": {
-        "date": "2026-12-05",
-        "note": "僅上仗實際正選；不是12月12日選拔或預測。",
+        "date": "2026-12-09",
+        "competition": "天皇盃",
+        "note": "只記上仗正式盃賽正選及8名後備，不是12月12日名單。",
         "players": [
           {
             "number": "31",
-            "name": "阿部 航斗",
+            "name": "阿部航斗",
             "official_id": "1611147"
           },
           {
-            "number": "4",
-            "name": "井上 黎生人",
-            "official_id": "1500812"
+            "number": "15",
+            "name": "靴蘭迪斯",
+            "official_id": "1658776"
+          },
+          {
+            "number": "16",
+            "name": "奧田勇斗",
+            "official_id": "1626010"
           },
           {
             "number": "27",
-            "name": "ディオン クールズ",
+            "name": "迪安・古爾斯",
             "official_id": "1635585"
           },
           {
-            "number": "44",
-            "name": "畠中 槙之輔",
-            "official_id": "1200623"
+            "number": "97",
+            "name": "鷹啄・查維斯",
+            "official_id": "1635375"
           },
           {
-            "number": "66",
-            "name": "大畑 歩夢",
-            "official_id": "1627553"
+            "number": "2",
+            "name": "中村拓海",
+            "official_id": "1624315"
+          },
+          {
+            "number": "6",
+            "name": "登里享平",
+            "official_id": "900097"
           },
           {
             "number": "7",
-            "name": "上門 知樹",
+            "name": "上門知樹",
             "official_id": "1600232"
           },
           {
+            "number": "66",
+            "name": "大畑步夢",
+            "official_id": "1627553"
+          },
+          {
+            "number": "9",
+            "name": "櫻川所羅門",
+            "official_id": "1629394"
+          },
+          {
+            "number": "14",
+            "name": "橫山夢樹",
+            "official_id": "1642028"
+          }
+        ],
+        "bench": [
+          {
+            "number": "46",
+            "name": "伊斯保拳",
+            "official_id": "1646291"
+          },
+          {
+            "number": "4",
+            "name": "井上黎生人",
+            "official_id": "1500812"
+          },
+          {
+            "number": "44",
+            "name": "畠中槙之輔",
+            "official_id": "1200623"
+          },
+          {
             "number": "10",
-            "name": "田中 駿汰",
+            "name": "田中駿汰",
             "official_id": "1626013"
           },
           {
             "number": "17",
-            "name": "阪田 澪哉",
+            "name": "阪田澪哉",
             "official_id": "1640497"
           },
           {
-            "number": "77",
-            "name": "ルーカス フェルナンデス",
-            "official_id": "1624314"
+            "number": "41",
+            "name": "小見洋太",
+            "official_id": "1632203"
           },
           {
-            "number": "11",
-            "name": "チアゴ アンドラーデ",
-            "official_id": "1650806"
+            "number": "42",
+            "name": "鹽尻哲平",
+            "official_id": "1656065"
+          },
+          {
+            "number": "77",
+            "name": "盧卡斯・費蘭迪斯",
+            "official_id": "1624314"
+          }
+        ],
+        "substitutions": [
+          {
+            "number": "9",
+            "minute": 15,
+            "action": "out"
+          },
+          {
+            "number": "42",
+            "minute": 15,
+            "action": "in"
+          },
+          {
+            "number": "15",
+            "minute": 76,
+            "action": "out"
+          },
+          {
+            "number": "4",
+            "minute": 76,
+            "action": "in"
+          },
+          {
+            "number": "7",
+            "minute": 76,
+            "action": "out"
+          },
+          {
+            "number": "17",
+            "minute": 76,
+            "action": "in"
+          },
+          {
+            "number": "14",
+            "minute": 84,
+            "action": "out"
           },
           {
             "number": "41",
-            "name": "小見 洋太",
-            "official_id": "1632203"
+            "minute": 84,
+            "action": "in"
+          },
+          {
+            "number": "42",
+            "minute": 84,
+            "action": "out"
+          },
+          {
+            "number": "77",
+            "minute": 84,
+            "action": "in"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+            "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+            "accessed_at": "2026-12-10",
+            "published_at": "2026-12-09"
           }
         ]
       },
       "research_baseline": {
-        "as_of": "2026-12-06",
-        "scope": "完整31名現行官方登錄；29份既有通過嚴格結構門檻、2份新增身份卡未完成人物研究。",
+        "as_of": "2026-12-10",
+        "scope": "完整31人現行官方登錄及每張卡實質欄位／現季數字覆核；具名未解來源差異另列，不冒稱全部人物已完成。",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/cosaka/player/",
-            "label": "J.League・現行完整球會列名／賽季總數",
-            "accessed_at": "2026-12-06"
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
           },
           {
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=20",
-            "label": "J.League Data Site・12月4日更新正式登錄表",
-            "accessed_at": "2026-12-06"
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ]
-      }
+      },
+      "rotation_notes": [
+        {
+          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。櫻川所羅門15分鐘由鹽尻哲平入替；鹽尻84分鐘再被換走，兩次原因未有可採正式說明，不能自動稱傷退。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        }
+      ]
     },
     "machida": {
-      "previous_match_date": "2026-12-06",
+      "previous_match_date": "2026-12-09",
       "stats": {
         "rank": 3,
         "slug": "machida",
@@ -2720,12 +3074,12 @@
         "goal_difference": 23,
         "season": "2026/27",
         "competition": "J1",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "sources": [
           {
             "url": "https://www.jleague.jp/j1/standings/",
-            "label": "J.League・12月6日18:10 JST完整20隊聯賽榜",
-            "accessed_at": "2026-12-06"
+            "label": "J.League・12月10日讀取完整20隊排名榜，聯賽至12月6日",
+            "accessed_at": "2026-12-10"
           }
         ]
       },
@@ -3045,9 +3399,9 @@
           "round": "",
           "venue": "主",
           "opponent": "東京綠茵",
-          "score": null,
-          "comment": "Gekisaka各項正式賽事；主客比分以町田為先。",
-          "source": "https://web.gekisaka.jp/club/schedule?club_id=411"
+          "score": "3–2",
+          "comment": "90分鐘完場；無加時／互射12碼。町田晉級八強。",
+          "source": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html"
         },
         {
           "round": 19,
@@ -3325,29 +3679,24 @@
         "status": "unannounced",
         "starters": [],
         "bench": [],
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "sources": [
           {
             "url": "https://www.jleague.jp/match/j1/2026/121202/",
-            "label": "J.League・12月12日J1第19輪",
-            "accessed_at": "2026-12-06"
+            "label": "J.League・12月12日正式賽程／未公布選拔",
+            "accessed_at": "2026-12-10"
           }
         ],
         "cues": [
           {
-            "text": "官方尚未公布12月12日名單；12月9日天皇盃尚未踢，不從最新正選名單推定本場人腳。",
+            "text": "12月12日正式正選與全後備尚未公布；以下近期上陣資料只屬12月9日，未冒充本場選拔。",
             "kind": "fact",
-            "as_of": "2026-12-06",
+            "as_of": "2026-12-10",
             "sources": [
               {
                 "url": "https://www.jleague.jp/match/j1/2026/121202/",
-                "label": "J.League・12月12日J1第19輪",
-                "accessed_at": "2026-12-06"
-              },
-              {
-                "url": "https://www.zelvia.co.jp/match/game/series/2026-27/",
-                "label": "町田官方・2026/27賽程（公開正文覆核）",
-                "accessed_at": "2026-12-06"
+                "label": "J.League・12月12日正式賽程／未公布選拔",
+                "accessed_at": "2026-12-10"
               }
             ]
           }
@@ -3361,30 +3710,6 @@
           "goals": 1,
           "starts": 17,
           "minutes": 1530
-        },
-        {
-          "number": "13",
-          "name": "守田達彌",
-          "appearances": 0,
-          "goals": 0,
-          "starts": 0,
-          "minutes": 0
-        },
-        {
-          "number": "66",
-          "name": "小林亞基高治",
-          "appearances": 0,
-          "goals": 0,
-          "starts": 0,
-          "minutes": 0
-        },
-        {
-          "number": "89",
-          "name": "尼古拉斯・洛迪古斯",
-          "appearances": 0,
-          "goals": 0,
-          "starts": 0,
-          "minutes": 0
         },
         {
           "number": "2",
@@ -3427,44 +3752,12 @@
           "minutes": 937
         },
         {
-          "number": "24",
-          "name": "金眠泰",
-          "appearances": 7,
-          "goals": 0,
-          "starts": 5,
-          "minutes": 540
-        },
-        {
-          "number": "29",
-          "name": "西川楓人",
-          "appearances": 0,
-          "goals": 0,
-          "starts": 0,
-          "minutes": 0
-        },
-        {
-          "number": "50",
-          "name": "岡村大八",
-          "appearances": 14,
-          "goals": 1,
-          "starts": 13,
-          "minutes": 1086
-        },
-        {
-          "number": "79",
-          "name": "三國基士文",
-          "appearances": 0,
-          "goals": 0,
-          "starts": 0,
-          "minutes": 0
-        },
-        {
-          "number": "88",
-          "name": "中村帆高",
-          "appearances": 14,
-          "goals": 2,
-          "starts": 10,
-          "minutes": 865
+          "number": "7",
+          "name": "相馬勇紀",
+          "appearances": 17,
+          "goals": 3,
+          "starts": 17,
+          "minutes": 1491
         },
         {
           "number": "8",
@@ -3475,12 +3768,36 @@
           "minutes": 124
         },
         {
+          "number": "9",
+          "name": "小川航基",
+          "appearances": 12,
+          "goals": 4,
+          "starts": 10,
+          "minutes": 856
+        },
+        {
+          "number": "13",
+          "name": "守田達彌",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0
+        },
+        {
           "number": "14",
           "name": "松尾佑介",
           "appearances": 7,
           "goals": 1,
           "starts": 0,
           "minutes": 98
+        },
+        {
+          "number": "15",
+          "name": "米切爾・杜克",
+          "appearances": 13,
+          "goals": 2,
+          "starts": 6,
+          "minutes": 451
         },
         {
           "number": "16",
@@ -3499,6 +3816,14 @@
           "minutes": 169
         },
         {
+          "number": "20",
+          "name": "西村拓真",
+          "appearances": 17,
+          "goals": 6,
+          "starts": 11,
+          "minutes": 916
+        },
+        {
           "number": "23",
           "name": "白崎凌兵",
           "appearances": 13,
@@ -3507,8 +3832,24 @@
           "minutes": 318
         },
         {
+          "number": "24",
+          "name": "金眠泰",
+          "appearances": 7,
+          "goals": 0,
+          "starts": 5,
+          "minutes": 540
+        },
+        {
           "number": "28",
           "name": "車濟勳",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0
+        },
+        {
+          "number": "29",
+          "name": "西川楓人",
           "appearances": 0,
           "goals": 0,
           "starts": 0,
@@ -3531,12 +3872,20 @@
           "minutes": 1193
         },
         {
-          "number": "39",
-          "name": "田島 慎之佑",
-          "appearances": 0,
+          "number": "34",
+          "name": "德村楓大",
+          "appearances": 5,
           "goals": 0,
           "starts": 0,
-          "minutes": 0
+          "minutes": 38
+        },
+        {
+          "number": "50",
+          "name": "岡村大八",
+          "appearances": 14,
+          "goals": 1,
+          "starts": 13,
+          "minutes": 1086
         },
         {
           "number": "60",
@@ -3547,48 +3896,32 @@
           "minutes": 0
         },
         {
-          "number": "7",
-          "name": "相馬勇紀",
-          "appearances": 17,
-          "goals": 3,
-          "starts": 17,
-          "minutes": 1491
-        },
-        {
-          "number": "9",
-          "name": "小川航基",
-          "appearances": 12,
-          "goals": 4,
-          "starts": 10,
-          "minutes": 856
-        },
-        {
-          "number": "15",
-          "name": "米切爾・杜克",
-          "appearances": 13,
-          "goals": 2,
-          "starts": 6,
-          "minutes": 451
-        },
-        {
-          "number": "20",
-          "name": "西村拓真",
-          "appearances": 17,
-          "goals": 6,
-          "starts": 11,
-          "minutes": 916
-        },
-        {
-          "number": "34",
-          "name": "德村楓大",
-          "appearances": 5,
+          "number": "66",
+          "name": "小林亞基高治",
+          "appearances": 0,
           "goals": 0,
           "starts": 0,
-          "minutes": 38
+          "minutes": 0
         },
         {
-          "number": "77",
-          "name": "原 櫻太",
+          "number": "79",
+          "name": "三國基士文",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0
+        },
+        {
+          "number": "88",
+          "name": "中村帆高",
+          "appearances": 14,
+          "goals": 2,
+          "starts": 10,
+          "minutes": 865
+        },
+        {
+          "number": "89",
+          "name": "尼古拉斯・洛迪古斯",
           "appearances": 0,
           "goals": 0,
           "starts": 0,
@@ -3601,22 +3934,38 @@
           "goals": 5,
           "starts": 10,
           "minutes": 945
+        },
+        {
+          "number": "39",
+          "name": "田島 慎之佑",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0
+        },
+        {
+          "number": "77",
+          "name": "原 櫻太",
+          "appearances": 0,
+          "goals": 0,
+          "starts": 0,
+          "minutes": 0
         }
       ],
-      "season_usage_as_of": "2026-12-06",
+      "season_usage_as_of": "2026-12-10",
       "registration_audit": {
-        "as_of": "2026-12-06",
-        "summary": "完整登錄31人全部有永久卡；新增2張身份卡人物研究未完成。登錄、盃賽資格、當場選拔及實際上陣分開。",
+        "as_of": "2026-12-10",
+        "summary": "完整登錄31人均有永久卡；田島及原完整育成／人物補修完成。登錄、盃賽資格及當場選拔分開。",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
-            "label": "J.League・現行完整球會列名／賽季總數",
-            "accessed_at": "2026-12-06"
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
           },
           {
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
-            "label": "J.League Data Site・12月4日更新正式登錄表",
-            "accessed_at": "2026-12-06"
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "players": [
@@ -3625,217 +3974,217 @@
             "name": "谷 晃生",
             "official_id": "1602204",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "13",
             "name": "守田 達弥",
             "official_id": "900072",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "66",
             "name": "コッホ アキ",
             "official_id": "1657457",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "89",
             "name": "ニコラス",
             "official_id": "1643521",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "2",
             "name": "トーマス アウエヤン",
             "official_id": "1658865",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "3",
             "name": "昌子 源",
             "official_id": "1100212",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "4",
             "name": "菊池 ダビド 流帆",
             "official_id": "1624302",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "5",
             "name": "ドレシェヴィッチ",
             "official_id": "1645998",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "6",
             "name": "望月 ヘンリー海輝",
             "official_id": "1635501",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "24",
             "name": "キム ミンテ",
             "official_id": "1500538",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "29",
             "name": "西川 楓人",
             "official_id": "1641608",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "50",
             "name": "岡村 大八",
             "official_id": "1500301",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "79",
             "name": "三國 ケースマン エブス",
             "official_id": "1651511",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "88",
             "name": "中村 帆高",
             "official_id": "1627745",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "8",
             "name": "仙頭 啓矢",
             "official_id": "1607204",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "14",
             "name": "松尾 佑介",
             "official_id": "1626167",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "16",
             "name": "前 寛之",
             "official_id": "1400075",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "18",
             "name": "下田 北斗",
             "official_id": "1400049",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "23",
             "name": "白崎 凌兵",
             "official_id": "1200059",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "28",
             "name": "チャ ジェフン",
             "official_id": "1650543",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "31",
             "name": "ネタ ラヴィ",
             "official_id": "1640980",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "33",
             "name": "明本 考浩",
             "official_id": "1629442",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "39",
             "name": "田島 慎之佑",
             "official_id": "1648155",
             "registration": "JFA特別指定學生；2028年正式加盟內定",
-            "card_status": "identity_only"
+            "card_status": "editorial_complete"
           },
           {
             "number": "60",
             "name": "真也加 チュイ 大夢",
             "official_id": "1648369",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "7",
             "name": "相馬 勇紀",
             "official_id": "1604777",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "9",
             "name": "小川 航基",
             "official_id": "1600008",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "15",
             "name": "ミッチェル デューク",
             "official_id": "1300318",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "20",
             "name": "西村 拓真",
             "official_id": "1500452",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "34",
             "name": "徳村 楓大",
             "official_id": "1654126",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           },
           {
             "number": "77",
             "name": "原 櫻太",
             "official_id": "1659287",
             "registration": "二種登錄；町田Youth",
-            "card_status": "identity_only"
+            "card_status": "editorial_complete"
           },
           {
             "number": "99",
             "name": "テテ イェンギ",
             "official_id": "1656011",
             "registration": "現行官方登錄；不由背號推定類型",
-            "card_status": "existing"
+            "card_status": "editorial_complete"
           }
         ],
         "unnumbered": []
@@ -3848,103 +4197,103 @@
             "value": "2.1",
             "rank": 2,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "射門",
-            "value": "14.0",
+            "value": "14.1",
             "rank": 7,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "中目標射門",
-            "value": "5.3",
+            "value": "5.4",
             "rank": 4,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "越位",
-            "value": "1.7",
-            "rank": 14,
+            "value": "1.8",
+            "rank": 12,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "預期入球 xG",
-            "value": "1.607",
+            "value": "1.650",
             "rank": null,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "射門轉化率",
-            "value": "15.2",
-            "rank": 1,
+            "value": "14.6",
+            "rank": 2,
             "unit": "%",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "機會構築率",
-            "value": "12.6",
+            "value": "12.7",
             "rank": 7,
             "unit": "%",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           }
@@ -3952,121 +4301,121 @@
         "build_up": [
           {
             "label": "傳球",
-            "value": "488.3",
-            "rank": 8,
+            "value": "500.4",
+            "rank": 7,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "傳中",
-            "value": "18.3",
+            "value": "18.8",
             "rank": 2,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "界外球",
-            "value": "17.7",
+            "value": "17.9",
             "rank": 20,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "盤球",
-            "value": "11.1",
-            "rank": 8,
+            "value": "11.5",
+            "rank": 7,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "進入最後30米",
-            "value": "39.3",
-            "rank": 9,
+            "value": "41.1",
+            "rank": 8,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "進入禁區",
-            "value": "13.5",
+            "value": "13.7",
             "rank": 8,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "進攻次數",
-            "value": "110.9",
-            "rank": 16,
+            "value": "110.8",
+            "rank": 18,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "控球率",
-            "value": "52.7%",
-            "rank": 8,
+            "value": "53.6%",
+            "rank": 6,
             "unit": "%",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           }
@@ -4074,46 +4423,46 @@
         "defence": [
           {
             "label": "搶截",
-            "value": "16.4",
-            "rank": 10,
+            "value": "15.9",
+            "rank": 12,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "解圍",
-            "value": "23.6",
-            "rank": 16,
+            "value": "23.1",
+            "rank": 17,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "截傳",
             "value": "1.3",
-            "rank": 17,
+            "rank": 18,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -4122,13 +4471,13 @@
             "value": "0.9",
             "rank": 19,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -4137,58 +4486,58 @@
             "value": "0.1",
             "rank": 4,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "預期失球 xGA",
-            "value": "1.074",
+            "value": "1.063",
             "rank": null,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "被射門轉化率",
-            "value": "4.9",
+            "value": "5.2",
             "rank": 1,
             "unit": "%",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "被射門",
-            "value": "12.9",
-            "rank": 11,
+            "value": "12.5",
+            "rank": 7,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -4197,150 +4546,160 @@
             "value": "0",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(0.0 % )"
           },
           {
             "label": "失球方式・セットプレー直接",
             "value": "0",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(0.0 % )"
           },
           {
             "label": "失球方式・セットプレーから",
             "value": "3",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(25.0 % )"
           },
           {
             "label": "失球方式・クロスから",
             "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(16.7 % )"
           },
           {
             "label": "失球方式・スルーパスから",
             "value": "0",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(0.0 % )"
           },
           {
             "label": "失球方式・30m未満のパスから",
             "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(16.7 % )"
           },
           {
             "label": "失球方式・30m以上のパスから",
             "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(16.7 % )"
           },
           {
             "label": "失球方式・ドリブルから",
             "value": "1",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(8.3 % )"
           },
           {
             "label": "失球方式・こぼれ球から",
-            "value": "1",
+            "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(16.7 % )"
           },
           {
             "label": "失球方式・その他",
             "value": "0",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(0.0 % )"
           }
         ],
         "set_pieces": [
@@ -4349,58 +4708,58 @@
             "value": "0",
             "rank": 13,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "直接罰球",
-            "value": "11.9",
+            "value": "11.8",
             "rank": 7,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "間接罰球",
-            "value": "2.0",
+            "value": "2.1",
             "rank": 6,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
           {
             "label": "角球",
-            "value": "4.4",
-            "rank": 12,
+            "value": "4.6",
+            "rank": 11,
             "unit": "每場",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
             ]
           },
@@ -4409,169 +4768,179 @@
             "value": "0",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(0.0 % )"
           },
           {
             "label": "入球方式・セットプレー直接",
             "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(5.7 % )"
           },
           {
             "label": "入球方式・セットプレーから",
-            "value": "6",
+            "value": "7",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(20.0 % )"
           },
           {
             "label": "入球方式・クロスから",
             "value": "9",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(25.7 % )"
           },
           {
             "label": "入球方式・スルーパスから",
             "value": "4",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(11.4 % )"
           },
           {
             "label": "入球方式・30m未満のパスから",
             "value": "3",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(8.6 % )"
           },
           {
             "label": "入球方式・30m以上のパスから",
             "value": "0",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(0.0 % )"
           },
           {
             "label": "入球方式・ドリブルから",
             "value": "2",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(5.7 % )"
           },
           {
             "label": "入球方式・こぼれ球から",
             "value": "7",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(20.0 % )"
           },
           {
             "label": "入球方式・その他",
             "value": "1",
             "rank": null,
             "unit": "總球數",
-            "as_of": "2026-11-30",
-            "sample": "本會J1 16場；11月30日更新，不含12月5／6日",
+            "as_of": "2026-12-07",
+            "sample": "本會2026/27 J1 17場；12月7日更新，包含12月5／6日聯賽，不含12月9日天皇盃",
             "sources": [
               {
                 "url": "https://www.football-lab.jp/mcd",
-                "label": "Football LAB・本會2026/27・11月30日更新",
-                "accessed_at": "2026-12-06"
+                "label": "Football LAB・本會2026/27・12月7日更新",
+                "accessed_at": "2026-12-10"
               }
-            ]
+            ],
+            "note": "來源分類；(2.9 % )"
           }
         ],
         "timing": [],
         "goalkeeping": []
       },
       "workload": {
-        "baseline_match_date": "2026-12-03",
-        "match_date": "2026-12-06",
-        "baseline_opponent": "淡濱尼流浪",
-        "opponent": "岡山綠雉",
-        "baseline_competition": "ACL Two",
-        "competition": "J1",
-        "minutes_note": "最近兩場實際正式比賽，90分鐘口徑、不含補時，兩場各對帳990分鐘。補時換入者可記0分鐘但仍是實際上陣；本場未公布名單，未列者不是本場缺陣。12月9日之後須更新這份樣本。",
+        "baseline_match_date": "2026-12-06",
+        "match_date": "2026-12-09",
+        "baseline_opponent": "岡山綠雉",
+        "opponent": "東京綠茵",
+        "baseline_competition": "J1",
+        "competition": "天皇盃",
+        "minutes_note": "12月9日天皇盃與前一仗J1逐人名義分鐘；90分鐘口徑、不含補時，兩場各990分鐘。沒有加時／互射12碼。中2日再戰；分鐘不是疲勞診斷。本場未公布選拔，不把上仗未列名者稱確認休息。12月11日U18仍須另核。",
         "minutes": [
           {
             "number": "1",
             "name": "谷晃生",
             "normal_starts": 17,
-            "prior_minutes": 0,
+            "prior_minutes": 90,
             "minutes": 90,
             "started": true,
             "appeared_latest": true
@@ -4589,8 +4958,8 @@
             "number": "3",
             "name": "昌子源",
             "normal_starts": 17,
-            "prior_minutes": 45,
-            "minutes": 90,
+            "prior_minutes": 90,
+            "minutes": 87,
             "started": true,
             "appeared_latest": true
           },
@@ -4599,9 +4968,9 @@
             "name": "菊池大衛流帆",
             "normal_starts": 3,
             "prior_minutes": 0,
-            "minutes": 0,
+            "minutes": 3,
             "started": false,
-            "appeared_latest": false
+            "appeared_latest": true
           },
           {
             "number": "5",
@@ -4625,7 +4994,7 @@
             "number": "7",
             "name": "相馬勇紀",
             "normal_starts": 17,
-            "prior_minutes": 24,
+            "prior_minutes": 90,
             "minutes": 90,
             "started": true,
             "appeared_latest": true
@@ -4634,9 +5003,9 @@
             "number": "8",
             "name": "仙頭啓矢",
             "normal_starts": 1,
-            "prior_minutes": 85,
-            "minutes": 16,
-            "started": false,
+            "prior_minutes": 16,
+            "minutes": 80,
+            "started": true,
             "appeared_latest": true
           },
           {
@@ -4652,7 +5021,7 @@
             "number": "13",
             "name": "守田達彌",
             "normal_starts": 0,
-            "prior_minutes": 90,
+            "prior_minutes": 0,
             "minutes": 0,
             "started": false,
             "appeared_latest": false
@@ -4661,8 +5030,8 @@
             "number": "14",
             "name": "松尾佑介",
             "normal_starts": 0,
-            "prior_minutes": 5,
-            "minutes": 30,
+            "prior_minutes": 30,
+            "minutes": 45,
             "started": false,
             "appeared_latest": true
           },
@@ -4670,45 +5039,45 @@
             "number": "15",
             "name": "米切爾・杜克",
             "normal_starts": 6,
-            "prior_minutes": 85,
-            "minutes": 60,
-            "started": true,
+            "prior_minutes": 60,
+            "minutes": 21,
+            "started": false,
             "appeared_latest": true
           },
           {
             "number": "16",
             "name": "前寬之",
             "normal_starts": 17,
-            "prior_minutes": 90,
-            "minutes": 74,
-            "started": true,
-            "appeared_latest": true
+            "prior_minutes": 74,
+            "minutes": 0,
+            "started": false,
+            "appeared_latest": false
           },
           {
             "number": "18",
             "name": "下田北斗",
             "normal_starts": 1,
-            "prior_minutes": 90,
-            "minutes": 16,
-            "started": false,
+            "prior_minutes": 16,
+            "minutes": 90,
+            "started": true,
             "appeared_latest": true
           },
           {
             "number": "20",
             "name": "西村拓真",
             "normal_starts": 11,
-            "prior_minutes": 5,
-            "minutes": 74,
-            "started": true,
+            "prior_minutes": 74,
+            "minutes": 10,
+            "started": false,
             "appeared_latest": true
           },
           {
             "number": "23",
             "name": "白崎凌兵",
             "normal_starts": 3,
-            "prior_minutes": 90,
-            "minutes": 5,
-            "started": false,
+            "prior_minutes": 5,
+            "minutes": 90,
+            "started": true,
             "appeared_latest": true
           },
           {
@@ -4742,8 +5111,8 @@
             "number": "31",
             "name": "尼達・拉維",
             "normal_starts": 12,
-            "prior_minutes": 0,
-            "minutes": 85,
+            "prior_minutes": 85,
+            "minutes": 45,
             "started": true,
             "appeared_latest": true
           },
@@ -4760,18 +5129,18 @@
             "number": "34",
             "name": "德村楓大",
             "normal_starts": 0,
-            "prior_minutes": 66,
-            "minutes": 0,
-            "started": false,
-            "appeared_latest": false
+            "prior_minutes": 0,
+            "minutes": 45,
+            "started": true,
+            "appeared_latest": true
           },
           {
             "number": "50",
             "name": "岡村大八",
             "normal_starts": 13,
-            "prior_minutes": 0,
-            "minutes": 90,
-            "started": true,
+            "prior_minutes": 90,
+            "minutes": 45,
+            "started": false,
             "appeared_latest": true
           },
           {
@@ -4796,7 +5165,7 @@
             "number": "79",
             "name": "三國基士文",
             "normal_starts": 0,
-            "prior_minutes": 45,
+            "prior_minutes": 0,
             "minutes": 0,
             "started": false,
             "appeared_latest": false
@@ -4823,8 +5192,8 @@
             "number": "99",
             "name": "泰迪・恩基",
             "normal_starts": 10,
-            "prior_minutes": 45,
-            "minutes": 90,
+            "prior_minutes": 90,
+            "minutes": 69,
             "started": true,
             "appeared_latest": true
           },
@@ -4841,7 +5210,7 @@
             "number": "77",
             "name": "原 櫻太",
             "normal_starts": 0,
-            "prior_minutes": 45,
+            "prior_minutes": 0,
             "minutes": 0,
             "started": false,
             "appeared_latest": false
@@ -4849,18 +5218,22 @@
         ],
         "sources": [
           {
-            "url": "https://www.jleague.jp/match/acl2/2026/120303/lineup/",
-            "label": "J.League・前仗實際正選／換人",
-            "accessed_at": "2026-12-06"
+            "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+            "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+            "accessed_at": "2026-12-10",
+            "published_at": "2026-12-09"
           },
           {
-            "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-            "label": "J.League・上仗實際正選／換人",
-            "accessed_at": "2026-12-06"
+            "url": "https://www.jleague.jp/match/j1/2026/120602/",
+            "label": "J.League・本會前一仗J1",
+            "accessed_at": "2026-12-10"
           }
         ]
       },
-      "workload_absences": [],
+      "workload_absences": {
+        "pending": true,
+        "note": "12月12日正式選拔未公布，不能確認獲休息的常規主力；停賽與傷情獨立列02。"
+      },
       "transfers": [
         {
           "text": "新增永久卡：#39田島慎之佑在12月1日獲特別指定認定，2028年正式加盟內定；#77原櫻太於10月23日完成二種登錄。四張新卡均保留人物研究未完成標示。",
@@ -4883,24 +5256,15 @@
       "suspensions": [],
       "injuries": [
         {
-          "text": "本次已查官方登錄、最新比賽及球會公開賽前資料；未得到可據此確認12月12日傷停名單的醫療公告。不把未入上仗名單或被換下自行寫成受傷。",
+          "text": "黑田形容這是六連戰第六場，觀察球員身體沉重；松尾與菊池從傷患回來逐步試用。他沒有確認本場正選或保證所有人已完全康復。",
           "kind": "fact",
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/",
-              "label": "J.League・12月6日町田1–1岡山",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.zelvia.co.jp/match/game/series/2026-27/",
-              "label": "町田官方・2026/27賽程（公開正文覆核）",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.zelvia.co.jp/news/news-369514/",
-              "label": "町田官方・12月5日前瞻回顧12月3日ACL Two逆轉",
-              "accessed_at": "2026-12-06"
+              "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+              "label": "町田官方・12月9日黑田及白崎賽後訪問",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
             }
           ]
         }
@@ -4908,14 +5272,21 @@
       "yellow_risk": [],
       "discipline_notes": [
         {
-          "text": "本場聯賽停賽及有效累積3黃須按12月9日後最新紀律公告再核；未建立可信名單時不寫成「無停賽／無風險」，亦不把盃賽黃牌併入J1。",
+          "text": "12月7日聯盟公告未列町田本輪停賽；恩基12月9日7分鐘的黃牌屬天皇盃，不併入J1累積。此結論不等於全隊沒有傷患。",
           "kind": "fact",
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
-              "url": "https://www.jleague.jp/match/j1/2026/121202/",
-              "label": "J.League・12月12日J1第19輪",
-              "accessed_at": "2026-12-06"
+              "url": "https://www.jleague.jp/news/article/35563/",
+              "label": "J.League・12月7日正式停賽公告",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-07"
+            },
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
             }
           ]
         }
@@ -4989,6 +5360,19 @@
       },
       "form": [
         {
+          "text": "12月9日天皇盃3–2東京綠茵晉級：白崎44分鐘、松尾53分鐘、昌子66分鐘入球，90分鐘完場，無加時或互射12碼。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        },
+        {
           "text": "最近五場J1一勝四和；11月29日4–1東京綠茵，12月6日1–1岡山。全項賽事最近五仗兩勝兩和一負。",
           "kind": "fact",
           "as_of": "2026-12-06",
@@ -5008,7 +5392,7 @@
       ],
       "style": [
         {
-          "text": "12月6日官方上仗正選站位為3-4-2-1；本場站位未公布。",
+          "text": "12月6日官方該仗聯賽正選站位為3-4-2-1；本場站位未公布。",
           "kind": "fact",
           "as_of": "2026-12-06",
           "sources": [
@@ -5022,19 +5406,83 @@
       ],
       "analytics": [
         {
-          "text": "11月30日16場樣本：xG每場1.607、xGA1.074；射門14.0次、轉化率15.2%，失球每場0.63（不含烏龍）。不要把谷12月6日入球回填進這份舊樣本。",
+          "text": "12月7日更新17場J1：每場xG1.650、xGA1.063、射門14.1、轉化率14.6%；實際失球0.65不含烏龍。樣本不含天皇盃。",
           "kind": "fact",
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・町田11月30日16場",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ]
         }
       ],
       "storylines": [
+        {
+          "text": "12月9日天皇盃3–2東京綠茵晉級：白崎44分鐘、松尾53分鐘、昌子66分鐘入球，90分鐘完場，無加時或互射12碼。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "text": "黑田形容這是六連戰第六場，觀察球員身體沉重；松尾與菊池從傷患回來逐步試用。他沒有確認本場正選或保證所有人已完全康復。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+              "label": "町田官方・12月9日黑田及白崎賽後訪問",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "text": "松尾半場入替後8分鐘入球，當晚名義45分鐘；菊池87分鐘入替昌子，名義3分鐘，不把少分鐘直接等同完全回復體能。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            },
+            {
+              "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+              "label": "町田官方・12月9日黑田及白崎賽後訪問",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "text": "白崎說見盯人對手身高較矮，曾要求高球送後點；44分鐘實際由下田傳中助他頭槌追和。是球員對該球的解讀。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+              "label": "町田官方・12月9日黑田及白崎賽後訪問",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            },
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        },
         {
           "text": "12月6日谷晃生在90+2分鐘接相馬左路角球，以右腳追成1–1；是守門員入球，不寫成頭槌。",
           "kind": "fact",
@@ -5124,91 +5572,209 @@
         }
       },
       "recent_actual_xi": {
-        "date": "2026-12-06",
-        "note": "僅上仗實際正選；不是12月12日選拔或預測。",
+        "date": "2026-12-09",
+        "competition": "天皇盃",
+        "note": "只記上仗正式盃賽正選及8名後備，不是12月12日名單。",
         "players": [
           {
             "number": "1",
-            "name": "谷 晃生",
+            "name": "谷晃生",
             "official_id": "1602204"
           },
           {
-            "number": "3",
-            "name": "昌子 源",
-            "official_id": "1100212"
-          },
-          {
-            "number": "24",
-            "name": "キム ミンテ",
-            "official_id": "1500538"
-          },
-          {
-            "number": "50",
-            "name": "岡村 大八",
-            "official_id": "1500301"
-          },
-          {
             "number": "6",
-            "name": "望月 ヘンリー海輝",
+            "name": "望月亨利海輝",
             "official_id": "1635501"
           },
           {
-            "number": "7",
-            "name": "相馬 勇紀",
-            "official_id": "1604777"
+            "number": "24",
+            "name": "金眠泰",
+            "official_id": "1500538"
           },
           {
-            "number": "16",
-            "name": "前 寛之",
-            "official_id": "1400075"
+            "number": "3",
+            "name": "昌子源",
+            "official_id": "1100212"
+          },
+          {
+            "number": "34",
+            "name": "德村楓大",
+            "official_id": "1654126"
           },
           {
             "number": "31",
-            "name": "ネタ ラヴィ",
+            "name": "尼達・拉維",
             "official_id": "1640980"
           },
           {
-            "number": "15",
-            "name": "ミッチェル デューク",
-            "official_id": "1300318"
+            "number": "18",
+            "name": "下田北斗",
+            "official_id": "1400049"
           },
           {
-            "number": "20",
-            "name": "西村 拓真",
-            "official_id": "1500452"
+            "number": "7",
+            "name": "相馬勇紀",
+            "official_id": "1604777"
+          },
+          {
+            "number": "23",
+            "name": "白崎凌兵",
+            "official_id": "1200059"
+          },
+          {
+            "number": "8",
+            "name": "仙頭啓矢",
+            "official_id": "1607204"
           },
           {
             "number": "99",
-            "name": "テテ イェンギ",
+            "name": "泰迪・恩基",
             "official_id": "1656011"
+          }
+        ],
+        "bench": [
+          {
+            "number": "66",
+            "name": "小林亞基高治",
+            "official_id": "1657457"
+          },
+          {
+            "number": "13",
+            "name": "守田達彌",
+            "official_id": "900072"
+          },
+          {
+            "number": "4",
+            "name": "菊池大衛流帆",
+            "official_id": "1624302"
+          },
+          {
+            "number": "50",
+            "name": "岡村大八",
+            "official_id": "1500301"
+          },
+          {
+            "number": "16",
+            "name": "前寬之",
+            "official_id": "1400075"
+          },
+          {
+            "number": "14",
+            "name": "松尾佑介",
+            "official_id": "1626167"
+          },
+          {
+            "number": "20",
+            "name": "西村拓真",
+            "official_id": "1500452"
+          },
+          {
+            "number": "15",
+            "name": "米切爾・杜克",
+            "official_id": "1300318"
+          }
+        ],
+        "substitutions": [
+          {
+            "number": "34",
+            "minute": 45,
+            "action": "out"
+          },
+          {
+            "number": "14",
+            "minute": 45,
+            "action": "in"
+          },
+          {
+            "number": "31",
+            "minute": 45,
+            "action": "out"
+          },
+          {
+            "number": "50",
+            "minute": 45,
+            "action": "in"
+          },
+          {
+            "number": "99",
+            "minute": 69,
+            "action": "out"
+          },
+          {
+            "number": "15",
+            "minute": 69,
+            "action": "in"
+          },
+          {
+            "number": "8",
+            "minute": 80,
+            "action": "out"
+          },
+          {
+            "number": "20",
+            "minute": 80,
+            "action": "in"
+          },
+          {
+            "number": "3",
+            "minute": 87,
+            "action": "out"
+          },
+          {
+            "number": "4",
+            "minute": 87,
+            "action": "in"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+            "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+            "accessed_at": "2026-12-10",
+            "published_at": "2026-12-09"
           }
         ]
       },
       "research_baseline": {
-        "as_of": "2026-12-06",
-        "scope": "完整31名現行官方登錄；29份既有通過嚴格結構門檻、2份新增身份卡未完成人物研究。",
+        "as_of": "2026-12-10",
+        "scope": "完整31人現行官方登錄及每張卡實質欄位／現季數字覆核；具名未解來源差異另列，不冒稱全部人物已完成。",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
-            "label": "J.League・現行完整球會列名／賽季總數",
-            "accessed_at": "2026-12-06"
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
           },
           {
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
-            "label": "J.League Data Site・12月4日更新正式登錄表",
-            "accessed_at": "2026-12-06"
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ]
-      }
+      },
+      "rotation_notes": [
+        {
+          "text": "12月9日天皇盃3–2東京綠茵晉級：白崎44分鐘、松尾53分鐘、昌子66分鐘入球，90分鐘完場，無加時或互射12碼。",
+          "kind": "fact",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ]
+        }
+      ]
     }
   },
   "standings": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-10",
     "sources": [
       {
         "url": "https://www.jleague.jp/j1/standings/",
-        "label": "J.League・12月6日18:10 JST完整20隊聯賽榜",
-        "accessed_at": "2026-12-06"
+        "label": "J.League・12月10日讀取完整20隊排名榜，聯賽至12月6日",
+        "accessed_at": "2026-12-10"
       }
     ],
     "rows": [
@@ -5497,6 +6063,45 @@
   },
   "quote_events": [
     {
+      "date": "2026-12-09",
+      "title": "周中天皇盃・最新賽後與賽前背景",
+      "entries": [
+        {
+          "team_slug": "machida",
+          "speaker": "黑田剛",
+          "role": "監督",
+          "category": "last_game",
+          "published_at": "2026-12-09",
+          "context": "post_match",
+          "outlet": "町田官方",
+          "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+          "paraphrase_zh": "六連戰第六場看到身體沉重；松尾及菊池從傷患回來逐步試用，仍要兼顧後續作客賽程。這是教練觀察，不是本場所有人的體能診斷。"
+        },
+        {
+          "team_slug": "machida",
+          "speaker": "白崎凌兵",
+          "role": "球員",
+          "category": "players",
+          "published_at": "2026-12-09",
+          "context": "post_match",
+          "outlet": "町田官方",
+          "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+          "paraphrase_zh": "看到盯人球員身高較矮，曾向相馬要求高球去後點；44分鐘實際由下田送波，頭槌追和。"
+        },
+        {
+          "team_slug": "cerezo-osaka",
+          "speaker": "柏保路・馬真",
+          "role": "監督",
+          "category": "pre_match",
+          "published_at": "2026-12-08",
+          "context": "pre_match",
+          "outlet": "櫻花官方",
+          "url": "https://www.cerezo.jp/news/2026-1208-1900/",
+          "paraphrase_zh": "談天皇盃時指出防中人手不足，要考慮跨位置安排；U18同時有升班附加賽，要兼顧學院調配。不是12月12日已確認正選。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "title": "最新上仗發言・有日期摘要",
       "entries": [
@@ -5540,42 +6145,119 @@
     }
   ],
   "quote_status": {
-    "text": "已讀12月5日櫻花賽後完整教練／球員發言，及町田12月6日谷晃生賽後報道；本場賽前發言須待較接近比賽時另核。",
+    "text": "已讀12月9日町田官方賽後訪問及12月8日櫻花賽前完整發言。12月9日櫻花賽果頁有訪問標題但本次正文未提供內容，不杜撰賽後醫療說明；本場專屬新賽前訪問仍需較近開波核對。",
     "kind": "fact",
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-10",
     "sources": [
       {
-        "url": "https://www.cerezo.jp/matches/result/2026120505/",
-        "label": "櫻花官方・12月5日賽後教練及球員發言",
-        "accessed_at": "2026-12-06"
+        "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+        "label": "町田官方・12月9日黑田及白崎賽後訪問",
+        "accessed_at": "2026-12-10",
+        "published_at": "2026-12-09"
       },
       {
-        "url": "https://news.livedoor.com/article/detail/32993829/",
-        "label": "東スポWEB／livedoor・12月6日谷晃生賽後訪問",
-        "accessed_at": "2026-12-06"
+        "url": "https://www.cerezo.jp/news/2026-1208-1900/",
+        "label": "櫻花官方・12月8日馬真及登里賽前訪問",
+        "accessed_at": "2026-12-10",
+        "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://www.cerezo.jp/matches/result/2026120902/",
+        "label": "櫻花官方・12月9日賽果頁",
+        "accessed_at": "2026-12-10"
       }
     ]
   },
   "preair_readiness": {
     "stage": "review_required",
-    "checked_at": "2026-12-06T13:23:48.338900+00:00",
-    "reason": "提前準備；12月9日盃賽、正式選拔及球證資料未發生／公布，不能聲稱final。"
+    "checked_at": "2026-12-10T00:56:18.881010+00:00",
+    "reason": "12月10日已反映盃賽；前田生日來源衝突、12月11日青年實際分鐘及12月12日正式選拔／球證仍有具名限制，不能聲稱final。"
   },
   "player_card_qa": {
     "schema_version": 1,
     "status": "needs_remediation",
-    "registration_snapshot": "data/registration-audits/2026-12-06-cerezo-osaka-machida.json",
+    "registration_snapshot": "data/registration-audits/2026-12-10-cerezo-osaka-machida.json",
     "preliminary": {
-      "status": "early_preparation",
-      "checked_at": "2026-12-06T13:23:48.338917+00:00",
-      "note": "須反映12月9日天皇盃後，12月10–11日才可完成實際初審。"
+      "status": "needs_remediation",
+      "checked_at": "2026-12-10T00:46:21.985562+00:00",
+      "reviewed_player_ids": [
+        "1624840",
+        "1300080",
+        "1611147",
+        "1646291",
+        "1624315",
+        "1500812",
+        "900097",
+        "1658776",
+        "1626010",
+        "1635585",
+        "1651719",
+        "1200623",
+        "1627553",
+        "1635375",
+        "1600232",
+        "600064",
+        "1626013",
+        "1642028",
+        "1640497",
+        "1630179",
+        "1605304",
+        "1656065",
+        "1631738",
+        "1624314",
+        "1629394",
+        "1650806",
+        "1646038",
+        "1632203",
+        "1656841",
+        "1658778",
+        "1659461",
+        "1602204",
+        "1658865",
+        "1100212",
+        "1624302",
+        "1645998",
+        "1635501",
+        "1604777",
+        "1607204",
+        "1600008",
+        "900072",
+        "1626167",
+        "1300318",
+        "1400075",
+        "1400049",
+        "1500452",
+        "1200059",
+        "1500538",
+        "1650543",
+        "1641608",
+        "1640980",
+        "1629442",
+        "1654126",
+        "1500301",
+        "1648369",
+        "1657457",
+        "1651511",
+        "1627745",
+        "1643521",
+        "1656011",
+        "1648155",
+        "1659287"
+      ],
+      "source_audit_note": "全62具名聯盟個人頁、現行完整名單、舊卡實質分層及現季數據逐項覆核；31櫻花球會來源讀取成功，31町田直接HTTP403以聯盟／JFA／公開web正文補核。前田DOB與其他具名來源差異仍列補修，不能標complete。",
+      "note": "12月9日已反映；12月11日青年賽尚未發生。本次不是賽日最終版。",
+      "club_data_sha256": {
+        "cerezo-osaka": "95a12ebb40add12403cd98f6d2ddcbcb1107568698f205223043e8a299a65fd3",
+        "machida": "a0ec2c5f017e545ed2ae116b10157fc2eeb97c066208d83821bc3a23bef42e5d"
+      },
+      "audit_report": "data/registration-audits/2026-12-10-cerezo-osaka-machida-card-qa.json"
     },
     "matchday": {
       "status": "not_yet_due",
       "note": "等待12月12日官方選拔；不以最新一仗當本場名單。"
     },
-    "stat_cutoff_note": "球員J1數字至12月6日；分鐘／正選採11月30日Football LAB加本會最新一場官方90分鐘口徑；球隊進階數據保留原11月30日17／16場樣本。",
-    "remediation_report": "docs/CEREZO_MACHIDA_EARLY_20261206.md",
+    "stat_cutoff_note": "2026/27 J1截至12月5／6日，12月7日Football LAB更新18／17場；12月9日盃賽另列負荷，12月10日核對。",
+    "remediation_report": "docs/CEREZO_MACHIDA_PRELIMINARY_20261210.md",
     "early_audit": {
       "status": "completed_early_inventory_only",
       "checked_at": "2026-12-06T13:32:45.242Z",
@@ -5584,7 +6266,7 @@
       "identity_reconciled": 62,
       "existing_editorial_gate_pass": 58,
       "new_editorial_review": 4,
-      "note": "This is not the 1–2-day preliminary or game-day gate."
+      "note": "保留12月6日歷史盤點；當前12月10日報告與指紋另列，不把舊實頁記錄冒充今次。"
     }
   },
   "preview": {
@@ -5633,6 +6315,93 @@
     ],
     "sections": [
       {
+        "title": "盃賽後中2日・人腳與死球後點",
+        "paragraphs": [
+          {
+            "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。櫻川所羅門15分鐘由鹽尻哲平入替；鹽尻84分鐘再被換走，兩次原因未有可採正式說明，不能自動稱傷退。",
+            "kind": "fact",
+            "as_of": "2026-12-10",
+            "sources": [
+              {
+                "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+                "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
+              }
+            ]
+          },
+          {
+            "text": "大畑步夢因累積黃牌停賽，12月12日J1第19輪不能上陣；他12月9日盃賽踢足90分鐘，兩項賽事資格分開。",
+            "kind": "fact",
+            "as_of": "2026-12-10",
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/news/article/35563/",
+                "label": "J.League・12月7日正式停賽公告",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-07"
+              },
+              {
+                "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+                "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
+              }
+            ]
+          },
+          {
+            "text": "松尾半場入替後8分鐘入球，當晚名義45分鐘；菊池87分鐘入替昌子，名義3分鐘，不把少分鐘直接等同完全回復體能。",
+            "kind": "fact",
+            "as_of": "2026-12-10",
+            "sources": [
+              {
+                "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+                "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+                "label": "町田官方・12月9日黑田及白崎賽後訪問",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
+              }
+            ]
+          },
+          {
+            "text": "櫻花須在大畑停賽下重組邊路；町田可否利用白崎後點與松尾回歸增加變化？這是基於已發生盃賽的觀察問題，不是確認正選。",
+            "kind": "analysis",
+            "as_of": "2026-12-10",
+            "sources": [
+              {
+                "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+                "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
+              },
+              {
+                "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+                "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+                "label": "町田官方・12月9日黑田及白崎賽後訪問",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
+              },
+              {
+                "url": "https://www.jleague.jp/news/article/35563/",
+                "label": "J.League・12月7日正式停賽公告",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-07"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "title": "形勢・不同賽數與積分壓力",
         "paragraphs": [
           {
@@ -5675,9 +6444,9 @@
             ]
           },
           {
-            "text": "谷的入球提醒櫻花死球後仍須盯緊第二落點；町田兩仗尾段追分不能被說成疲勞證明或勝利定律。比較負荷必須加入12月9日天皇盃實際分鐘及有否加時。",
+            "text": "谷的入球提醒櫻花死球後仍須盯緊第二落點；町田兩仗尾段追分不能被說成疲勞證明或勝利定律。12月9日兩場天皇盃均無加時，最新分鐘已另列負荷表。",
             "kind": "analysis",
-            "as_of": "2026-12-06",
+            "as_of": "2026-12-10",
             "sources": [
               {
                 "url": "https://www.jleague.jp/match/j1/2026/120602/",
@@ -5688,6 +6457,18 @@
                 "url": "https://www.zelvia.co.jp/news/news-369514/",
                 "label": "町田官方・12月5日前瞻回顧12月3日ACL Two逆轉",
                 "accessed_at": "2026-12-06"
+              },
+              {
+                "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+                "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
+              },
+              {
+                "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+                "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
               }
             ]
           }
@@ -5697,19 +6478,27 @@
         "title": "周中盃賽與球員體力負荷",
         "paragraphs": [
           {
-            "text": "12月9日：櫻花作客鹿島19:00 JST（18:00 HKT），町田主場對東京綠茵18:30 JST（17:30 HKT）。12月10–11日以真實正選、換人、加時／12碼及傷情公告更新；目前只列已完成的兩場，不預計誰輪休。",
+            "text": "12月9日櫻花作客鹿島0–2、町田主場3–2東京綠茵；均90分鐘完場。兩隊本場前中2日，最新與前一場各990球員分鐘已逐人對帳；松尾45分鐘、菊池3分鐘、鹽尻後備入替再被換共69分鐘，分鐘數不是確認輪休或傷情。",
             "kind": "fact",
-            "as_of": "2026-12-06",
+            "as_of": "2026-12-10",
             "sources": [
               {
-                "url": "https://www.cerezo.jp/matches/",
-                "label": "櫻花官方・2026/27全季賽程及盃賽",
-                "accessed_at": "2026-12-06"
+                "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+                "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
               },
               {
-                "url": "https://www.zelvia.co.jp/match/game/series/2026-27/",
-                "label": "町田官方・2026/27賽程（公開正文覆核）",
-                "accessed_at": "2026-12-06"
+                "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+                "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+                "label": "町田官方・12月9日黑田及白崎賽後訪問",
+                "accessed_at": "2026-12-10",
+                "published_at": "2026-12-09"
               }
             ]
           }
@@ -5719,43 +6508,53 @@
   },
   "opening_checks": [
     {
-      "text": "觀察櫻花如何出波、兩個邊路向前後誰保護第二點。",
+      "text": "大畑停賽，先看櫻花左路與防中由誰互相補位；正式名單未出前不預設替補人選。",
       "kind": "analysis",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-10",
       "sources": [
         {
-          "url": "https://www.cerezo.jp/matches/result/2026120505/",
-          "label": "櫻花官方・12月5日賽後教練及球員發言",
-          "accessed_at": "2026-12-06"
-        }
-      ]
-    },
-    {
-      "text": "比較町田角球落點及後點接應，不只追隨中鋒。",
-      "kind": "analysis",
-      "as_of": "2026-12-06",
-      "sources": [
-        {
-          "url": "https://www.jleague.jp/match/j1/2026/120602/",
-          "label": "J.League・12月6日町田1–1岡山",
-          "accessed_at": "2026-12-06"
-        }
-      ]
-    },
-    {
-      "text": "確認周中盃賽負荷後再談本場鮮度；未公布選拔前不稱誰獲輪休。",
-      "kind": "analysis",
-      "as_of": "2026-12-06",
-      "sources": [
-        {
-          "url": "https://www.cerezo.jp/matches/",
-          "label": "櫻花官方・2026/27全季賽程及盃賽",
-          "accessed_at": "2026-12-06"
+          "url": "https://www.jleague.jp/news/article/35563/",
+          "label": "J.League・12月7日正式停賽公告",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-07"
         },
         {
-          "url": "https://www.zelvia.co.jp/match/game/series/2026-27/",
-          "label": "町田官方・2026/27賽程（公開正文覆核）",
-          "accessed_at": "2026-12-06"
+          "url": "https://www.cerezo.jp/news/2026-1208-1900/",
+          "label": "櫻花官方・12月8日馬真及登里賽前訪問",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "text": "留意白崎是否再去後點找身高對位，及櫻花後點盯人是否跟足。",
+      "kind": "analysis",
+      "as_of": "2026-12-10",
+      "sources": [
+        {
+          "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+          "label": "町田官方・12月9日黑田及白崎賽後訪問",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "text": "松尾周中45分鐘、菊池3分鐘，若本場入選再看角色；不用少分鐘直接推論完全康復。",
+      "kind": "analysis",
+      "as_of": "2026-12-10",
+      "sources": [
+        {
+          "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+          "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+          "label": "町田官方・12月9日黑田及白崎賽後訪問",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-09"
         }
       ]
     }
@@ -5816,7 +6615,7 @@
   },
   "cup_tournament": {
     "name": "2026/27 日本聯賽盃（Levain Cup）",
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-10",
     "sources": [
       {
         "label": "J.League官方・2026/27聯賽盃完整籤表及52場賽果",
@@ -5879,6 +6678,18 @@
         "url": "https://www.cerezo.jp/matches/",
         "label": "櫻花官方・2026/27全季賽程及盃賽",
         "accessed_at": "2026-12-06"
+      },
+      {
+        "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+        "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+        "accessed_at": "2026-12-10",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+        "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+        "accessed_at": "2026-12-10",
+        "published_at": "2026-12-09"
       }
     ],
     "rules": [
@@ -6957,68 +7768,68 @@
         ]
       }
     },
-    "context_note": "櫻花聯賽盃已出局；町田進四強。兩隊12月9日另踢天皇盃16強，並非本屆聯賽盃；天皇盃結果尚未發生，不預填。"
+    "context_note": "櫻花聯賽盃已出局；町田進四強。12月9日天皇盃另項更新：櫻花作客鹿島0–2、16強出局；町田主場3–2東京綠茵、晉級八強，兩場均90分鐘完場。此結果不改聯賽盃晉級路線。"
   },
   "coverage_gaps": [
-    "12月9日天皇盃後實際分鐘、傷停、加時／12碼及U21額外負荷",
-    "12月12日官方正選、完整後備、六名球證；主球證識別後即核歷史判罰",
-    "四張新登錄身份卡的完整獨立人物材料及TVB指定中文名",
-    "Football LAB進階數據11月30日截點；不同球會17／16場，不能冒充12月6日樣本",
-    "較接近賽日的天氣、最新有效黃牌／停賽及本場教練發言"
+    "前田遼介生日官方個人頁8月13日與登錄／聯盟8月14日矛盾；TVB新顯示名與部分慣用腳未確認",
+    "12月12日正式正選、全後備及球證；主球證識別後另核歷史黃紅牌／12碼",
+    "12月11日櫻花U18附加賽實際名單及分鐘，可能影響青年負荷，不預填",
+    "賽日逐小時／球場天氣及最新專屬賽前訪問；現有全日區域預報不可冒充開球實測，櫻川15分鐘退下原因未正式說明"
   ],
   "section_status": [
     {
       "id": "info",
       "status": "partial",
-      "note": "場地／播出已核；六名球證與近賽日天氣未公布"
+      "note": "播出／場地及全日區域預報已核；球證未公布，歷史另核，開球逐小時天氣另查"
     },
     {
       "id": "availability",
       "status": "partial",
-      "note": "最新上仗發言及登錄已核；12月9日後傷停再核"
+      "note": "大畑聯盟停賽、櫻川15分鐘退下原因不明；松尾菊池回歸有教練發言"
     },
     {
       "id": "rotation",
       "status": "partial",
-      "note": "各前兩場實際正式比賽各對帳990分鐘；周三未踢，不預填"
+      "note": "12月9日盃賽對前一仗聯賽逐人各990分鐘，中2日；12月11日青年另核"
     },
     {
       "id": "comparison",
       "status": "partial",
-      "note": "完整近期／未來及主客成績已列；歷史對賽總數另核"
+      "note": "近期／完整未來賽程已加入盃賽實際賽果；對賽範圍原樣保留"
     },
     {
       "id": "logs",
       "status": "partial",
-      "note": "20隊完整同截點榜及兩會38輪聯賽／已確定盃賽"
+      "note": "完整20隊榜12月10日重新讀取、兩隊38輪及盃賽保留"
     },
     {
       "id": "preview",
       "status": "partial",
-      "note": "有來源事實及標明分析；須按周三實際情況更新"
+      "note": "按中2日、大畑停賽、松尾回歸／後點對位更新；未推定正選"
     },
     {
       "id": "quotes",
       "status": "partial",
-      "note": "已讀最近上仗發言；本場賽前發言未有"
+      "note": "新增12月9日黑田白崎及12月8日馬真；櫻花賽後正文未獲提供"
     },
     {
       "id": "analytics",
       "status": "partial",
-      "note": "兩會獨立來源11月30日17／16場；不混入較新賽果"
+      "note": "正確球會獨立12月7日18／17場全項重建，盃賽不混入"
     },
     {
       "id": "players",
       "status": "partial",
-      "note": "62卡身份可連；58既有研究保留，4新卡人物研究未完成"
+      "note": "62張逐卡基本與現季來源重核，61通過人物門檻；前田生日仍未解"
     }
   ],
   "research_sweep": {
-    "checked_at": "2026-12-06",
-    "stage": "early_preparation_only",
-    "baseline_commit": "526fdb37738cff834bf55ad8ee0b19d33e965db2",
-    "queue_note": "不領取其他球員批次；新卡具名補修交接，原已完成58份人物研究保留。",
-    "next_required": "12月10–11日反映12月9日盃賽後才能完成實際初審；比賽日再核官方選拔及實頁。"
+    "checked_at": "2026-12-10",
+    "stage": "preliminary_review_required",
+    "baseline_commit": "88dc045a333892c6a32a3577e1e00aefe26c4d97",
+    "queue_note": "按兩個既有具名補修依次執行，舊58份研究保留；前田DOB矛盾不冒升verified。",
+    "next_required": "12月11日青年賽後重核；賽日正式選拔及全部卡實頁再核。",
+    "shared_machida_note": "本輪町田永久卡及12月9日比賽源檔可供12月16日重用；沒有改動其他比賽檔案。"
   },
   "head_to_head": [
     {

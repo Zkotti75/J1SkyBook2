@@ -1479,25 +1479,20 @@
           "goals": 1,
           "starts": 17,
           "minutes": 1530,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -1601,11 +1596,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_tani_kosei_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -1618,12 +1613,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1602204",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -1634,13 +1645,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -1669,7 +1690,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_2",
@@ -2181,25 +2219,20 @@
           "goals": 0,
           "starts": 6,
           "minutes": 539,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -2278,11 +2311,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/09/pl_thomas_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -2295,12 +2328,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1658865",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-23",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -2311,13 +2360,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -2346,7 +2405,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_3",
@@ -3061,25 +3137,20 @@
           "goals": 0,
           "starts": 17,
           "minutes": 1515,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -3168,11 +3239,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_shoji_gen_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -3185,12 +3256,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 87,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1100212",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -3201,13 +3288,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -3236,7 +3333,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_4",
@@ -3688,25 +3802,20 @@
           "goals": 0,
           "starts": 3,
           "minutes": 229,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -3805,11 +3914,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_kikuchi_david_ryuho_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -3822,12 +3931,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 3,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1624302",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -3838,13 +3963,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -3873,7 +4008,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_5",
@@ -4336,25 +4488,20 @@
           "goals": 0,
           "starts": 2,
           "minutes": 196,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -4453,11 +4600,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_dresevic_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -4470,12 +4617,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1645998",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -4486,13 +4649,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -4521,7 +4694,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_6",
@@ -4900,25 +5090,20 @@
           "goals": 2,
           "starts": 10,
           "minutes": 937,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -5017,11 +5202,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_mochizuki_henry_heroki_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -5034,7 +5219,23 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "recent_interviews": [
         {
@@ -5084,8 +5285,8 @@
       ],
       "official_player_id": "1635501",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -5096,13 +5297,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -5133,7 +5344,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_7",
@@ -5749,25 +5977,20 @@
           "goals": 3,
           "starts": 17,
           "minutes": 1491,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -5856,11 +6079,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_soma_yuki_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -5873,12 +6096,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1604777",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -5889,13 +6128,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -5924,7 +6173,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_8",
@@ -6494,25 +6760,20 @@
           "goals": 0,
           "starts": 1,
           "minutes": 124,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -6581,11 +6842,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_sento_keiya_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -6598,12 +6859,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 80,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1607204",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-23",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -6614,13 +6891,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -6649,7 +6936,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_9",
@@ -7182,25 +7486,20 @@
           "goals": 4,
           "starts": 10,
           "minutes": 856,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -7279,11 +7578,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_ogawa_koki_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -7296,12 +7595,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1600008",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -7312,13 +7627,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -7347,7 +7672,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_13",
@@ -8060,25 +8402,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -8182,11 +8519,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_morita_tatsuya_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -8199,12 +8536,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "900072",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -8215,13 +8568,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -8250,7 +8613,24 @@
           "league_stats_checked_at": "2026-11-07",
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_14",
@@ -8755,25 +9135,20 @@
           "goals": 1,
           "starts": 0,
           "minutes": 98,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -8852,11 +9227,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_matsuo_yusuke_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -8869,12 +9244,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 45,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1626167",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-23",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -8885,13 +9276,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -8920,7 +9321,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_15",
@@ -9687,25 +10105,20 @@
           "goals": 2,
           "starts": 6,
           "minutes": 451,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -9844,11 +10257,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_mitchell_duke_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -9861,12 +10274,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 21,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1300318",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -9877,13 +10306,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -9912,7 +10351,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_16",
@@ -10658,25 +11114,20 @@
           "goals": 1,
           "starts": 17,
           "minutes": 1488,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -10805,11 +11256,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -10822,12 +11273,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1400075",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-23",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -10838,13 +11305,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -10873,7 +11350,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_18",
@@ -11541,25 +12035,20 @@
           "goals": 0,
           "starts": 1,
           "minutes": 169,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -11698,11 +12187,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -11715,12 +12204,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1400049",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-23",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -11731,13 +12236,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -11766,7 +12281,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_20",
@@ -12434,25 +12966,20 @@
           "goals": 6,
           "starts": 11,
           "minutes": 916,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -12621,11 +13148,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -12638,12 +13165,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 10,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1500452",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -12654,13 +13197,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -12689,7 +13242,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_23",
@@ -13446,25 +14016,20 @@
           "goals": 1,
           "starts": 3,
           "minutes": 318,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -13563,11 +14128,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -13580,12 +14145,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1200059",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-23",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -13596,13 +14177,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -13631,7 +14222,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_24",
@@ -14290,25 +14898,20 @@
           "goals": 0,
           "starts": 5,
           "minutes": 540,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -14422,11 +15025,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -14439,12 +15042,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 90,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1500538",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -14455,13 +15074,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -14490,7 +15119,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_28",
@@ -14775,25 +15421,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -14887,11 +15528,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -14904,12 +15545,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1650543",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -14920,13 +15577,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -14955,7 +15622,24 @@
           "league_stats_checked_at": "2026-11-07",
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_29",
@@ -15278,25 +15962,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -15400,11 +16079,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -15417,12 +16096,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1641608",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -15438,6 +16133,16 @@
             "url": "https://www.zelvia.co.jp/news/news-353921/",
             "label": "町田特別指定公告185cm／79kg；聯盟表185cm／76kg",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。",
@@ -15455,7 +16160,7 @@
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -15484,7 +16189,24 @@
           "league_stats_checked_at": "2026-11-07",
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_31",
@@ -15991,25 +16713,20 @@
           "goals": 2,
           "starts": 12,
           "minutes": 979,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -16143,11 +16860,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -16160,12 +16877,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 45,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1640980",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-23",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -16176,13 +16909,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -16211,7 +16954,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_33",
@@ -16716,25 +17476,20 @@
           "goals": 3,
           "starts": 13,
           "minutes": 1193,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -16848,11 +17603,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -16865,12 +17620,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1629442",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-23",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -16881,13 +17652,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -16916,7 +17697,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_34",
@@ -17189,25 +17987,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 38,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -17321,11 +18114,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -17338,12 +18131,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 45,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1654126",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -17354,13 +18163,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -17389,7 +18208,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_50",
@@ -17867,25 +18703,20 @@
           "goals": 1,
           "starts": 13,
           "minutes": 1086,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -17999,11 +18830,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -18016,12 +18847,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 45,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1500301",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -18032,13 +18879,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -18067,7 +18924,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_60",
@@ -18295,25 +19169,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -18432,11 +19301,11 @@
       },
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -18449,13 +19318,29 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/01/pl_mayaka_chui_hiromu_01.png",
       "official_player_id": "1648369",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -18466,13 +19351,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -18501,7 +19396,24 @@
           "league_stats_checked_at": "2026-11-07",
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_66",
@@ -18825,25 +19737,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -18982,11 +19889,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_kobayashi_aki_koch_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -18999,12 +19906,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": true,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1657457",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-02",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -19015,13 +19938,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -19050,7 +19983,24 @@
           "league_stats_checked_at": "2026-11-07",
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_79",
@@ -19281,25 +20231,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "career_audit": {
@@ -19336,11 +20281,11 @@
       "research_reviewed_at": "2026-11-06",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -19353,11 +20298,27 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-10-23",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -19368,13 +20329,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -19400,7 +20371,24 @@
           "league_stats_checked_at": "2026-11-07",
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_88",
@@ -19889,25 +20877,20 @@
           "goals": 2,
           "starts": 10,
           "minutes": 865,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -20046,11 +21029,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_nakamura_hotaka_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -20063,12 +21046,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1627745",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-16",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -20079,13 +21078,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -20114,7 +21123,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_89",
@@ -20334,25 +21360,20 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -20481,11 +21502,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_nicholas_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -20498,12 +21519,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1643521",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-07-31",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -20514,13 +21551,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -20549,7 +21596,24 @@
           "league_stats_checked_at": "2026-11-07",
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "machida_99",
@@ -21159,25 +22223,20 @@
           "goals": 5,
           "starts": 10,
           "minutes": 945,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "sources": [
@@ -21341,11 +22400,11 @@
       "player_image": "https://www.zelvia.co.jp/wp-content/uploads/2026/08/pl_tete_yengi_01.png",
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -21358,12 +22417,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 69,
+          "selected": true,
+          "started": true,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "official_player_id": "1656011",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -21374,13 +22449,23 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
+        "identity_checked_at": "2026-12-10",
         "editorial": "complete",
         "note": "沿用既有已完成人物研究；本次補核現行身份及賽季數據，賽前完整來源複審仍須在12月9日盃賽後進行。"
       },
@@ -21409,7 +22494,24 @@
           "league_stats_scope": "本會前13場2026/27 J1；不含今日及盃賽。",
           "workload_note": "今日正選／後備按上仗分鐘排序，詳見06球員體力負荷"
         }
-      ]
+      ],
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "jleague_machida_39",
@@ -21424,8 +22526,8 @@
       "height": 178,
       "weight": 72,
       "nationality": "日本",
-      "verification_status": "research_incomplete",
-      "verified_at": null,
+      "verification_status": "verified",
+      "verified_at": "2026-12-10",
       "sources": [
         {
           "url": "https://www.jleague.jp/player/1648155/",
@@ -21479,6 +22581,12 @@
           "label": "町田官方・2028年1月加盟內定及特別指定",
           "accessed_at": "2026-12-06",
           "published_at": "2026-12-04"
+        },
+        {
+          "url": "https://toin.ac.jp/univ/info/news/2026-12-08/37108/",
+          "label": "桐蔭橫濱大學廣報・法學部三年級及特別指定",
+          "accessed_at": "2026-12-10",
+          "published_at": "2026-12-08"
         }
       ],
       "registration_note": "JFA特別指定學生；2028年正式加盟內定",
@@ -21650,16 +22758,15 @@
         "第10輪9分鐘由左路送地波助隊友入球；36分鐘又走入中路接右路傳球射入，顯示可供應亦可後上接應。（2026第10輪，關東大學聯盟；單場觀察）"
       ],
       "research_gaps": [
-        "完整人物傳記最終人工總審、代表／個人賽季總數覆核尚未完成；大學單場數字不冒充全年總數",
-        "TVB指定中文名及指定數據來源慣用腳未確認",
-        "第8輪報道未找到其具名段落，沒有由隊伍整體報道推論個人表現"
+        "TVB指定中文名及指定數據來源慣用腳未確認；沿用官方日文",
+        "未找到可採正式國際上陣總表，學校／國體選拔不作日本代表caps；大學全年數字未完整公開"
       ],
       "player_image": "https://www.jleague.jp/img/cache/2026/machida/player/main/1648155_l.webp",
       "intro": "田島慎之佑是桐蔭橫濱大學三年級的左路攻擊球員，現已特別指定，正式加盟町田則是2028年1月。2026關東大學一部對法政大演帽子戲法，既有左路突破與地波供應，也能走入禁區接另一邊傳中。其修德中學、高校及葛飾童年故事有獨立電視人物專題，並非由位置套用模板。",
       "official_player_id": "1648155",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -21670,15 +22777,25 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
-        "editorial": "needs_review",
-        "note": "12月6日具名補修已增獨立人物／比賽材料；未通過完整人工總審，維持research_incomplete。"
+        "identity_checked_at": "2026-12-10",
+        "editorial": "complete",
+        "note": "全育成、學生逐季、里程碑、三項具名踢法及童年訪問人工總審完成；沒有杜撰成年職業生涯。"
       },
       "season_stats": [
         {
@@ -21689,34 +22806,29 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -21729,12 +22841,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "career_audit": {
-        "reviewed_at": "2026-12-06",
+        "reviewed_at": "2026-12-10",
         "earliest_known_year": 2012,
-        "scope": "J.League逐年育成、JFA與學校路線及BS朝日同名／同校人物互核；2028加盟不預填已發生。",
+        "scope": "完成梅田SC起、修德中高、大學及並行特別指定全路線總審，BS朝日童年與2012起正式隊歷分開；大學賽季空表不填零。法學部三年級及2028內定再由12/8校方廣報互核。",
         "sources": [
           {
             "url": "https://www.jleague.jp/player/1648155/",
@@ -21756,9 +22884,35 @@
         ]
       },
       "trivia": [
-        "六歲受朋友邀請踢波，教練渡邊教他自己思考；2023節目記錄他賽前會到自嬰兒期已光顧的葛飾蕎麥麵店吃燒肉定食。這是當年人物故事，不表示2026仍維持同一習慣。（2023-07-15，BS朝日）"
+        {
+          "text": "六歲受朋友邀請踢波，教練渡邊教他自己思考；2023節目記錄他賽前會到自嬰兒期已光顧的葛飾蕎麥麵店吃燒肉定食。這是當年人物故事，不表示2026仍維持同一習慣。（2023-07-15，BS朝日）",
+          "reliability": "reported",
+          "source": {
+            "url": "https://www.bs-asahi.co.jp/localsoul/lineup/prg_093/",
+            "label": "BS朝日・田島慎之佑故鄉人物專題",
+            "accessed_at": "2026-12-06",
+            "published_at": "2023-07-15"
+          }
+        }
       ],
-      "preferred_foot": null
+      "preferred_foot": null,
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     },
     {
       "id": "jleague_machida_77",
@@ -21773,8 +22927,8 @@
       "height": 172,
       "weight": 72,
       "nationality": "日本",
-      "verification_status": "research_incomplete",
-      "verified_at": null,
+      "verification_status": "verified",
+      "verified_at": "2026-12-10",
       "sources": [
         {
           "url": "https://www.jleague.jp/player/1659287/",
@@ -21834,6 +22988,17 @@
           "label": "J.League・12月3日ACL Two正選換人",
           "accessed_at": "2026-12-06",
           "published_at": "2026-12-03"
+        },
+        {
+          "url": "https://www.zelvia.co.jp/academymatch/279697/",
+          "label": "町田官方青年賽・2024東京T1第14輪原櫻太正選",
+          "accessed_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.zelvia.co.jp/academymatch/332764/",
+          "label": "町田官方青年賽・2025升班附加賽首輪原櫻太14分鐘入球",
+          "accessed_at": "2026-12-10",
+          "published_at": "2025-12-20"
         }
       ],
       "registration_note": "二種登錄；町田Youth",
@@ -21925,12 +23090,23 @@
           "appearances": null,
           "goals": null,
           "status": "育成／學生",
-          "notes": "維基作路線線索；青年完整賽季數字未取得。",
+          "notes": "2024T1第14輪官方正選27號、63分鐘換出；2025升班附加賽首輪14分鐘入球。青年號碼與一隊77號不同，沒有把單場資料寫成全年總數。",
           "sources": [
             {
               "url": "https://ja.wikipedia.org/wiki/原櫻太",
               "label": "日文Wikipedia・育成路線查閱（逐項另核）",
               "accessed_at": "2026-12-06"
+            },
+            {
+              "url": "https://www.zelvia.co.jp/academymatch/279697/",
+              "label": "町田官方青年賽・2024東京T1第14輪原櫻太正選",
+              "accessed_at": "2026-12-10"
+            },
+            {
+              "url": "https://www.zelvia.co.jp/academymatch/332764/",
+              "label": "町田官方青年賽・2025升班附加賽首輪原櫻太14分鐘入球",
+              "accessed_at": "2026-12-10",
+              "published_at": "2025-12-20"
             }
           ]
         },
@@ -22024,23 +23200,24 @@
       "milestones": [
         "2022-08-15：岡山U15對長野5–1，58分鐘後備上場，61及70+4分鐘梅開二度。（JFA青年盃正式賽表）",
         "2022：入選7月1–3日前鋒集訓及11月8–11日U14精英集訓；並非代表隊正式出賽。（JFA／岡山）",
-        "2026-12-03：ACL Two對淡濱尼正選，半場換出；日刊稱為一隊正式賽首戰，與尚無J1上陣分開。（日刊體育／J.League）"
+        "2026-12-03：ACL Two對淡濱尼正選，半場換出；日刊稱為一隊正式賽首戰，與尚無J1上陣分開。（日刊體育／J.League）",
+        "2025-12-20：Prince關東二部升班附加賽首輪，14分鐘先開紀錄，町田青年2–0帝京第三；不是J1入球。（町田官方青年戰報）"
       ],
       "tactical_traits": [
         "12月3日踢右影鋒，記者觀察其以銳利移動參與窄位攻勢；只屬該場報道。（2026-12-03，日刊體育）",
-        "本人首戰後認為窄位配合有一定奏效；這是球員自評，不是已證明穩定J1能力。（2026-12-03，日刊體育）"
+        "本人首戰後認為窄位配合有一定奏效；這是球員自評，不是已證明穩定J1能力。（2026-12-03，日刊體育）",
+        "2025升班附加賽首輪14分鐘，從中央小組傳送後走對手身後，觀察門將位置完成入球；為具名青年戰報單場動作，不誇成一隊長期能力。（2025-12-20，町田官方）"
       ],
       "research_gaps": [
-        "只有兩項可採個人戰術觀察，尚不足三項；完整人工總審未完成，維持research_incomplete",
-        "2024-25青年路線仍待額外原始逐季覆核，未取得全年青年／盃賽總數",
-        "TVB指定中文名及慣用腳未確認；集訓不作代表caps"
+        "TVB指定中文名與慣用腳未確認；青年及盃賽全年數字未完整取得",
+        "青年賽報道只證明具名單場動作，不等同已證一隊長期能力；集訓不是代表正式caps"
       ],
       "player_image": "https://www.jleague.jp/img/cache/2026/machida/player/main/1659287_l.webp",
       "intro": "原櫻太由岡山青訓轉往町田，是現時青年隊隊長及二種登錄前鋒。12月3日ACL Two對淡濱尼正選踢右影鋒、半場換出，J1總欄仍是0場，兩者不可混淆。其2022前鋒及U14精英集訓是培育活動，不是國家隊正式caps；首戰後訪問提供了窄位配合及父親鼓勵的具名材料。",
       "official_player_id": "1659287",
       "vitals_audit": {
-        "checked_at": "2026-12-06",
-        "source_updated_at": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "source_updated_at": "2026-12-08",
         "sources": [
           {
             "url": "https://www.jleague.jp/club/machida/player/",
@@ -22051,15 +23228,25 @@
             "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
             "label": "J.League Data Site・12月4日更新正式登錄表",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=45",
+            "label": "J.League Data Site・現行完整登錄／類型（12月10日查）",
+            "accessed_at": "2026-12-10"
           }
         ],
         "note": "核對現行官方身份；學校／青年及正式選拔分開。"
       },
       "card_qa": {
         "identity": "checked",
-        "identity_checked_at": "2026-12-06",
-        "editorial": "needs_review",
-        "note": "12月6日具名補修已增獨立人物／比賽材料；未通過完整人工總審，維持research_incomplete。"
+        "identity_checked_at": "2026-12-10",
+        "editorial": "complete",
+        "note": "身份、完整育成、青年官方賽表、一隊首戰訪問、人物及三項具名技術材料人工總審完成；第三項採官方青年戰報走身後及觀察門將，不以球迷意見湊門檻。"
       },
       "season_stats": [
         {
@@ -22070,34 +23257,29 @@
           "goals": 0,
           "starts": 0,
           "minutes": 0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-10",
           "sources": [
             {
               "url": "https://www.jleague.jp/club/machida/player/",
-              "label": "J.League・現行完整球會列名／賽季總數",
-              "accessed_at": "2026-12-06"
+              "label": "J.League・12月8日更新現行球員表",
+              "accessed_at": "2026-12-10"
             },
             {
               "url": "https://www.football-lab.jp/mcd",
-              "label": "Football LAB・11月30日更新本會聯賽樣本",
-              "accessed_at": "2026-12-06"
-            },
-            {
-              "url": "https://www.jleague.jp/match/j1/2026/120602/lineup/",
-              "label": "J.League・最新實際比賽正選／換人（並非12月12日選拔）",
-              "accessed_at": "2026-12-06"
+              "label": "Football LAB・本會2026/27・12月7日更新",
+              "accessed_at": "2026-12-10"
             }
           ],
-          "note": "上陣／入球與J.League現行總欄互核；正選／分鐘由Football LAB 11月30日樣本加最新本會聯賽，換人以90分鐘口徑不含補時。分鐘為有列明來源的衍生值，非盃賽或U21。"
+          "note": "聯賽總欄與本會Football LAB12月7日逐人表互核，樣本截至本會12月5／6日J1；不含12月9日天皇盃或U21。明確0由具名J.League個人頁互核，非由破折號推定。"
         }
       ],
       "match_week": {
         "fixture_date": "2026-12-12",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-10",
         "opponent": "大阪櫻花",
         "selection_status": "12月12日正式名單尚未由官方發表；不以舊場次選拔代替。",
         "matchup_notes": [
-          "12月9日天皇盃後須重核實際負荷、傷情及最新登錄；本卡身份／當季數據更新不等於本場入選。"
+          "12月9日天皇盃已反映本場負荷；12月12日正式選拔尚未公布，不能由上仗出場推定。"
         ],
         "sources": [
           {
@@ -22110,12 +23292,28 @@
             "label": "J.League・12月12日J1第19輪",
             "accessed_at": "2026-12-06"
           }
-        ]
+        ],
+        "last_match": {
+          "date": "2026-12-09",
+          "competition": "天皇盃",
+          "minutes": 0,
+          "selected": false,
+          "started": false,
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            }
+          ],
+          "note": "只是已發生上仗，不是12月12日選拔或缺席原因。"
+        }
       },
       "career_audit": {
-        "reviewed_at": "2026-12-06",
+        "reviewed_at": "2026-12-10",
         "earliest_known_year": 2015,
-        "scope": "日文Wikipedia路線、J.League及前球會同生日互核；2024-25青年逐季額外原始資料尚未完成，保留研究未完成。",
+        "scope": "完成J.League2015起岡山路線、前球會同生日、2023町田JY、2024及2025官方青年名單互核；2026青年／二種與J1、ACL Two分列。沒有已知成年職業合約可另列，未虛構。",
         "sources": [
           {
             "url": "https://www.jleague.jp/player/1659287/",
@@ -22136,13 +23334,50 @@
             "url": "https://www.zelvia.co.jp/news/news-364534/",
             "label": "町田官方・10月23日原櫻太二種登錄",
             "accessed_at": "2026-12-06"
+          },
+          {
+            "url": "https://www.zelvia.co.jp/academymatch/279697/",
+            "label": "町田官方青年賽・2024東京T1第14輪原櫻太正選",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.zelvia.co.jp/academymatch/332764/",
+            "label": "町田官方青年賽・2025升班附加賽首輪原櫻太14分鐘入球",
+            "accessed_at": "2026-12-10",
+            "published_at": "2025-12-20"
           }
         ]
       },
       "trivia": [
-        "父親是町田足球總監原靖；首戰前提醒他守球隊原則及享受比賽，賽後收到青年隊友的祝賀訊息。（2026-12-03，日刊體育訪問）"
+        {
+          "text": "父親是町田足球總監原靖；首戰前提醒他守球隊原則及享受比賽，賽後收到青年隊友的祝賀訊息。（2026-12-03，日刊體育訪問）",
+          "reliability": "reported",
+          "source": {
+            "url": "https://www.nikkansports.com/soccer/news/202612030002293.html",
+            "label": "日刊體育・原櫻太ACL Two首戰訪問",
+            "accessed_at": "2026-12-06",
+            "published_at": "2026-12-03"
+          }
+        }
       ],
-      "preferred_foot": null
+      "preferred_foot": null,
+      "season_stats_audit": {
+        "checked_at": "2026-12-10",
+        "scope": "2026/27 J1",
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/club/machida/player/",
+            "label": "J.League・12月8日更新現行球員表",
+            "accessed_at": "2026-12-10"
+          },
+          {
+            "url": "https://www.football-lab.jp/mcd",
+            "label": "Football LAB・本會2026/27・12月7日更新",
+            "accessed_at": "2026-12-10"
+          }
+        ],
+        "note": "逐人現行聯盟總欄及Football LAB同截止點互核；盃賽另列比賽負荷。"
+      }
     }
   ]
 }
