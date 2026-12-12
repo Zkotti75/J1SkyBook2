@@ -3,21 +3,21 @@
   "home": "cerezo-osaka",
   "away": "machida",
   "date": "2026-12-12",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-12",
   "competition": "j1",
   "interview_layout": "team_columns",
   "presentation": {
     "omit_empty_research": true
   },
-  "coverage_note": "12月10日盃賽後初審：兩隊完整登錄各31人、62張卡；12月9日兩場各對帳990分鐘，櫻花0–2鹿島、町田3–2東京綠茵，均無加時。61卡通過人物結構門檻，前田生日來源矛盾仍未完成。球證及12月12日選拔尚無官方公布；不是賽日最終版。",
+  "coverage_note": "12月12日賽前官方選拔：櫻花11＋6、町田11＋9，共37人，37張卡身份及人物門檻均通過；完整登錄仍31＋31。六名球證、官方3-4-2-1及青年盃賽負荷已核。全名單初審仍因未入選的前田生日矛盾保留補修；不是宣稱62卡全數完成。",
   "match_info": {
     "kickoff_hkt": "13:00",
     "kickoff_jst": "14:00",
     "broadcast_hkt": "12:55",
-    "stadium": "YANMAR HANASAKA STADIUM（原Yodoko Sakura Stadium／長居球技場）",
+    "stadium": "YANMAR HANASAKA STADIUM",
     "competition_zh": "2026/27 J1第19輪",
-    "lineups_as_of": "2026-12-10",
-    "selection_note": "12月12日正式正選及全後備未公布；12月9日實際名單只用於近期負荷。",
+    "lineups_as_of": "2026-12-12 官方正選／完整後備已公布",
+    "selection_note": "已核櫻花11＋6、町田11＋9，共37名正式選拔，均連到永久卡。正式名單不等於已上陣。",
     "sources": [
       {
         "url": "https://www.cerezo.jp/matches/result/2026121202/",
@@ -33,6 +33,16 @@
         "url": "https://www.cerezo.jp/news/2026-0306-1100/",
         "label": "櫻花官方・3月6日冠名公告",
         "accessed_at": "2026-12-06"
+      },
+      {
+        "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+        "label": "J.League・12月12日正式正選／全後備／六名球證",
+        "accessed_at": "2026-12-12"
+      },
+      {
+        "url": "https://www.zelvia.co.jp/match/game/353006/",
+        "label": "町田官方・12月12日雙方正式名單及球證",
+        "accessed_at": "2026-12-12"
       }
     ],
     "commentary": {
@@ -63,40 +73,140 @@
       "show_broadcast_details": true
     },
     "officials": {
-      "status": "unannounced",
-      "roles": [],
+      "status": "confirmed",
+      "checked_at": "2026-12-12T03:38:53.195047+00:00",
+      "checked_at_display": "12月12日賽前（香港11:30後）",
+      "note": "六個職務均由聯盟正式Lineup確認，前四職另有町田官方名單交叉核對。歷史判罰另列，並非本場即時統計。",
       "sources": [
         {
-          "url": "https://www.jleague.jp/match/j1/2026/121202/",
-          "label": "J.League・12月12日正式賽程／未公布選拔",
-          "accessed_at": "2026-12-10"
+          "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+          "label": "J.League・12月12日正式正選／全後備／六名球證",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.zelvia.co.jp/match/game/353006/",
+          "label": "町田官方・12月12日雙方正式名單及球證",
+          "accessed_at": "2026-12-12"
         }
       ],
-      "note": "12月10日讀取聯盟summary及lineup，尚無可採球證委任；識別後即另核黃紅牌／12碼、樣本及截點，不等開波。"
+      "roles": [
+        {
+          "id": "referee",
+          "name_ja": "小屋 幸栄",
+          "status": "confirmed"
+        },
+        {
+          "id": "assistant_1",
+          "name_ja": "塩津 祐介",
+          "status": "confirmed"
+        },
+        {
+          "id": "assistant_2",
+          "name_ja": "中澤 涼",
+          "status": "confirmed"
+        },
+        {
+          "id": "fourth_official",
+          "name_ja": "井上 知大",
+          "status": "confirmed"
+        },
+        {
+          "id": "var",
+          "name_ja": "中村 太",
+          "status": "confirmed"
+        },
+        {
+          "id": "avar",
+          "name_ja": "大川 直也",
+          "status": "confirmed"
+        }
+      ]
     },
     "referee_tendencies": [
       {
-        "text": "本場主球證尚無可採官方委任，不能沿用12月9日盃賽球證；身份確立後才套用其具名賽季黃紅牌／12碼樣本。",
+        "text": "小屋幸栄：2026/27常規J1賽前11場，按逐場官方記錄26次球員黃牌（每場2.36）、1次直接紅牌、0次兩黃一紅。另排除2次領隊／教練黃牌。只描述歷史樣本，不預測今日吹罰。",
         "kind": "fact",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-12",
         "sources": [
           {
-            "url": "https://www.jleague.jp/match/j1/2026/121202/",
-            "label": "J.League・12月12日正式賽程／未公布選拔",
-            "accessed_at": "2026-12-10"
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34682",
+            "label": "J.League・小屋主審逐場正式判罰 2026-11-29",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34653",
+            "label": "J.League・小屋主審逐場正式判罰 2026-11-08",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34632",
+            "label": "J.League・小屋主審逐場正式判罰 2026-10-25",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34619",
+            "label": "J.League・小屋主審逐場正式判罰 2026-10-21",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34609",
+            "label": "J.League・小屋主審逐場正式判罰 2026-10-17",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34593",
+            "label": "J.League・小屋主審逐場正式判罰 2026-09-19",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34575",
+            "label": "J.League・小屋主審逐場正式判罰 2026-09-06",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34555",
+            "label": "J.League・小屋主審逐場正式判罰 2026-08-29",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34533",
+            "label": "J.League・小屋主審逐場正式判罰 2026-08-15",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/103107/",
+            "label": "J.League・小屋主審逐場正式判罰 2026-10-31",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/112503/",
+            "label": "J.League・小屋主審逐場正式判罰 2026-11-25",
+            "accessed_at": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "text": "判給12碼：FOR TWELVE轉引Transfermarkt的9場常規J1樣本為0（截至12月10日）；欠10月31日水戶–廣島及11月25日FC東京–廣島，不是全部11場的0，也不包括互射12碼。",
+        "kind": "reported",
+        "as_of": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://fortwelve.jp/shushin/koei-koya/",
+            "label": "FOR TWELVE・12月10日9場常規J1樣本，12碼轉引Transfermarkt",
+            "accessed_at": "2026-12-12"
           }
         ]
       }
     ],
     "weather": {
-      "text": "大阪市東住吉區週間預報（12月10日07:00 JST發布）：12月12日多雲間晴，最高16°C、最低10°C，降雨機率10%。這是全日區域預報，不是14:00球場實測或逐小時溫度；賽日再核。",
+      "text": "東住吉區12月12日12:00 JST發布逐3小時預報：12時及15時均晴、16°C、降雨0mm；15時濕度54%、西南偏西風3m/s。14:00開球介於兩個預報時段，不能直接稱14時球場實測。",
       "kind": "reported",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-12",
       "sources": [
         {
           "url": "https://weather.yahoo.co.jp/weather/jp/27/6200/27121.html",
-          "label": "Yahoo天氣／Weather Map・東住吉區12月10日07:00週間預報",
-          "accessed_at": "2026-12-10"
+          "label": "Yahoo天氣／Weather Map・東住吉區當日逐3小時預報",
+          "accessed_at": "2026-12-12"
         }
       ]
     },
@@ -148,36 +258,36 @@
       }
     ],
     "extended_opening_broadcast": {
-      "status": "draft_post_cup_pending_matchday",
-      "as_of": "2026-12-10",
+      "status": "confirmed_selection_script",
+      "as_of": "2026-12-12",
       "estimated_duration_minutes": 5,
-      "note": "約五分鐘粵語連續講稿；粗體題目不讀出，12月10日已按周中盃賽改稿，賽日須按正式名單再調整。",
+      "note": "賽日正式37人名單版；連續粵語約五分鐘、12個粗體掃讀題目不讀出。",
       "topic_titles": [
         "開場・同一球場新冠名",
         "形勢・兩隊不同目標",
         "周中盃賽・一喜一憂",
-        "大畑停賽・左邊重組",
-        "櫻花中場・接波與保護",
-        "町田回歸・松尾與菊池",
+        "正式人腳・櫻花三四二一",
+        "前場搶波・地面突破",
+        "町田前線・松尾正選",
         "連戰之下・距離與節奏",
         "白崎後點・盯人與落點",
         "谷晃生・右腳救一分",
         "數字對照・不同球會樣本",
-        "年輕球員・學院與一隊",
+        "青年加時・後備人數",
         "頭十五分鐘・一起看比賽"
       ],
       "paragraphs": [
         "各位觀眾，歡迎收睇日職。今日喺大阪，櫻花主場迎戰町田澤維亞。我係史葛，同我一齊評述嘅係高志超。球場而家叫YANMAR HANASAKA STADIUM，大家以前熟悉嘅Yodoko Sakura Stadium、長居球技場，就係同一個地方，今季只係更換冠名，唔係搬咗去新場。場外有聖誕活動，場內兩隊爭嘅，就係返入冬歇前非常重要嘅三分。",
         "先睇形勢。櫻花十八場十九分，排第十六；町田十七場三十四分，排第三，落後榜首FC東京七分，不過少踢一場。兩隊爭取積分嘅理由唔同：櫻花想離開後段位置，町田想繼續追前面。町田十二月十六號仲要補賽作客鹿島，再去大阪飛腳，所以今日並唔係佢哋今年最後一場聯賽。由呢度開始嘅作客行程，仲有幾關要過。",
         "兩隊今個星期三都踢咗天皇盃，但係結果一喜一憂。櫻花作客鹿島，十八分鐘同四十九分鐘各失一球，零比二出局；町田喺自己主場，先失一球，再連入三球，最終三比二淘汰東京綠茵。兩場都係九十分鐘內分勝負，冇踢加時，亦冇互射十二碼。今日係中兩日再戰，點樣調配人手，同邊個可以保持比賽節奏，值得一開波就睇清楚。",
-        "櫻花最肯定嘅一個變化，就係六十六號大畑步夢今場累積黃牌停賽。佢星期三喺天皇盃踢足九十分鐘，唔代表今場聯賽可以踢，兩項賽事係分開計。少咗佢，左邊向前嘅跑動由邊個接手？閘位一推上去，後面由邊個保護？町田會唔會針對呢一邊落腳？呢幾條問題，比起單睇紙面陣式更加實際。",
-        "中場亦係櫻花一個重點。馬真喺周中之前講過，防中位置人手不足，香川、岡澤同艾雲上場對水戶都缺席，所以要諗辦法將唔同位置嘅球員放入中場。上門同登里都做過呢個工作。睇波時可以留意，接第一腳波嗰個身邊有幾多壓力，另外兩個人係咪一齊搵到傳球角度；如果中間被封，會唔會適時用長波越過第一輪逼搶。",
-        "町田周中就有一個幾鼓舞嘅消息：松尾佑介半場入替，八分鐘之後就入波。菊池大衛流帆亦喺八十七分鐘入場。黑田話，兩個都係由傷患回歸，依家逐步試用。松尾當晚踢咗四十五分鐘，菊池就係名義三分鐘，呢啲數字話畀我哋知佢哋用咗幾多，但唔代表已經百分百回復。若果今場有機會，睇佢哋點樣帶動節奏，會比直接講一句完全康復準確。",
+        "今場正式人腳已經出咗。櫻花六十六號大畑步夢累積黃牌停賽，三個中堅係井上、畠中同迪安・古爾斯；靴蘭迪斯同奧田分居兩邊，上門同田中喺中場，盧卡斯同阪田支援最前面嘅小見洋太。官方列三四二一，但比起紙面排列，更值得睇嘅係左右兩邊點樣同時兼顧上前同回防，唔好畀町田輕易喺邊線起波。",
+        "馬真噚日講得好清楚，唔想再好似對鹿島咁退守，希望由前場搶返個波。佢承認而家缺少傳統九號支點，但已經練咗冇大中鋒嘅進攻。小見頂前，盧卡斯同阪田可以帶波，睇吓佢哋可唔可以用地面配合，拉開町田三個中堅之間嘅距離。畠中喺後面嘅傳送亦好重要：第一腳避得過逼搶，前面先有空間起動。",
+        "町田前線就係九十九號泰迪・恩基，身後十四號松尾佑介同二十號西村拓真；相馬同望月喺兩邊，前寬之同尼達・拉維坐鎮中場。松尾周中半場入替，八分鐘後就入波，今日重返正選；菊池大衛流帆就喺後備。黑田話兩個由傷患回歸，要逐步試用，所以確認佢哋入選，同話佢哋已經百分百回復，仍然要分開講。",
         "不過，町田贏波背後都有要改善嘅地方。黑田形容星期三係六連戰嘅第六場，球員口頭上好有鬥志，但場上睇到身體有啲重。佢亦提到臨時調配翼衛未必配合得咁順，以及球隊面對身後波同反擊時，未能保持足夠緊湊。櫻花可唔可以趁對手壓上嗰一刻，第一時間搵到前面嘅接應？町田又可唔可以用控球，令自己唔使來回跑得咁多？",
-        "死球同傳中後點，係另一個有故事嘅位置。白崎凌兵周中四十四分鐘頭槌追和，佢賽後解釋，見到負責盯自己嘅對手較矮，就覺得高球去後點會有機會。嗰球係下田北斗傳中，白崎接應頂入。所以今日唔好只係追住個波睇，亦要留意最遠嗰邊邊個企住、邊個跟住。第一點頂唔到，第二落點又由邊個搶，隨時就決定下一腳起腳。",
+        "死球同傳中後點，係另一個有故事嘅位置。白崎凌兵周中見到盯自己嘅對手較矮，就向相馬講，高球去後點會有機會；實際嗰球由下田北斗傳中，白崎頭槌追和。兩個今日都喺後備，若果之後換入，就多一個轉變節奏嘅方法。不過開波階段一樣要睇相馬同望月：起波之前，遠邊邊個企住、邊個跟住，往往比個波飛到門前先反應更加重要。",
         "町田最近另一個難忘畫面，當然係谷晃生。十二月六號對岡山，補時第二分鐘，守門員攻上前，接相馬角球以右腳追成一比一。係右腳入球，唔係頭槌！再之前踢ACL Two，町田又試過八十七分鐘先追和，再喺補時反勝淡濱尼。呢啲係球隊堅持到最後嘅實際故事，但今日佢哋應該更加想早啲把握機會，唔使又等最後一下先搶返分數。",
         "用數字對照，十二月七號Football LAB嗰份聯賽樣本，櫻花十八場每場預期入球一點一七五，預期失球一點五九八；町田十七場就分別係一點六五零同一點零六三。呢啲係機會質素模型，唔係比分預言，亦冇將天皇盃混埋一齊計。櫻花要減少危險區失波後畀人反擊，町田就要將較好嘅機會變成入球；場上每次出波同起腳，先係我哋真正要睇嘅內容。",
-        "年輕人方面，櫻花十二月四號為四十號前田遼介完成二種登錄。佢喺青年隊踢組織中場，訪問講過，受壓都要繼續喺中間接波。但青年隊十二月十一號要踢升班附加賽，如果晉級，十三號仲要再踢，馬真都話要兼顧學院。所以青年球員有登錄資格，同今場獲唔獲選，係兩件事；若果得到上陣機會，再睇佢哋喺一隊節奏下點樣處理第一腳、點樣同身邊隊友配合。",
+        "青年負荷亦有實際資料。櫻花U18噚日對千葉先落後零比二，追成二比二，再喺加時反勝三比二。鹽尻哲平做隊長，官方記錄一百一十一分鐘換走；前田遼介就踢到五十二分鐘。佢哋今日都冇入一隊名單，但唔可以單憑青年賽就代球會解釋揀人原因。今日櫻花後備只有六個，町田有九個，後段可以點樣調配，會係另一個值得留意嘅分別。",
         "櫻花喺聯賽已經四場未贏，上一場靠靴蘭迪斯八十六分鐘追和水戶，今次想將追和嘅韌力變成三分；町田帶住盃賽晉級嘅結果作客，但要處理連戰同防守距離。開波頭十五分鐘，先睇櫻花中場接波、町田後點走位，再睇兩隊失波之後第一時間點反應。聖誕氣氛可以喺場外慢慢感受，場內每一腳都要夠清醒。我哋一齊睇，大阪櫻花對町田澤維亞。"
       ],
       "sources": [
@@ -285,14 +395,31 @@
           "url": "https://www.football-lab.jp/mcd",
           "label": "Football LAB・12月7日町田17場",
           "accessed_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+          "label": "J.League・12月12日正式正選／全後備／六名球證",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.cerezo.jp/news/2026-1211-1900/",
+          "label": "櫻花官方・12月11日前日馬真／畠中訪問",
+          "accessed_at": "2026-12-12",
+          "published_at": "2026-12-11"
+        },
+        {
+          "url": "https://www.jfa.jp/match/takamado_jfa_u18_premier2026_playoff/playoff3/match_report/m5.pdf",
+          "label": "JFA・12月11日U18附加賽正式賽表",
+          "accessed_at": "2026-12-12",
+          "published_at": "2026-12-11"
         }
       ]
     },
     "opening_broadcast": {
       "heading": "開波廣告",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-12",
       "paragraphs": [
-        "櫻花周中零比二不敵鹿島，町田就三比二贏東京綠茵；兩邊都係中兩日再戰。大畑步夢今場停賽，櫻花左路同中場要點樣重組？町田松尾回歸即入波，白崎後點搵高空優勢，櫻花又點應付？香港時間一點，喺原有長居球技場換咗冠名嘅YANMAR HANASAKA STADIUM，大阪櫻花對町田澤維亞。"
+        "櫻花主場對町田，兩隊都係三四二一。櫻花小見洋太頂前，盧卡斯同阪田支援；大畑停賽，靴蘭迪斯今場踢左邊，畠中回到正選防線。馬真話唔想退守，要由前場搶返個波。町田就由泰迪・恩基、松尾同西村組成前線，相馬喺左邊推進。兩邊中兩日再戰，先睇櫻花可唔可以壓得夠前，再睇町田點用邊路同身後空位。香港時間一點，YANMAR HANASAKA STADIUM，大阪櫻花對町田澤維亞。"
       ],
       "sources": [
         {
@@ -354,8 +481,183 @@
           "url": "https://www.cerezo.jp/matches/result/2026120902/",
           "label": "櫻花官方・12月9日賽果頁",
           "accessed_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+          "label": "J.League・12月12日正式正選／全後備／六名球證",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.cerezo.jp/news/2026-1211-1900/",
+          "label": "櫻花官方・12月11日前日馬真／畠中訪問",
+          "accessed_at": "2026-12-12",
+          "published_at": "2026-12-11"
         }
       ]
+    },
+    "referee": "小屋幸栄",
+    "referee_statistics": {
+      "referee_name_ja": "小屋 幸栄",
+      "competition": "2026/27 J1（不含百年構想、J2、天皇盃或聯賽盃）",
+      "as_of": "2026-12-11",
+      "complete_match_sample": 11,
+      "yellow_card_events": 26,
+      "first_yellows": 26,
+      "second_yellows": 0,
+      "straight_reds": 1,
+      "dismissals": 1,
+      "counting_note": "逐場正式記錄合計11場26次球員黃牌、1直接紅牌、0兩黃一紅，黃牌平均2.36。排除10月25日千葉領隊與11月8日浦和門將教練各1次警告。Soccer D.B.當前理由總表與逐場和數有差異，採官方逐場數。判給12碼另屬9場二手樣本，非11場全季值。",
+      "sources": [
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34682",
+          "label": "J.League・小屋主審逐場正式判罰 2026-11-29",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34653",
+          "label": "J.League・小屋主審逐場正式判罰 2026-11-08",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34632",
+          "label": "J.League・小屋主審逐場正式判罰 2026-10-25",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34619",
+          "label": "J.League・小屋主審逐場正式判罰 2026-10-21",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34609",
+          "label": "J.League・小屋主審逐場正式判罰 2026-10-17",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34593",
+          "label": "J.League・小屋主審逐場正式判罰 2026-09-19",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34575",
+          "label": "J.League・小屋主審逐場正式判罰 2026-09-06",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34555",
+          "label": "J.League・小屋主審逐場正式判罰 2026-08-29",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://data.j-league.or.jp/SFMS02/?match_card_id=34533",
+          "label": "J.League・小屋主審逐場正式判罰 2026-08-15",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.jleague.jp/match/j1/2026/103107/",
+          "label": "J.League・小屋主審逐場正式判罰 2026-10-31",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.jleague.jp/match/j1/2026/112503/",
+          "label": "J.League・小屋主審逐場正式判罰 2026-11-25",
+          "accessed_at": "2026-12-12"
+        },
+        {
+          "url": "https://fortwelve.jp/shushin/koei-koya/",
+          "label": "FOR TWELVE・12月10日9場常規J1樣本，12碼轉引Transfermarkt",
+          "accessed_at": "2026-12-12"
+        }
+      ],
+      "matches": [
+        {
+          "date": "2026-11-29",
+          "yellow_card_events": 0,
+          "dismissals": 0,
+          "source": "https://data.j-league.or.jp/SFMS02/?match_card_id=34682"
+        },
+        {
+          "date": "2026-11-08",
+          "yellow_card_events": 0,
+          "dismissals": 0,
+          "source": "https://data.j-league.or.jp/SFMS02/?match_card_id=34653"
+        },
+        {
+          "date": "2026-10-25",
+          "yellow_card_events": 5,
+          "dismissals": 0,
+          "source": "https://data.j-league.or.jp/SFMS02/?match_card_id=34632"
+        },
+        {
+          "date": "2026-10-21",
+          "yellow_card_events": 2,
+          "dismissals": 0,
+          "source": "https://data.j-league.or.jp/SFMS02/?match_card_id=34619"
+        },
+        {
+          "date": "2026-10-17",
+          "yellow_card_events": 2,
+          "dismissals": 0,
+          "source": "https://data.j-league.or.jp/SFMS02/?match_card_id=34609"
+        },
+        {
+          "date": "2026-09-19",
+          "yellow_card_events": 5,
+          "dismissals": 0,
+          "source": "https://data.j-league.or.jp/SFMS02/?match_card_id=34593"
+        },
+        {
+          "date": "2026-09-06",
+          "yellow_card_events": 2,
+          "dismissals": 0,
+          "source": "https://data.j-league.or.jp/SFMS02/?match_card_id=34575"
+        },
+        {
+          "date": "2026-08-29",
+          "yellow_card_events": 4,
+          "dismissals": 0,
+          "source": "https://data.j-league.or.jp/SFMS02/?match_card_id=34555"
+        },
+        {
+          "date": "2026-08-15",
+          "yellow_card_events": 3,
+          "dismissals": 0,
+          "source": "https://data.j-league.or.jp/SFMS02/?match_card_id=34533"
+        },
+        {
+          "date": "2026-10-31",
+          "yellow_card_events": 1,
+          "dismissals": 1,
+          "source": "https://www.jleague.jp/match/j1/2026/103107/"
+        },
+        {
+          "date": "2026-11-25",
+          "yellow_card_events": 2,
+          "dismissals": 0,
+          "source": "https://www.jleague.jp/match/j1/2026/112503/"
+        }
+      ],
+      "penalties_awarded_secondary": 0,
+      "penalties_sample_matches": 9,
+      "penalties_sample_cutoff": "2026-12-10",
+      "penalties_source_role": "FOR TWELVE轉引Transfermarkt判給12碼數；9場為0，缺10月31日水戶–廣島及11月25日FC東京–廣島，不能把0當全部11場。",
+      "penalties": {
+        "value": null,
+        "status": "not_publicly_available",
+        "reason": "全11場判給12碼總數未獲同口徑可靠公開來源；可用9場二手樣本另列，尚缺兩場，不把未記錄當0。",
+        "searched_sources": [
+          {
+            "url": "https://fortwelve.jp/shushin/koei-koya/",
+            "label": "FOR TWELVE・12月10日9場常規J1樣本，12碼轉引Transfermarkt",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://soccer-db.net/referee/index/35",
+            "label": "Soccer D.B.球員判罰表不提供判給12碼欄位",
+            "accessed_at": "2026-12-12"
+          }
+        ]
+      }
     }
   },
   "teams": {
@@ -376,12 +678,12 @@
         "goal_difference": -15,
         "season": "2026/27",
         "competition": "J1",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-12",
         "sources": [
           {
             "url": "https://www.jleague.jp/j1/standings/",
-            "label": "J.League・12月10日讀取完整20隊排名榜，聯賽至12月6日",
-            "accessed_at": "2026-12-10"
+            "label": "J.League・12月12日賽前完整20隊榜；聯賽至12月6日",
+            "accessed_at": "2026-12-12"
           }
         ]
       },
@@ -912,31 +1214,401 @@
         }
       ],
       "lineup": {
-        "status": "unannounced",
-        "starters": [],
-        "bench": [],
-        "as_of": "2026-12-10",
+        "status": "confirmed",
+        "starters": [
+          {
+            "number": "31",
+            "name": "阿部航斗",
+            "name_ja": "阿部 航斗",
+            "text": "#31 阿部航斗",
+            "player_id": "cerezo_31",
+            "official_id": "1611147",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "4",
+            "name": "井上黎生人",
+            "name_ja": "井上 黎生人",
+            "text": "#4 井上黎生人",
+            "player_id": "cerezo_4",
+            "official_id": "1500812",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "27",
+            "name": "迪安・古爾斯",
+            "name_ja": "ディオン クールズ",
+            "text": "#27 迪安・古爾斯",
+            "player_id": "cerezo_27",
+            "official_id": "1635585",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "44",
+            "name": "畠中槙之輔",
+            "name_ja": "畠中 槙之輔",
+            "text": "#44 畠中槙之輔",
+            "player_id": "cerezo_44",
+            "official_id": "1200623",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "7",
+            "name": "上門知樹",
+            "name_ja": "上門 知樹",
+            "text": "#7 上門知樹",
+            "player_id": "cerezo_7",
+            "official_id": "1600232",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "10",
+            "name": "田中駿汰",
+            "name_ja": "田中 駿汰",
+            "text": "#10 田中駿汰",
+            "player_id": "cerezo_10",
+            "official_id": "1626013",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "15",
+            "name": "靴蘭迪斯",
+            "name_ja": "ハビ エルナンデス",
+            "text": "#15 靴蘭迪斯",
+            "player_id": "cerezo_15",
+            "official_id": "1658776",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "16",
+            "name": "奧田勇斗",
+            "name_ja": "奥田 勇斗",
+            "text": "#16 奧田勇斗",
+            "player_id": "cerezo_16",
+            "official_id": "1626010",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "17",
+            "name": "阪田澪哉",
+            "name_ja": "阪田 澪哉",
+            "text": "#17 阪田澪哉",
+            "player_id": "cerezo_17",
+            "official_id": "1640497",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "77",
+            "name": "盧卡斯・費蘭迪斯",
+            "name_ja": "ルーカス フェルナンデス",
+            "text": "#77 盧卡斯・費蘭迪斯",
+            "player_id": "cerezo_77",
+            "official_id": "1624314",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "41",
+            "name": "小見洋太",
+            "name_ja": "小見 洋太",
+            "text": "#41 小見洋太",
+            "player_id": "cerezo_41",
+            "official_id": "1632203",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          }
+        ],
+        "bench": [
+          {
+            "number": "46",
+            "name": "伊斯保拳",
+            "name_ja": "イシボウ 拳",
+            "text": "#46 伊斯保拳",
+            "player_id": "cerezo_46",
+            "official_id": "1646291",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "2",
+            "name": "中村拓海",
+            "name_ja": "中村 拓海",
+            "text": "#2 中村拓海",
+            "player_id": "cerezo_2",
+            "official_id": "1624315",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "6",
+            "name": "登里享平",
+            "name_ja": "登里 享平",
+            "text": "#6 登里享平",
+            "player_id": "cerezo_6",
+            "official_id": "900097",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "33",
+            "name": "木村 誠之輔",
+            "name_ja": "木村 誠之輔",
+            "text": "#33 木村 誠之輔",
+            "player_id": "jleague_cerezo-osaka_33",
+            "official_id": "1658778",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "97",
+            "name": "鷹啄・查維斯",
+            "name_ja": "鷹啄 トラビス",
+            "text": "#97 鷹啄・查維斯",
+            "player_id": "cerezo_97",
+            "official_id": "1635375",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "14",
+            "name": "橫山夢樹",
+            "name_ja": "横山 夢樹",
+            "text": "#14 橫山夢樹",
+            "player_id": "cerezo_14",
+            "official_id": "1642028",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          }
+        ],
+        "as_of": "2026-12-12",
         "sources": [
           {
-            "url": "https://www.jleague.jp/match/j1/2026/121202/",
-            "label": "J.League・12月12日正式賽程／未公布選拔",
-            "accessed_at": "2026-12-10"
+            "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+            "label": "J.League・12月12日正式正選／全後備／六名球證",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://www.zelvia.co.jp/match/game/353006/",
+            "label": "町田官方・12月12日雙方正式名單及球證",
+            "accessed_at": "2026-12-12"
           }
         ],
         "cues": [
           {
-            "text": "12月12日正式正選與全後備尚未公布；以下近期上陣資料只屬12月9日，未冒充本場選拔。",
+            "text": "官方11名正選＋6名後備，合共17人；並非欠補3名後備。",
             "kind": "fact",
-            "as_of": "2026-12-10",
+            "as_of": "2026-12-12",
             "sources": [
               {
-                "url": "https://www.jleague.jp/match/j1/2026/121202/",
-                "label": "J.League・12月12日正式賽程／未公布選拔",
-                "accessed_at": "2026-12-10"
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
               }
             ]
           }
-        ]
+        ],
+        "starting_changes_vs_previous_match": 6
       },
       "season_usage": [
         {
@@ -2170,7 +2842,7 @@
         "opponent": "鹿島鹿角",
         "baseline_competition": "J1",
         "competition": "天皇盃",
-        "minutes_note": "12月9日天皇盃與前一仗J1逐人名義分鐘；90分鐘口徑、不含補時，兩場各990分鐘。沒有加時／互射12碼。中2日再戰；分鐘不是疲勞診斷。本場未公布選拔，不把上仗未列名者稱確認休息。12月11日U18仍須另核。",
+        "minutes_note": "12月9日天皇盃與前一仗J1逐人名義分鐘，90分鐘口徑不含補時，兩場各990分鐘；中2日。今日正式名單已核；未入選不自動標輪休。青年附加賽另列，不能與J1分鐘相加。",
         "minutes": [
           {
             "number": "1",
@@ -2464,11 +3136,59 @@
             "label": "J.League・本會前一仗J1",
             "accessed_at": "2026-12-10"
           }
+        ],
+        "supplementary": [
+          {
+            "text": "12月11日U18附加賽：櫻花0–2落後後追成2–2，加時100分鐘奠勝3–2千葉。鹽尻哲平在青年隊穿10號任隊長、111分鐘被換；前田遼介穿18號、52分鐘被換；艾澤莫克韋・奇梅茲耶・海穿2號、74分鐘被換。這些不是一隊背號；三人今日均未列一隊名單，但不由此推定未入選原因。",
+            "kind": "fact",
+            "as_of": "2026-12-12",
+            "sources": [
+              {
+                "url": "https://www.jfa.jp/match/takamado_jfa_u18_premier2026_playoff/playoff3/match_report/m5.pdf",
+                "label": "JFA・12月11日U18附加賽正式賽表",
+                "accessed_at": "2026-12-12",
+                "published_at": "2026-12-11"
+              },
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          }
         ]
       },
       "workload_absences": {
-        "pending": true,
-        "note": "12月12日正式選拔未公布，不能確認獲休息的常規主力；停賽與傷情獨立列02。"
+        "pending": false,
+        "criteria": "常規主力參考12月7日J1正選至少8場；傷情／停賽另列02，未入選與休息分開。",
+        "confirmed_rest": [],
+        "confirmed_rest_note": "未有球會具名確認今場純為休息而不入選的常規主力。",
+        "unexplained": [
+          {
+            "text": "#23 中村航輔（J1正選15場）今日未入選；球會未有公布本場具體原因，不標作輪休或新傷。",
+            "kind": "fact",
+            "as_of": "2026-12-12",
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "text": "#36 艾雲（J1正選13場）今日未入選；球會未有公布本場具體原因，不標作輪休或新傷。",
+            "kind": "fact",
+            "as_of": "2026-12-12",
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          }
+        ]
       },
       "transfers": [
         {
@@ -2517,9 +3237,9 @@
       ],
       "injuries": [
         {
-          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。球會12月10日報告指櫻川所羅門腳部受傷，15分鐘由高中三年級的鹽尻哲平入替；未公布12月12日能否上陣。鹽尻84分鐘再被換走，原因未有可採正式說明。",
+          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。球會12月10日報告指櫻川所羅門腳部受傷，15分鐘由高中三年級的鹽尻哲平入替；今日未列正選或後備；未公布更詳細診斷及復出日期。鹽尻84分鐘再被換走，原因未有可採正式說明。",
           "kind": "fact",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-12",
           "sources": [
             {
               "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
@@ -2532,26 +3252,36 @@
               "label": "櫻花官方・12月10日鹿島戰完整回顧",
               "published_at": "2026-12-10",
               "accessed_at": "2026-12-10"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+              "label": "J.League・12月12日正式正選／全後備／六名球證",
+              "accessed_at": "2026-12-12"
             }
           ]
         },
         {
           "text": "12月8日馬真說防中人手短缺，香川、岡澤及艾雲缺席水戶一戰，並談及上門／登里跨位置支援；這段發言不是12月12日所有人的醫療診斷。",
           "kind": "fact",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-12",
           "sources": [
             {
               "url": "https://www.cerezo.jp/news/2026-1208-1900/",
               "label": "櫻花官方・12月8日馬真及登里賽前訪問",
               "accessed_at": "2026-12-10",
               "published_at": "2026-12-08"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+              "label": "J.League・12月12日正式正選／全後備／六名球證",
+              "accessed_at": "2026-12-12"
             }
           ]
         },
         {
-          "text": "櫻川已在12月9日復出正選15分鐘；田中列後備未上陣。此前12月5日不適／未歸隊的說法不能繼續當最新確定缺席；堤亞高、香川、岡澤、艾雲、沙巴治本場狀態未有足夠正式新診斷。",
+          "text": "櫻川已在12月9日復出正選15分鐘；田中列後備未上陣。此前12月5日不適／未歸隊的說法不能繼續當最新確定缺席；堤亞高、香川、岡澤、艾雲、沙巴治今日均未列正選或後備；本場具體診斷及復出日期未公布。",
           "kind": "fact",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-12",
           "sources": [
             {
               "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
@@ -2564,6 +3294,11 @@
               "label": "櫻花官方・12月8日馬真及登里賽前訪問",
               "accessed_at": "2026-12-10",
               "published_at": "2026-12-08"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+              "label": "J.League・12月12日正式正選／全後備／六名球證",
+              "accessed_at": "2026-12-12"
             }
           ]
         }
@@ -2610,9 +3345,21 @@
             "player_id": "cerezo_15",
             "description": [
               {
-                "text": "上仗後備入場後86分鐘追和水戶，登里中場支援與其左腳起腳可作觀察；不是本場已確認正選。",
+                "text": "今日官方正選。",
                 "kind": "fact",
-                "as_of": "2026-12-06",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  }
+                ]
+              },
+              {
+                "text": "上仗後備入場後86分鐘追和水戶，登里中場支援與其左腳起腳可作觀察；今日已獲官方確認正選。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
                 "sources": [
                   {
                     "url": "https://www.jleague.jp/match/j1/2026/120505/",
@@ -2623,6 +3370,44 @@
                     "url": "https://www.cerezo.jp/matches/result/2026120505/",
                     "label": "櫻花官方・12月5日賽後教練及球員發言",
                     "accessed_at": "2026-12-06"
+                  },
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "2026/27 J1：9次上陣、1球、456分鐘；聯賽樣本截至12月5／6日，12月7日更新，賽日重新對照聯盟列名。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/club/cosaka/player/",
+                    "label": "J.League・12月8日更新現行球員表",
+                    "accessed_at": "2026-12-10"
+                  },
+                  {
+                    "url": "https://www.football-lab.jp/c-os",
+                    "label": "Football LAB・本會2026/27・12月7日更新",
+                    "accessed_at": "2026-12-10"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "今日靴蘭迪斯列官方左翼衛位置，與中路畠中、盧卡斯的連接及回防可作觀察；戰術圖不是每刻站位。",
+                "kind": "analysis",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
                   }
                 ]
               }
@@ -2635,6 +3420,18 @@
             "player_id": "cerezo_36",
             "description": [
               {
+                "text": "今日未列一隊正式正選或後備。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  }
+                ]
+              },
+              {
                 "text": "上仗未入名單；球會這段發言未公布原因，不推定本場傷停。",
                 "kind": "fact",
                 "as_of": "2026-12-06",
@@ -2643,6 +3440,56 @@
                     "url": "https://www.cerezo.jp/matches/result/2026120505/",
                     "label": "櫻花官方・12月5日賽後教練及球員發言",
                     "accessed_at": "2026-12-06"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "2026/27 J1：14次上陣、0球、1210分鐘；聯賽樣本截至12月5／6日，12月7日更新，賽日重新對照聯盟列名。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/club/cosaka/player/",
+                    "label": "J.League・12月8日更新現行球員表",
+                    "accessed_at": "2026-12-10"
+                  },
+                  {
+                    "url": "https://www.football-lab.jp/c-os",
+                    "label": "Football LAB・本會2026/27・12月7日更新",
+                    "accessed_at": "2026-12-10"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "艾雲今日未列正式正選或後備；此前12月8日訪問曾提防中人手短缺，但沒有足夠新公告確認本場具體原因，不推定休息或新傷。",
+                "kind": "analysis",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  },
+                  {
+                    "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+                    "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+                    "accessed_at": "2026-12-10",
+                    "published_at": "2026-12-09"
+                  },
+                  {
+                    "url": "https://www.cerezo.jp/news/2026-1210-1400/",
+                    "label": "櫻花官方・12月10日鹿島戰完整回顧",
+                    "published_at": "2026-12-10",
+                    "accessed_at": "2026-12-10"
+                  },
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
                   }
                 ]
               }
@@ -2655,14 +3502,71 @@
             "player_id": "jleague_cerezo-osaka_40",
             "description": [
               {
-                "text": "12月4日新登錄U18中場；先核是否入正式名單，不由登錄推定上陣。",
+                "text": "今日未列一隊正式正選或後備。",
                 "kind": "fact",
-                "as_of": "2026-12-06",
+                "as_of": "2026-12-12",
                 "sources": [
                   {
-                    "url": "https://www.cerezo.jp/news/2026-1204-1400/",
-                    "label": "櫻花官方・12月4日前田遼介二種登錄",
-                    "accessed_at": "2026-12-06"
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  }
+                ]
+              },
+              {
+                "text": "12月4日新登錄U18中場，今日未入一隊正式名單；昨日U18正選52分鐘，不能由登錄推定上陣。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  },
+                  {
+                    "url": "https://www.jfa.jp/match/takamado_jfa_u18_premier2026_playoff/playoff3/match_report/m5.pdf",
+                    "label": "JFA・12月11日U18附加賽正式賽表",
+                    "accessed_at": "2026-12-12",
+                    "published_at": "2026-12-11"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "2026/27 J1：0次上陣、0球、0分鐘；聯賽樣本截至12月5／6日，12月7日更新，賽日重新對照聯盟列名。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/club/cosaka/player/",
+                    "label": "J.League・12月8日更新現行球員表",
+                    "accessed_at": "2026-12-10"
+                  },
+                  {
+                    "url": "https://www.football-lab.jp/c-os",
+                    "label": "Football LAB・本會2026/27・12月7日更新",
+                    "accessed_at": "2026-12-10"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "前田昨於U18穿18號、52分鐘被換，與一隊40號是同一具名球員；今日未列一隊名單，生日來源矛盾仍列人物補修。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jfa.jp/match/takamado_jfa_u18_premier2026_playoff/playoff3/match_report/m5.pdf",
+                    "label": "JFA・12月11日U18附加賽正式賽表",
+                    "accessed_at": "2026-12-12",
+                    "published_at": "2026-12-11"
+                  },
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
                   }
                 ]
               }
@@ -2672,9 +3576,9 @@
       },
       "form": [
         {
-          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。球會12月10日報告指櫻川所羅門腳部受傷，15分鐘由高中三年級的鹽尻哲平入替；未公布12月12日能否上陣。鹽尻84分鐘再被換走，原因未有可採正式說明。",
+          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。球會12月10日報告指櫻川所羅門腳部受傷，15分鐘由高中三年級的鹽尻哲平入替；今日未列正選或後備；未公布更詳細診斷及復出日期。鹽尻84分鐘再被換走，原因未有可採正式說明。",
           "kind": "fact",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-12",
           "sources": [
             {
               "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
@@ -2687,6 +3591,11 @@
               "label": "櫻花官方・12月10日鹿島戰完整回顧",
               "published_at": "2026-12-10",
               "accessed_at": "2026-12-10"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+              "label": "J.League・12月12日正式正選／全後備／六名球證",
+              "accessed_at": "2026-12-12"
             }
           ]
         },
@@ -2738,9 +3647,9 @@
       ],
       "storylines": [
         {
-          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。球會12月10日報告指櫻川所羅門腳部受傷，15分鐘由高中三年級的鹽尻哲平入替；未公布12月12日能否上陣。鹽尻84分鐘再被換走，原因未有可採正式說明。",
+          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。球會12月10日報告指櫻川所羅門腳部受傷，15分鐘由高中三年級的鹽尻哲平入替；今日未列正選或後備；未公布更詳細診斷及復出日期。鹽尻84分鐘再被換走，原因未有可採正式說明。",
           "kind": "fact",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-12",
           "sources": [
             {
               "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
@@ -2753,6 +3662,11 @@
               "label": "櫻花官方・12月10日鹿島戰完整回顧",
               "published_at": "2026-12-10",
               "accessed_at": "2026-12-10"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+              "label": "J.League・12月12日正式正選／全後備／六名球證",
+              "accessed_at": "2026-12-12"
             }
           ]
         },
@@ -2828,6 +3742,24 @@
               "label": "櫻花官方・12月10日鹿島戰完整回顧",
               "published_at": "2026-12-10",
               "accessed_at": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "text": "12月11日U18附加賽：櫻花0–2落後後追成2–2，加時100分鐘奠勝3–2千葉。鹽尻哲平在青年隊穿10號任隊長、111分鐘被換；前田遼介穿18號、52分鐘被換；艾澤莫克韋・奇梅茲耶・海穿2號、74分鐘被換。這些不是一隊背號；三人今日均未列一隊名單，但不由此推定未入選原因。",
+          "kind": "fact",
+          "as_of": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.jfa.jp/match/takamado_jfa_u18_premier2026_playoff/playoff3/match_report/m5.pdf",
+              "label": "JFA・12月11日U18附加賽正式賽表",
+              "accessed_at": "2026-12-12",
+              "published_at": "2026-12-11"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+              "label": "J.League・12月12日正式正選／全後備／六名球證",
+              "accessed_at": "2026-12-12"
             }
           ]
         }
@@ -3072,10 +4004,15 @@
       },
       "rotation_notes": [
         {
-          "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。球會12月10日報告指櫻川所羅門腳部受傷，15分鐘由高中三年級的鹽尻哲平入替；未公布12月12日能否上陣。鹽尻84分鐘再被換走，原因未有可採正式說明。",
+          "text": "正式選拔已確認；今日正選及後備按12月9日盃賽分鐘由少至多列。前仗J1另欄，0分鐘不等於已確認體能充足。",
           "kind": "fact",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-12",
           "sources": [
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+              "label": "J.League・12月12日正式正選／全後備／六名球證",
+              "accessed_at": "2026-12-12"
+            },
             {
               "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
               "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
@@ -3083,14 +4020,67 @@
               "published_at": "2026-12-09"
             },
             {
-              "url": "https://www.cerezo.jp/news/2026-1210-1400/",
-              "label": "櫻花官方・12月10日鹿島戰完整回顧",
-              "published_at": "2026-12-10",
+              "url": "https://www.jleague.jp/match/j1/2026/120505/",
+              "label": "J.League・本會前一仗J1",
               "accessed_at": "2026-12-10"
             }
           ]
         }
-      ]
+      ],
+      "formation": {
+        "shape": "3-4-2-1",
+        "label": "J.League官方本場陣式；位置可隨比賽變化",
+        "as_of": "2026-12-12",
+        "players": [
+          {
+            "number": "41",
+            "name": "小見洋太"
+          },
+          {
+            "number": "77",
+            "name": "盧卡斯・費蘭迪斯"
+          },
+          {
+            "number": "17",
+            "name": "阪田澪哉"
+          },
+          {
+            "number": "15",
+            "name": "靴蘭迪斯"
+          },
+          {
+            "number": "10",
+            "name": "田中駿汰"
+          },
+          {
+            "number": "7",
+            "name": "上門知樹"
+          },
+          {
+            "number": "16",
+            "name": "奧田勇斗"
+          },
+          {
+            "number": "4",
+            "name": "井上黎生人"
+          },
+          {
+            "number": "44",
+            "name": "畠中槙之輔"
+          },
+          {
+            "number": "27",
+            "name": "迪安・古爾斯"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+            "label": "J.League・12月12日正式正選／全後備／六名球證",
+            "accessed_at": "2026-12-12"
+          }
+        ]
+      }
     },
     "machida": {
       "previous_match_date": "2026-12-09",
@@ -3109,12 +4099,12 @@
         "goal_difference": 23,
         "season": "2026/27",
         "competition": "J1",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-12",
         "sources": [
           {
             "url": "https://www.jleague.jp/j1/standings/",
-            "label": "J.League・12月10日讀取完整20隊排名榜，聯賽至12月6日",
-            "accessed_at": "2026-12-10"
+            "label": "J.League・12月12日賽前完整20隊榜；聯賽至12月6日",
+            "accessed_at": "2026-12-12"
           }
         ]
       },
@@ -3723,31 +4713,464 @@
         }
       ],
       "lineup": {
-        "status": "unannounced",
-        "starters": [],
-        "bench": [],
-        "as_of": "2026-12-10",
+        "status": "confirmed",
+        "starters": [
+          {
+            "number": "1",
+            "name": "谷晃生",
+            "name_ja": "谷 晃生",
+            "text": "#1 谷晃生",
+            "player_id": "machida_1",
+            "official_id": "1602204",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "50",
+            "name": "岡村大八",
+            "name_ja": "岡村 大八",
+            "text": "#50 岡村大八",
+            "player_id": "machida_50",
+            "official_id": "1500301",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "24",
+            "name": "金眠泰",
+            "name_ja": "キム ミンテ",
+            "text": "#24 金眠泰",
+            "player_id": "machida_24",
+            "official_id": "1500538",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "3",
+            "name": "昌子源",
+            "name_ja": "昌子 源",
+            "text": "#3 昌子源",
+            "player_id": "machida_3",
+            "official_id": "1100212",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "6",
+            "name": "望月亨利海輝",
+            "name_ja": "望月 ヘンリー海輝",
+            "text": "#6 望月亨利海輝",
+            "player_id": "machida_6",
+            "official_id": "1635501",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "16",
+            "name": "前寬之",
+            "name_ja": "前 寛之",
+            "text": "#16 前寬之",
+            "player_id": "machida_16",
+            "official_id": "1400075",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "31",
+            "name": "尼達・拉維",
+            "name_ja": "ネタ ラヴィ",
+            "text": "#31 尼達・拉維",
+            "player_id": "machida_31",
+            "official_id": "1640980",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "7",
+            "name": "相馬勇紀",
+            "name_ja": "相馬 勇紀",
+            "text": "#7 相馬勇紀",
+            "player_id": "machida_7",
+            "official_id": "1604777",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "14",
+            "name": "松尾佑介",
+            "name_ja": "松尾 佑介",
+            "text": "#14 松尾佑介",
+            "player_id": "machida_14",
+            "official_id": "1626167",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "20",
+            "name": "西村拓真",
+            "name_ja": "西村 拓真",
+            "text": "#20 西村拓真",
+            "player_id": "machida_20",
+            "official_id": "1500452",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "99",
+            "name": "泰迪・恩基",
+            "name_ja": "テテ イェンギ",
+            "text": "#99 泰迪・恩基",
+            "player_id": "machida_99",
+            "official_id": "1656011",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          }
+        ],
+        "bench": [
+          {
+            "number": "66",
+            "name": "小林亞基高治",
+            "name_ja": "コッホ アキ",
+            "text": "#66 小林亞基高治",
+            "player_id": "machida_66",
+            "official_id": "1657457",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "13",
+            "name": "守田達彌",
+            "name_ja": "守田 達弥",
+            "text": "#13 守田達彌",
+            "player_id": "machida_13",
+            "official_id": "900072",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "4",
+            "name": "菊池大衛流帆",
+            "name_ja": "菊池 ダビド 流帆",
+            "text": "#4 菊池大衛流帆",
+            "player_id": "machida_4",
+            "official_id": "1624302",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "18",
+            "name": "下田北斗",
+            "name_ja": "下田 北斗",
+            "text": "#18 下田北斗",
+            "player_id": "machida_18",
+            "official_id": "1400049",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "23",
+            "name": "白崎凌兵",
+            "name_ja": "白崎 凌兵",
+            "text": "#23 白崎凌兵",
+            "player_id": "machida_23",
+            "official_id": "1200059",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "39",
+            "name": "田島 慎之佑",
+            "name_ja": "田島 慎之佑",
+            "text": "#39 田島 慎之佑",
+            "player_id": "jleague_machida_39",
+            "official_id": "1648155",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "34",
+            "name": "德村楓大",
+            "name_ja": "徳村 楓大",
+            "text": "#34 德村楓大",
+            "player_id": "machida_34",
+            "official_id": "1654126",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "8",
+            "name": "仙頭啓矢",
+            "name_ja": "仙頭 啓矢",
+            "text": "#8 仙頭啓矢",
+            "player_id": "machida_8",
+            "official_id": "1607204",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "number": "15",
+            "name": "米切爾・杜克",
+            "name_ja": "ミッチェル デューク",
+            "text": "#15 米切爾・杜克",
+            "player_id": "machida_15",
+            "official_id": "1300318",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          }
+        ],
+        "as_of": "2026-12-12",
         "sources": [
           {
-            "url": "https://www.jleague.jp/match/j1/2026/121202/",
-            "label": "J.League・12月12日正式賽程／未公布選拔",
-            "accessed_at": "2026-12-10"
+            "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+            "label": "J.League・12月12日正式正選／全後備／六名球證",
+            "accessed_at": "2026-12-12"
+          },
+          {
+            "url": "https://www.zelvia.co.jp/match/game/353006/",
+            "label": "町田官方・12月12日雙方正式名單及球證",
+            "accessed_at": "2026-12-12"
           }
         ],
         "cues": [
           {
-            "text": "12月12日正式正選與全後備尚未公布；以下近期上陣資料只屬12月9日，未冒充本場選拔。",
+            "text": "官方11名正選＋9名後備，合共20人；田島慎之佑39號列後備。",
             "kind": "fact",
-            "as_of": "2026-12-10",
+            "as_of": "2026-12-12",
             "sources": [
               {
-                "url": "https://www.jleague.jp/match/j1/2026/121202/",
-                "label": "J.League・12月12日正式賽程／未公布選拔",
-                "accessed_at": "2026-12-10"
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              },
+              {
+                "url": "https://www.zelvia.co.jp/match/game/353006/",
+                "label": "町田官方・12月12日雙方正式名單及球證",
+                "accessed_at": "2026-12-12"
               }
             ]
           }
-        ]
+        ],
+        "starting_changes_vs_previous_match": 4
       },
       "season_usage": [
         {
@@ -4981,7 +6404,7 @@
         "opponent": "東京綠茵",
         "baseline_competition": "J1",
         "competition": "天皇盃",
-        "minutes_note": "12月9日天皇盃與前一仗J1逐人名義分鐘；90分鐘口徑、不含補時，兩場各990分鐘。沒有加時／互射12碼。中2日再戰；分鐘不是疲勞診斷。本場未公布選拔，不把上仗未列名者稱確認休息。12月11日U18仍須另核。",
+        "minutes_note": "12月9日天皇盃與前一仗J1逐人名義分鐘，90分鐘口徑不含補時，兩場各990分鐘；中2日。今日正式名單已核；未入選不自動標輪休。青年附加賽另列，不能與J1分鐘相加。",
         "minutes": [
           {
             "number": "1",
@@ -5278,8 +6701,48 @@
         ]
       },
       "workload_absences": {
-        "pending": true,
-        "note": "12月12日正式選拔未公布，不能確認獲休息的常規主力；停賽與傷情獨立列02。"
+        "pending": false,
+        "criteria": "常規主力參考12月7日J1正選至少8場；傷情／停賽另列02，未入選與休息分開。",
+        "confirmed_rest": [],
+        "confirmed_rest_note": "未有球會具名確認今場純為休息而不入選的常規主力。",
+        "unexplained": [
+          {
+            "text": "#9 小川航基（J1正選10場）今日未入選；球會未有公布本場具體原因，不標作輪休或新傷。",
+            "kind": "fact",
+            "as_of": "2026-12-12",
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "text": "#33 明本考浩（J1正選13場）今日未入選；球會未有公布本場具體原因，不標作輪休或新傷。",
+            "kind": "fact",
+            "as_of": "2026-12-12",
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "text": "#88 中村帆高（J1正選10場）今日未入選；球會未有公布本場具體原因，不標作輪休或新傷。",
+            "kind": "fact",
+            "as_of": "2026-12-12",
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          }
+        ]
       },
       "transfers": [
         {
@@ -5303,7 +6766,7 @@
       "suspensions": [],
       "injuries": [
         {
-          "text": "黑田形容這是六連戰第六場，觀察球員身體沉重；松尾與菊池從傷患回來逐步試用。他沒有確認本場正選或保證所有人已完全康復。",
+          "text": "黑田12月9日稱松尾與菊池從傷患回來逐步試用；今日松尾14號正選、菊池4號後備，兩人選拔已確認，不等於醫療上已完全康復。",
           "kind": "fact",
           "as_of": "2026-12-10",
           "sources": [
@@ -5312,6 +6775,11 @@
               "label": "町田官方・12月9日黑田及白崎賽後訪問",
               "accessed_at": "2026-12-10",
               "published_at": "2026-12-09"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+              "label": "J.League・12月12日正式正選／全後備／六名球證",
+              "accessed_at": "2026-12-12"
             }
           ]
         }
@@ -5345,6 +6813,18 @@
             "player_id": "machida_1",
             "description": [
               {
+                "text": "今日官方正選。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  }
+                ]
+              },
+              {
                 "text": "上仗角球攻上前、右腳在90+2分鐘追和；本人表示當時只想觸及皮球，但仍認為球隊應該贏波。",
                 "kind": "fact",
                 "as_of": "2026-12-06",
@@ -5361,6 +6841,44 @@
                   }
                 ]
               }
+            ],
+            "stats": [
+              {
+                "text": "2026/27 J1：17次上陣、1球、1530分鐘；聯賽樣本截至12月5／6日，12月7日更新，賽日重新對照聯盟列名。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/club/machida/player/",
+                    "label": "J.League・12月8日更新現行球員表",
+                    "accessed_at": "2026-12-10"
+                  },
+                  {
+                    "url": "https://www.football-lab.jp/mcd",
+                    "label": "Football LAB・本會2026/27・12月7日更新",
+                    "accessed_at": "2026-12-10"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "今日谷晃生正選；對岡山90+2分鐘角球攻上前以右腳追和，是實際上仗故事，不能預測本場再有入球。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  },
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/120602/",
+                    "label": "J.League・12月6日町田1–1岡山",
+                    "accessed_at": "2026-12-06"
+                  }
+                ]
+              }
             ]
           }
         ],
@@ -5369,6 +6887,18 @@
             "number": "99",
             "player_id": "machida_99",
             "description": [
+              {
+                "text": "今日官方正選。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  }
+                ]
+              },
               {
                 "text": "12月3日87分鐘為ACL Two逆轉打開缺口，屬另一項賽事紀錄。",
                 "kind": "fact",
@@ -5381,6 +6911,50 @@
                   }
                 ]
               }
+            ],
+            "stats": [
+              {
+                "text": "2026/27 J1：14次上陣、5球、945分鐘；聯賽樣本截至12月5／6日，12月7日更新，賽日重新對照聯盟列名。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/club/machida/player/",
+                    "label": "J.League・12月8日更新現行球員表",
+                    "accessed_at": "2026-12-10"
+                  },
+                  {
+                    "url": "https://www.football-lab.jp/mcd",
+                    "label": "Football LAB・本會2026/27・12月7日更新",
+                    "accessed_at": "2026-12-10"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "泰迪・恩基99號今日官方正選，處於松尾及西村前方；周中天皇盃踢69分鐘，前一仗J1踢90分鐘。高球支點與回做能否讓兩個身後接應推進，是本場觀察問題。",
+                "kind": "analysis",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  },
+                  {
+                    "url": "https://www.zelvia.co.jp/match/game/363885/?report=true",
+                    "label": "町田官方・12月9日黑田及白崎賽後訪問",
+                    "accessed_at": "2026-12-10",
+                    "published_at": "2026-12-09"
+                  },
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  }
+                ]
+              }
             ]
           }
         ],
@@ -5390,6 +6964,18 @@
             "player_id": "jleague_machida_39",
             "description": [
               {
+                "text": "今日官方後備，未代表已上陣。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  }
+                ]
+              },
+              {
                 "text": "桐蔭橫濱大學特別指定學生，2028正式加盟內定；不是已完成的職業生涯。",
                 "kind": "fact",
                 "as_of": "2026-12-06",
@@ -5398,6 +6984,51 @@
                     "url": "https://www.jfa.jp/about_jfa/news/00037105/",
                     "label": "JFA・田島特別指定",
                     "accessed_at": "2026-12-06"
+                  }
+                ]
+              }
+            ],
+            "stats": [
+              {
+                "text": "2026/27 J1：0次上陣、0球、0分鐘；聯賽樣本截至12月5／6日，12月7日更新，賽日重新對照聯盟列名。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/club/machida/player/",
+                    "label": "J.League・12月8日更新現行球員表",
+                    "accessed_at": "2026-12-10"
+                  },
+                  {
+                    "url": "https://www.football-lab.jp/mcd",
+                    "label": "Football LAB・本會2026/27・12月7日更新",
+                    "accessed_at": "2026-12-10"
+                  }
+                ]
+              }
+            ],
+            "analytics": [
+              {
+                "text": "田島39號今日列後備；仍屬大學特別指定學生，2028正式加盟內定，不能把入後備當作已完成職業首戰。",
+                "kind": "fact",
+                "as_of": "2026-12-12",
+                "sources": [
+                  {
+                    "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                    "label": "J.League・12月12日正式正選／全後備／六名球證",
+                    "accessed_at": "2026-12-12"
+                  },
+                  {
+                    "url": "https://www.zelvia.co.jp/news/news-369658/",
+                    "label": "町田官方・2028年1月加盟內定及特別指定",
+                    "accessed_at": "2026-12-06",
+                    "published_at": "2026-12-04"
+                  },
+                  {
+                    "url": "https://toin.ac.jp/univ/info/news/2026-12-08/37108/",
+                    "label": "桐蔭橫濱大學廣報・法學部三年級及特別指定",
+                    "accessed_at": "2026-12-10",
+                    "published_at": "2026-12-08"
                   }
                 ]
               }
@@ -5813,28 +7444,92 @@
       },
       "rotation_notes": [
         {
-          "text": "12月9日天皇盃3–2東京綠茵晉級：白崎44分鐘、松尾53分鐘、昌子66分鐘入球，90分鐘完場，無加時或互射12碼。",
+          "text": "正式選拔已確認；今日正選及後備按12月9日盃賽分鐘由少至多列。前仗J1另欄，0分鐘不等於已確認體能充足。",
           "kind": "fact",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-12",
           "sources": [
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+              "label": "J.League・12月12日正式正選／全後備／六名球證",
+              "accessed_at": "2026-12-12"
+            },
             {
               "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
               "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
               "accessed_at": "2026-12-10",
               "published_at": "2026-12-09"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120602/",
+              "label": "J.League・本會前一仗J1",
+              "accessed_at": "2026-12-10"
             }
           ]
         }
-      ]
+      ],
+      "formation": {
+        "shape": "3-4-2-1",
+        "label": "J.League官方本場陣式；位置可隨比賽變化",
+        "as_of": "2026-12-12",
+        "players": [
+          {
+            "number": "99",
+            "name": "泰迪・恩基"
+          },
+          {
+            "number": "14",
+            "name": "松尾佑介"
+          },
+          {
+            "number": "20",
+            "name": "西村拓真"
+          },
+          {
+            "number": "7",
+            "name": "相馬勇紀"
+          },
+          {
+            "number": "16",
+            "name": "前寬之"
+          },
+          {
+            "number": "31",
+            "name": "尼達・拉維"
+          },
+          {
+            "number": "6",
+            "name": "望月亨利海輝"
+          },
+          {
+            "number": "50",
+            "name": "岡村大八"
+          },
+          {
+            "number": "24",
+            "name": "金眠泰"
+          },
+          {
+            "number": "3",
+            "name": "昌子源"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+            "label": "J.League・12月12日正式正選／全後備／六名球證",
+            "accessed_at": "2026-12-12"
+          }
+        ]
+      }
     }
   },
   "standings": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-12 賽前；聯賽至12月6日",
     "sources": [
       {
         "url": "https://www.jleague.jp/j1/standings/",
-        "label": "J.League・12月10日讀取完整20隊排名榜，聯賽至12月6日",
-        "accessed_at": "2026-12-10"
+        "label": "J.League・12月12日賽前完整20隊榜；聯賽至12月6日",
+        "accessed_at": "2026-12-12"
       }
     ],
     "rows": [
@@ -6123,6 +7818,34 @@
   },
   "quote_events": [
     {
+      "date": "2026-12-11",
+      "title": "前日官方訪問・本場計劃",
+      "entries": [
+        {
+          "team_slug": "cerezo-osaka",
+          "speaker": "柏保路・馬真",
+          "role": "監督",
+          "category": "upcoming",
+          "published_at": "2026-12-11",
+          "context": "pre_match",
+          "outlet": "櫻花官方",
+          "url": "https://www.cerezo.jp/news/2026-1211-1900/",
+          "paraphrase_zh": "不打算像鹿島一仗後退死守，希望在前場搶回球權；沒有傳統9號支點，已演練另一種進攻。旅途與恢復後，真正備戰只有賽前一天。"
+        },
+        {
+          "team_slug": "cerezo-osaka",
+          "speaker": "畠中槙之輔",
+          "role": "球員",
+          "category": "upcoming",
+          "published_at": "2026-12-11",
+          "context": "pre_match",
+          "outlet": "櫻花官方",
+          "url": "https://www.cerezo.jp/news/2026-1211-1900/",
+          "paraphrase_zh": "時間不足不是藉口，要把可做的盡力做好；可用溝通幫助跨位置踢中場的隊友。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "title": "櫻花官方盃賽回顧・12月10日發布",
       "entries": [
@@ -6233,7 +7956,7 @@
     }
   ],
   "quote_status": {
-    "text": "已讀12月10日櫻花官方完整盃賽回顧、12月9日町田賽後訪問及12月8日櫻花賽前發言。櫻花本次新增教練與登里具名發言；腳部受傷說明不代表櫻川週六確定缺席。",
+    "text": "新增12月11日櫻花馬真／畠中前日完整訪問；保留12月10日回顧及町田12月9日賽後具名發言，日期各自標明。",
     "kind": "fact",
     "as_of": "2026-12-10",
     "sources": [
@@ -6259,18 +7982,24 @@
         "label": "櫻花官方・12月10日鹿島戰完整回顧",
         "published_at": "2026-12-10",
         "accessed_at": "2026-12-10"
+      },
+      {
+        "url": "https://www.cerezo.jp/news/2026-1211-1900/",
+        "label": "櫻花官方・12月11日前日馬真／畠中訪問",
+        "accessed_at": "2026-12-12",
+        "published_at": "2026-12-11"
       }
     ]
   },
   "preair_readiness": {
     "stage": "review_required",
-    "checked_at": "2026-12-10T00:56:18.881010+00:00",
-    "reason": "12月10日已反映盃賽；前田生日來源衝突、12月11日青年實際分鐘及12月12日正式選拔／球證仍有具名限制，不能聲稱final。"
+    "checked_at": "2026-12-12T03:38:53.195047+00:00",
+    "reason": "正式選拔37人及球證已核；全登錄前田生日矛盾、全11場判給12碼總數及個別未入選原因仍有明確限制。賽日實頁與平板核對於發布後另記，不倒填。"
   },
   "player_card_qa": {
     "schema_version": 1,
     "status": "needs_remediation",
-    "registration_snapshot": "data/registration-audits/2026-12-10-cerezo-osaka-machida.json",
+    "registration_snapshot": "data/registration-audits/2026-12-12-cerezo-osaka-machida.json",
     "preliminary": {
       "status": "needs_remediation",
       "checked_at": "2026-12-10T00:46:21.985562+00:00",
@@ -6347,10 +8076,11 @@
       "audit_report": "data/registration-audits/2026-12-10-cerezo-osaka-machida-card-qa.json"
     },
     "matchday": {
-      "status": "not_yet_due",
-      "note": "等待12月12日官方選拔；不以最新一仗當本場名單。"
+      "status": "in_progress",
+      "checked_at": "2026-12-12T03:38:53.195047+00:00",
+      "note": "官方37人身份／卡／基本資料對帳完成；待本次發布後逐張實頁查閱記錄。"
     },
-    "stat_cutoff_note": "2026/27 J1截至12月5／6日，12月7日Football LAB更新18／17場；12月9日盃賽另列負荷，12月10日核對。",
+    "stat_cutoff_note": "12月12日重新讀取：Football LAB仍12月7日更新，櫻花18場、町田17場；聯盟個人現季出場與卡一致。天皇盃、U18分鐘另列。",
     "remediation_report": "docs/CEREZO_MACHIDA_PRELIMINARY_20261210.md",
     "early_audit": {
       "status": "completed_early_inventory_only",
@@ -6409,12 +8139,47 @@
     ],
     "sections": [
       {
+        "title": "正式人腳・壓迫與地面突破",
+        "paragraphs": [
+          {
+            "text": "馬真12月11日說不會延續鹿島戰退守：希望從前場搶回皮球；缺乏傳統9號支點，已準備沒有大中鋒的進攻。今日小見41號頂前，盧卡斯77號及阪田17號支援，可觀察壓迫與地面配合；後半是戰術觀察，不是賽果預測。",
+            "kind": "analysis",
+            "as_of": "2026-12-12",
+            "sources": [
+              {
+                "url": "https://www.cerezo.jp/news/2026-1211-1900/",
+                "label": "櫻花官方・12月11日前日馬真／畠中訪問",
+                "accessed_at": "2026-12-12",
+                "published_at": "2026-12-11"
+              },
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "text": "官方兩隊同為3-4-2-1；櫻花小見頂前，町田前線是泰迪・恩基99號、松尾14號及西村20號。白崎23號與下田18號今天列後備，不能沿用盃賽正選當本場陣容。",
+            "kind": "fact",
+            "as_of": "2026-12-12",
+            "sources": [
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "title": "盃賽後中2日・人腳與死球後點",
         "paragraphs": [
           {
-            "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。球會12月10日報告指櫻川所羅門腳部受傷，15分鐘由高中三年級的鹽尻哲平入替；未公布12月12日能否上陣。鹽尻84分鐘再被換走，原因未有可採正式說明。",
+            "text": "12月9日天皇盃作客鹿島0–2出局，90分鐘完場，無加時或互射12碼。球會12月10日報告指櫻川所羅門腳部受傷，15分鐘由高中三年級的鹽尻哲平入替；今日未列正選或後備；未公布更詳細診斷及復出日期。鹽尻84分鐘再被換走，原因未有可採正式說明。",
             "kind": "fact",
-            "as_of": "2026-12-10",
+            "as_of": "2026-12-12",
             "sources": [
               {
                 "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
@@ -6427,6 +8192,11 @@
                 "label": "櫻花官方・12月10日鹿島戰完整回顧",
                 "published_at": "2026-12-10",
                 "accessed_at": "2026-12-10"
+              },
+              {
+                "url": "https://www.jleague.jp/match/j1/2026/121202/lineup/",
+                "label": "J.League・12月12日正式正選／全後備／六名球證",
+                "accessed_at": "2026-12-12"
               }
             ]
           },
@@ -7890,64 +9660,64 @@
     "context_note": "櫻花聯賽盃已出局；町田進四強。12月9日天皇盃另項更新：櫻花作客鹿島0–2、16強出局；町田主場3–2東京綠茵、晉級八強，兩場均90分鐘完場。此結果不改聯賽盃晉級路線。 天皇盃八強已確認：町田12月23日主場對柏太陽王，町田GION Stadium，18:30 JST／17:30 HKT開球。這是天皇盃，不是聯賽盃四強或12月16日聯賽補賽。"
   },
   "coverage_gaps": [
-    "前田遼介生日官方個人頁8月13日與登錄／聯盟8月14日矛盾；TVB新顯示名與部分慣用腳未確認",
-    "12月12日正式正選、全後備及球證；主球證識別後另核歷史黃紅牌／12碼",
-    "12月11日櫻花U18附加賽實際名單及分鐘，可能影響青年負荷，不預填",
-    "賽日逐小時／球場天氣及最新專屬賽前訪問；現有全日區域預報不可冒充開球實測，櫻川腳部受傷後12月12日能否上陣、鹽尻84分鐘被換原因未公布"
+    "全登錄前田遼介生日來源仍有8月13／14日矛盾；今日未入選，保留人物未完成標籤。",
+    "小屋判給12碼9場二手樣本為0，尚欠10月31日及11月25日，不能聲稱全11場為0。",
+    "球會未公布部分未入選常規球員的本場具體原因；不推定休息。鹽尻12月9日84分鐘被換原因仍未公布。",
+    "當日區域逐3小時預報不是14:00球場實測。"
   ],
   "section_status": [
     {
       "id": "info",
-      "status": "partial",
-      "note": "播出／場地及全日區域預報已核；球證未公布，歷史另核，開球逐小時天氣另查"
+      "status": "reviewed",
+      "note": "六名球證及逐場歷史／區域天氣已核，12碼樣本限制明示"
     },
     {
       "id": "availability",
-      "status": "partial",
-      "note": "大畑聯盟停賽、櫻川腳部受傷已見官方回顧，週六出場未定；松尾菊池回歸有教練發言"
+      "status": "reviewed",
+      "note": "今日選拔及停賽明確；已知腳部傷情與未知缺席原因分開"
     },
     {
       "id": "rotation",
-      "status": "partial",
-      "note": "12月9日盃賽對前一仗聯賽逐人各990分鐘，中2日；12月11日青年另核"
+      "status": "reviewed",
+      "note": "11＋6／11＋9，0分鐘正選優先、未入選主力不自稱輪休；U18額外負荷已核"
     },
     {
       "id": "comparison",
-      "status": "partial",
-      "note": "近期／完整未來賽程已加入盃賽實際賽果；對賽範圍原樣保留"
+      "status": "reviewed",
+      "note": "最新兩場與完整未來賽程保留，未賽不填結果"
     },
     {
       "id": "logs",
-      "status": "partial",
-      "note": "完整20隊榜12月10日重新讀取、兩隊38輪及盃賽保留"
+      "status": "reviewed",
+      "note": "12月12日重讀完整20隊榜，數值不變，兩隊38輪及天皇盃八強保留"
     },
     {
       "id": "preview",
-      "status": "partial",
-      "note": "按中2日、大畑停賽、松尾回歸／後點對位更新；未推定正選"
+      "status": "reviewed",
+      "note": "正式兩隊3-4-2-1與馬真壓迫計劃，分析／事實分開"
     },
     {
       "id": "quotes",
-      "status": "partial",
-      "note": "新增12月10日櫻花完整回顧具名發言；保留12月9日黑田白崎"
+      "status": "reviewed",
+      "note": "12月11日前日教練及畠中發言已加入；舊聲音保留原日期"
     },
     {
       "id": "analytics",
-      "status": "partial",
-      "note": "正確球會獨立12月7日18／17場全項重建，盃賽不混入"
+      "status": "reviewed",
+      "note": "12月12日再讀兩隊獨立12月7日18／17場原樣本，數值未變"
     },
     {
       "id": "players",
-      "status": "partial",
-      "note": "62張逐卡基本與現季來源重核，61通過人物門檻；前田生日仍未解"
+      "status": "reviewed",
+      "note": "37名獲選卡身份及人物門檻全通過；全登錄前田DOB仍未完成"
     }
   ],
   "research_sweep": {
-    "checked_at": "2026-12-10",
-    "stage": "preliminary_review_required",
-    "baseline_commit": "88dc045a333892c6a32a3577e1e00aefe26c4d97",
-    "queue_note": "按兩個既有具名補修依次執行，舊58份研究保留；前田DOB矛盾不冒升verified。",
-    "next_required": "12月11日青年賽後重核；賽日正式選拔及全部卡實頁再核。",
+    "checked_at": "2026-12-12",
+    "stage": "matchday_review_required",
+    "baseline_commit": "4a757212b95123b05f01496b34c658df8e4bd26b",
+    "queue_note": "本次只核賽日登錄／選拔與match_week，不領取或完成球員傳記批次。",
+    "next_required": "本次發布後逐節／37卡實頁及平板驗證；前田DOB衝突仍需後續球會澄清。",
     "shared_machida_note": "本輪町田永久卡及12月9日比賽源檔可供12月16日重用；沒有改動其他比賽檔案。",
     "supplement_baseline_commit": "96ee3162e8658789a831448f57d1366494bba657",
     "supplement_note": "12月10日官方新回顧補櫻川腳部傷情、7人輪換／3-4-2-1／零射正及訪問；町田舊報道已含，僅加12月23日八強賽程。永久卡及排程無改動。"
