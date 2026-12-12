@@ -32,3 +32,13 @@
 初次內容驗證 `npm test` 123/123通過、一般validate 0 errors。新增4個賽日回歸檢查實際37人、全選拔卡深度、球證11場／12碼9場分樣本、無過期模板、青年及開場稿。原有測試只更新隨正式名單發布而失效的日期／選拔斷言，沒有削弱全人物或readiness gate。
 
 `preair_readiness.stage=review_required`、完整初審`needs_remediation`保持誠實，因前田DOB及12碼範圍等限制不能宣稱無缺口final。賽日37卡實頁與平板驗證在發布後另記；原初審資料指紋不倒填，本輪match_week改動由新賽日指紋追蹤。
+
+## 實際發布後驗證
+
+內容版commit `af2d77718a52991bca090a34194abe2cb987b83f`，Pages run `48926774732` 的validate與deploy均success。正式域名三份JSON（兩球會及本場）逐位元組與測試檔相同。由比賽03的今日正選／後備表抽取37個唯一連結，逐張開啟，37/37實見具名身份、身高體重、逐季履歷、近季統計及正確官方正選／後備標示，0個舊「正式名單尚未發表」提示。九節＋盃賽＋長稿共11頁均實際載入，無通用未公布選拔模板。
+
+長稿12個粗體題目、17.6px正文、34.32px行高、36.8px段距，桌面1348px無水平溢出；點「町田前線・松尾正選」可跳到正確段落並維持本場route。**指定平板600–1100px仍未完成實測**：現有CUA未提供viewport resize，縮放快捷鍵未改變CSS寬度，Chrome顯示設定頁遭URL政策拒絕。未以CSS檢查冒稱真機／平板通過，未繞過政策或要求用戶在開播前操作。
+
+`matchday.status=complete`僅指37名當日選拔及完整列名對帳／實頁核對。整體`preair_readiness`仍review_required；全登錄初審仍needs_remediation，未改前田標籤或原初審指紋。剩餘嚴格gate finding是原初審未完整、match_week導致舊初審指紋變更，以及未入選前田人物卡；並非仍欠37卡的當日實頁。詳見當日機讀審核與`rendered_cards`指紋。
+
+最後npm test仍123/123；match:ready嚴格exit 1有5項：初審未完整、兩會原初審指紋變更、前田全名單人物缺口，及刻意未宣稱final的review_required記錄。37卡選拔、實頁及六職球證檢查無失敗。沒有改validator來換取綠燈。
