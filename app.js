@@ -213,7 +213,7 @@ function renderPerson(data, item) {
   const team = data.team;
   const calculatedAge = item.season_start_age ?? ageOn(item.dob);
   const career = careerRows(item);
-  const honors = item.honors || [];
+  const honors = (item.honors || []).map(h => typeof h === 'string' ? h : [h?.year, h?.title || h?.text, h?.notes].filter(v => typeof v === 'string' || typeof v === 'number').join(' · ')).filter(Boolean);
   const milestones = item.milestones || [];
   const traits = item.tactical_traits || [];
   const sources = item.sources || [];
