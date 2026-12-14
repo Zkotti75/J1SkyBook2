@@ -1,0 +1,1290 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-14",
+  "baseline_commit": "da7e0f69e3eac3fcbc05654a56c236e0d261df20",
+  "editorial_mode": "人工有來源摘選，未接駁自動生成。缺乏同季／同賽事／位置組及足夠樣本支持的突出指標不展示。",
+  "fixtures": {
+    "2026-12-16-kashima-machida": {
+      "prior": {
+        "kashima": {
+          "date": "2026-12-13",
+          "opponent": "廣島三箭",
+          "competition": "J1",
+          "sources": [
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121305/lineup/",
+              "label": "J.League・12月13日鹿島正選／後備／換人",
+              "accessed_at": "2026-12-14"
+            },
+            {
+              "url": "https://www.antlers.co.jp/blogs/games/20260616133047",
+              "label": "鹿島官方・12月13日戰報及鬼木達／早川友基／小川諒也發言",
+              "accessed_at": "2026-12-14"
+            },
+            {
+              "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/m74.pdf",
+              "label": "JFA・12月9日鹿島2–0櫻花正式記錄",
+              "accessed_at": "2026-12-12"
+            }
+          ],
+          "starters": [
+            "kashima:1632225",
+            "kashima:1500256",
+            "kashima:1640644",
+            "kashima:1647819",
+            "kashima:1300052",
+            "kashima:1650728",
+            "kashima:1100202",
+            "kashima:1639137",
+            "kashima:1629407",
+            "kashima:1600257",
+            "kashima:1400359"
+          ],
+          "players": {
+            "kashima:1632225": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kashima:1301053": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1625413": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1604671": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 20,
+              "on": 70,
+              "off": null
+            },
+            "kashima:1614200": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1400757": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1500256": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kashima:1650728": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 82,
+              "on": null,
+              "off": 82
+            },
+            "kashima:1600257": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 82,
+              "on": null,
+              "off": 82
+            },
+            "kashima:1100202": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kashima:1603090": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1624342": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1632263": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 8,
+              "on": 82,
+              "off": null
+            },
+            "kashima:1639137": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 70,
+              "on": null,
+              "off": 70
+            },
+            "kashima:1636260": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1618487": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1640644": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 82,
+              "on": null,
+              "off": 82
+            },
+            "kashima:1639689": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1500561": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1629407": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kashima:1646893": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1400087": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1646924": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 8,
+              "on": 82,
+              "off": null
+            },
+            "kashima:1645030": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1644451": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1644450": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1647819": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kashima:1400080": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 8,
+              "on": 82,
+              "off": null
+            },
+            "kashima:1400359": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 61,
+              "on": null,
+              "off": 61
+            },
+            "kashima:1646908": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1646906": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1646909": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1646898": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1646914": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1646927": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1646925": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kashima:1300052": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kashima:1646090": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 29,
+              "on": 61,
+              "off": null
+            }
+          },
+          "minutes_definition": "90分鐘名義時間，不含補時；有上陣與0分鐘分開。"
+        },
+        "machida": {
+          "date": "2026-12-12",
+          "opponent": "大阪櫻花",
+          "competition": "J1",
+          "sources": [
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/121202/",
+              "label": "J.League・12月12日櫻花1–2町田正式賽果及逐球紀錄",
+              "accessed_at": "2026-12-12"
+            },
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120602/",
+              "label": "J.League・本會前一仗J1",
+              "accessed_at": "2026-12-10"
+            }
+          ],
+          "starters": [
+            "machida:1602204",
+            "machida:1500301",
+            "machida:1500538",
+            "machida:1100212",
+            "machida:1635501",
+            "machida:1400075",
+            "machida:1640980",
+            "machida:1604777",
+            "machida:1626167",
+            "machida:1500452",
+            "machida:1656011"
+          ],
+          "players": {
+            "machida:1602204": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1658865": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1100212": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1624302": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 0,
+              "on": 90,
+              "off": null
+            },
+            "machida:1645998": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1635501": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 83,
+              "on": null,
+              "off": 83
+            },
+            "machida:1604777": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1607204": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 26,
+              "on": 64,
+              "off": null
+            },
+            "machida:1600008": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:900072": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1626167": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 45,
+              "on": null,
+              "off": 45
+            },
+            "machida:1300318": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 45,
+              "on": 45,
+              "off": 90
+            },
+            "machida:1400075": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1400049": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 45,
+              "on": 45,
+              "off": null
+            },
+            "machida:1500452": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 64,
+              "on": null,
+              "off": 64
+            },
+            "machida:1200059": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1500538": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1650543": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1641608": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1640980": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 45,
+              "on": null,
+              "off": 45
+            },
+            "machida:1629442": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1654126": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1500301": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1648369": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1657457": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1651511": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1627745": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1643521": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1656011": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1648155": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 7,
+              "on": 83,
+              "off": null
+            },
+            "machida:1659287": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            }
+          },
+          "minutes_definition": "90分鐘名義時間，不含補時；有上陣與0分鐘分開。"
+        }
+      },
+      "replay": {},
+      "season_cutoff": "2026-12-14"
+    },
+    "2026-12-12-cerezo-osaka-machida": {
+      "prior": {
+        "cerezo-osaka": {
+          "date": "2026-12-09",
+          "opponent": "鹿島鹿角",
+          "competition": "天皇盃",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m74.html",
+              "label": "JFA・12月9日鹿島2–0櫻花正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120505/",
+              "label": "J.League・本會前一仗J1",
+              "accessed_at": "2026-12-10"
+            }
+          ],
+          "starters": [
+            "cerezo-osaka:1611147",
+            "cerezo-osaka:1658776",
+            "cerezo-osaka:1626010",
+            "cerezo-osaka:1635585",
+            "cerezo-osaka:1635375",
+            "cerezo-osaka:1624315",
+            "cerezo-osaka:900097",
+            "cerezo-osaka:1600232",
+            "cerezo-osaka:1627553",
+            "cerezo-osaka:1629394",
+            "cerezo-osaka:1642028"
+          ],
+          "players": {
+            "cerezo-osaka:1624840": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1300080": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1611147": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1646291": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1624315": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1500812": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 14,
+              "on": 76,
+              "off": null
+            },
+            "cerezo-osaka:900097": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1658776": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 76,
+              "on": null,
+              "off": 76
+            },
+            "cerezo-osaka:1626010": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1635585": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1651719": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1200623": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1627553": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1635375": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1600232": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 76,
+              "on": null,
+              "off": 76
+            },
+            "cerezo-osaka:600064": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1626013": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1642028": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 84,
+              "on": null,
+              "off": 84
+            },
+            "cerezo-osaka:1640497": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 14,
+              "on": 76,
+              "off": null
+            },
+            "cerezo-osaka:1630179": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1605304": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1656065": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 69,
+              "on": 15,
+              "off": 84
+            },
+            "cerezo-osaka:1631738": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1624314": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 6,
+              "on": 84,
+              "off": null
+            },
+            "cerezo-osaka:1629394": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 15,
+              "on": null,
+              "off": 15
+            },
+            "cerezo-osaka:1650806": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1646038": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1632203": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 6,
+              "on": 84,
+              "off": null
+            },
+            "cerezo-osaka:1656841": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1658778": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "cerezo-osaka:1659461": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            }
+          },
+          "minutes_definition": "90分鐘名義時間，不含補時；有上陣與0分鐘分開。"
+        },
+        "machida": {
+          "date": "2026-12-09",
+          "opponent": "東京綠茵",
+          "competition": "天皇盃",
+          "sources": [
+            {
+              "url": "https://jfa.jp/match/emperorscup_2026/match_page/m77.html",
+              "label": "JFA・12月9日町田3–2東京綠茵正式賽表",
+              "accessed_at": "2026-12-10",
+              "published_at": "2026-12-09"
+            },
+            {
+              "url": "https://www.jleague.jp/match/j1/2026/120602/",
+              "label": "J.League・本會前一仗J1",
+              "accessed_at": "2026-12-10"
+            }
+          ],
+          "starters": [
+            "machida:1602204",
+            "machida:1635501",
+            "machida:1500538",
+            "machida:1100212",
+            "machida:1654126",
+            "machida:1640980",
+            "machida:1400049",
+            "machida:1604777",
+            "machida:1200059",
+            "machida:1607204",
+            "machida:1656011"
+          ],
+          "players": {
+            "machida:1602204": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1658865": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1100212": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 87,
+              "on": null,
+              "off": 87
+            },
+            "machida:1624302": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 3,
+              "on": 87,
+              "off": null
+            },
+            "machida:1645998": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1635501": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1604777": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1607204": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 80,
+              "on": null,
+              "off": 80
+            },
+            "machida:1600008": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:900072": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1626167": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 45,
+              "on": 45,
+              "off": null
+            },
+            "machida:1300318": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 21,
+              "on": 69,
+              "off": null
+            },
+            "machida:1400075": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1400049": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1500452": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 10,
+              "on": 80,
+              "off": null
+            },
+            "machida:1200059": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1500538": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "machida:1650543": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1641608": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1640980": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 45,
+              "on": null,
+              "off": 45
+            },
+            "machida:1629442": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1654126": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 45,
+              "on": null,
+              "off": 45
+            },
+            "machida:1500301": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 45,
+              "on": 45,
+              "off": null
+            },
+            "machida:1648369": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1657457": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1651511": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1627745": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1643521": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1656011": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 69,
+              "on": null,
+              "off": 69
+            },
+            "machida:1648155": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "machida:1659287": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            }
+          },
+          "minutes_definition": "90分鐘名義時間，不含補時；有上陣與0分鐘分開。"
+        }
+      },
+      "replay": {
+        "machida": [
+          {
+            "minute": 45,
+            "out": "machida:1626167",
+            "in": "machida:1300318",
+            "kind": "official-replay"
+          },
+          {
+            "minute": 45,
+            "out": "machida:1640980",
+            "in": "machida:1400049",
+            "kind": "official-replay"
+          },
+          {
+            "minute": 64,
+            "out": "machida:1500452",
+            "in": "machida:1607204",
+            "kind": "official-replay"
+          },
+          {
+            "minute": 83,
+            "out": "machida:1635501",
+            "in": "machida:1648155",
+            "kind": "official-replay"
+          },
+          {
+            "minute": 90,
+            "out": "machida:1300318",
+            "in": "machida:1624302",
+            "kind": "official-replay"
+          }
+        ]
+      },
+      "season_cutoff": "2026-12-11",
+      "replay_note": "12月12日官方重播：米切爾・杜克半場換入，45分鐘、48及63分鐘兩球；菊池大衛流帆90分鐘入場，0名義分鐘仍是後備上陣。",
+      "replay_source": "https://www.jleague.jp/match/j1/2026/121202/"
+    }
+  },
+  "highlights": {
+    "kashima:1646924": {
+      "facts": [
+        {
+          "text": "吉田湊海12月9日天皇盃18分鐘入球，連續兩次該盃出場都有入球；鬼木達賽前已指定其線間接應為關鍵。",
+          "source": "https://www.antlers.co.jp/blogs/games/20261015185651",
+          "label": "鹿島官方・12月9日賽後訪問",
+          "as_of": "2026-12-14"
+        }
+      ]
+    },
+    "kashima:1647819": {
+      "facts": [
+        {
+          "text": "元砂晏翔仁・烏迪巴12月7日U17世界盃八強對法國任日本隊長；13日已在鹿島對廣島正選90分鐘，並非聯賽首演。",
+          "source": "https://www.jfa.jp/national_team/u17_2026/u17_worldcup2026/final/match_page/m98.html",
+          "label": "JFA・12月7日正式紀錄；J.League・12月13日",
+          "as_of": "2026-12-14"
+        }
+      ]
+    },
+    "kashima:1600257": {
+      "facts": [
+        {
+          "text": "李奧施亞拉12月10日訪問說，巴西家人以往一年只看到幾場J.League。Canal Zico 10本季第12輪起直播鹿島主客常規J1，僅限巴西。",
+          "source": "https://www.soccer-king.jp/news/japan/jl/20261210/2234151.html",
+          "label": "Soccer King・12月10日；鹿島10月22日公告",
+          "as_of": "2026-12-14"
+        }
+      ]
+    },
+    "machida:1300318": {
+      "facts": [
+        {
+          "text": "米切爾・杜克12月12日半場入場，48及63分鐘連入兩球；先執恩基頭槌後鬆動球，再頂入望月亨利海輝右路傳中。",
+          "source": "https://www.zelvia.co.jp/match/game/353006/?report=true",
+          "label": "町田官方・12月12日賽後訪問",
+          "as_of": "2026-12-14"
+        }
+      ]
+    }
+  }
+}
