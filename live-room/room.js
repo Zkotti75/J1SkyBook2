@@ -2,7 +2,7 @@ import {playerKey,revision,initialState,loadState,movePlayer,undo,checkpoint,onP
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const json=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error(`${path}：HTTP ${r.status}`);return r.json();};
 const statusText={'starter':'正選','sub':'後備上陣','unused':'未用後備','not-selected':'未入選','unknown':'公開紀錄不足，身份未明'};
-let index,research,fixture,match,clubs,rosters,people,official,work,editingClub,loadToken=0,storageOK=true;
+let index,research,manifest,fixture,match,clubs,rosters,people,official,work,editingClub,loadToken=0,storageOK=true;
 const storageKey=()=>`skybook:live-room:v1:${fixture.file}`;
 const name=id=>people[id]?.name_zh||people[id]?.name_ja||id;
 const option=(id)=>`<option value="${esc(id)}">#${esc(people[id].number??'二種')} ${esc(name(id))}</option>`;
@@ -50,4 +50,4 @@ function quick(id){
 $('#close-quick').onclick=()=>$('#quick').close();$('#close-editor').onclick=()=>$('#editor').close();$('#cancel-reset').onclick=()=>$('#reset').close();
 $('#confirm-reset').onclick=()=>{const n=checkpoint(work);Object.assign(n,{selections:structuredClone(official),revision:revision(official),manual:false,events:[]});work=n;persist();$('#reset').close();render();};
 $('#edit-form').onsubmit=e=>{e.preventDefault();try{if(work.events.length)throw Error('已有比賽換人紀錄。請先復原換人或重設，再編輯開場名單。');const fd=new FormData(e.target);work=movePlayer(work,editingClub,fd.get('player'),fd.get('zone'),fd.get('replace'),fd.get('removed'));persist();$('#editor').close();render();}catch(e){$('#edit-error').textContent=e.message;}};
-try{[index,research]=await Promise.all([json('../data/matches/index.json'),json('research.json')]);$('#fixture').innerHTML=index.fixtures.map(f=>`<option value="${esc(f.file)}">${esc(f.date)} ${esc(f.home)} 對 ${esc(f.away)}</option>`).join('');$('#fixture').onchange=()=>load($('#fixture').value);await load((new URLSearchParams(location.search).get('fixture')||'')+'.json');}catch(e){$('#room').textContent='載入失敗：'+e.message;}
+try{[index,research,manifest]=await Promise.all([json('../data/matches/index.json'),json('research.json'),json('../data/teams.json')]);$('#fixture').innerHTML=index.fixtures.map(f=>`<option value="${esc(f.file)}">${esc(f.date)} ${esc(manifest.teams.find(t=>t.slug===f.home)?.name_zh||f.home)} 對 ${esc(manifest.teams.find(t=>t.slug===f.away)?.name_zh||f.away)}</option>`).join('');$('#fixture').onchange=()=>load($('#fixture').value);await load((new URLSearchParams(location.search).get('fixture')||'')+'.json');}catch(e){$('#room').textContent='載入失敗：'+e.message;}
