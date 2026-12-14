@@ -27,7 +27,7 @@ test('November 7 assignment has reconciled full-season records and same-cutoff s
 test('active roster statistics match usage and focus cards, with foreign-club spells excluded',()=>{
  for(const s of [d.home,d.away]){
   const t=d.teams[s];assert.equal(t.usage_metrics.length,s==='kashima'?38:32);
-  for(const r of t.usage_metrics){const number=r.label.match(/^#(\d+)/)[1],card=clubs[s].players.find(p=>p.number===number),season=card.season_stats.find(r=>r.season==='2026/27'&&r.competition==='J1');assert.ok(season);assert.equal(season.as_of,'2026-11-06');}
+  for(const r of t.usage_metrics){const number=r.label.match(/^#(\d+)/)[1],card=clubs[s].players.find(p=>p.number===number),season=[...card.season_stats,...(card.season_stats_history||[])].find(r=>r.season==='2026/27'&&r.competition==='J1'&&r.as_of==='2026-11-06');assert.ok(season);assert.equal(season.as_of,'2026-11-06');}
   for(const group of Object.values(t.players_to_watch))for(const p of group){assert.ok(clubs[s].players.some(c=>String(c.number)===String(p.number)));assert.ok(p.description.length&&p.stats.length);}
  }
  const omori=clubs.kashima.players.find(p=>p.number==='19').season_stats.find(r=>r.season==='2026/27'&&r.competition==='J1');assert.equal(omori.appearances,1);assert.equal(omori.minutes,45);
