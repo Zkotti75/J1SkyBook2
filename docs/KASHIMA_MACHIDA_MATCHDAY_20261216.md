@@ -46,3 +46,15 @@ Live Room讀同一dossier的confirmed XI／bench；沒有改其程式、資料�
 - https://fortwelve.jp/shushin/akihiko-ikeuchi/
 - https://data.j-league.or.jp/SFMS02/?match_card_id=34686 （其他13份ID見上及dossier）
 - https://www.mapion.co.jp/weather/spot/ILSP0000000165_ipclm/
+
+## 部署及逐頁／逐卡實頁結果
+
+第一輪正式內容提交`326cdf9295a3f7e01b1fa75eaf7d46f4f0a448ea`，Pages run `49756322423` validate及deploy均success。從原賽事入口實見全部11分頁，無object／undefined及通用待核模板；40個正式選拔卡從rotation實際連結逐一打開，h2完整姓名對上，生日／身高體重／逐季生涯／有日期統計全可見。40個Live Room速覽同樣全數通過。
+
+實測較新官方來源保護：部署前由舊空名單加早川友基一人，部署後按檢查來源仍維持該1人工作名單並顯示新官方40人；只復原本次QA操作，再刷新得雙方11＋9。沒有清除任何原有工作資料或重設其他fixture。原12日歷史頁選單及路由仍開到正確標題。Live Room程式及兩個舊renderer完全未改。
+
+實見12段加長稿粗體題目，字體17.6px、行高34.32px、段距36.8px。實際CSS viewport1348px／scrollWidth1348px；CUA沒有resize capability，600–1100px精確平板尺寸未核實，不能用CSS或截圖裁切代替。
+
+逐頁核對捕捉到鹿島負荷note有一處「本場名單未出」舊句，已改為正式11＋9已核，其他逐人分鐘／排序未變。證據另存`2026-12-16-kashima-machida-live.json`，含40卡／球會／app.js指紋與查閱時間；`matchday.status=complete`，保留既有preliminary真實14日完成時間。
+
+cards:qa全69現役內容與40入選身份／傳記／實頁皆通過，仍僅1個既有提示：按要求保留的荒木遼太郎離隊卡在current list外。故overall維持needs_remediation／review_required，沒有假宣稱machine final PASS，亦不刪卡／偽列現役／重蓋renderer指紋。17:45 HKT前可用的實際40人資料與這個歷史卡提示分開交接。
