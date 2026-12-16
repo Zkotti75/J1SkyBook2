@@ -28,8 +28,8 @@ test('historical replay keeps Duke halftime entry and Kikuchi actual 90th-minute
  const original=JSON.parse(fs.readFileSync(new URL('../data/matches/2026-12-12-cerezo-osaka-machida.json',import.meta.url)));const club=JSON.parse(fs.readFileSync(new URL('../data/clubs/machida.json',import.meta.url)));const key=n=>playerKey('machida',club.players.find(p=>p.number===String(n)));
  let s=initialState({machida:{starters:original.teams.machida.lineup.starters.map(p=>key(p.number)),bench:original.teams.machida.lineup.bench.map(p=>key(p.number))}});const xi=[...s.selections.machida.starters];for(const e of r)s=logSub(s,{...e,club:'machida'});assert.deepEqual(s.selections.machida.starters,xi);assert.equal(onPitch(s,'machida').length,11);
 });
-test('curated records cover complete prior squads with traceable sources, no future XI is fabricated, existing renderers untouched',()=>{
+test('curated records cover complete prior squads with traceable sources, confirmed game-day XI is sourced, existing renderers untouched',()=>{
  for(const [file,f] of Object.entries(data.fixtures)){for(const [club,p] of Object.entries(f.prior)){assert.equal(p.starters.length,11);assert.ok(p.sources.every(s=>s.url&&s.accessed_at));for(const [id,row] of Object.entries(p.players)){assert.ok(id.startsWith(club+':'));assert.equal(typeof row.selected,'boolean');assert.ok(Number.isFinite(row.minutes));}}}
  for(const h of Object.values(data.highlights)){assert.ok(h.facts.length<=2);for(const f of h.facts)assert.ok(f.source&&f.as_of);}
- const m=JSON.parse(fs.readFileSync(new URL('../data/matches/2026-12-16-kashima-machida.json',import.meta.url)));for(const t of Object.values(m.teams)){assert.equal(t.lineup.status,'unannounced');assert.equal(t.lineup.starters.length,0);}
+ const m=JSON.parse(fs.readFileSync(new URL('../data/matches/2026-12-16-kashima-machida.json',import.meta.url)));for(const t of Object.values(m.teams)){assert.equal(t.lineup.status,'confirmed');assert.equal(t.lineup.starters.length,11);assert.equal(t.lineup.bench.length,9);}
 });
