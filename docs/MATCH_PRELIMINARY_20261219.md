@@ -82,3 +82,12 @@
 - 本場維持preair_readiness.review_required、player_card_qa.needs_remediation。需賽日再核正式XI／後備、晚增名單、球證歷史及逐卡實頁；不創建排程。
 - club strict：神戶0 errors／2 incomplete warnings；橫濱35 errors／13 warnings（具名舊生涯行、來源與人物補修），不能稱strict全綠。
 - app.js／match.js與備份ref保持不變；舊12月12日及16日dossier不改。生產Pages及實際入口證據在下方完成後追加。
+
+## 首次實頁覆核與修正
+
+- `fad8f5a` 生產Pages `49942782688` 的 validate／deploy 均成功。從實際match入口開完11分頁，95個不同永久卡連結逐一開啟，全部見正確姓名、體格、生涯表與14日球季截點；33張呈現誠實未完成標籤，不等同其餘全部符合嚴格傳記。
+- 實頁發現Live Room只讀registration_audit.players，原分拆unnumbered導致只見神戶40人。將本場59人全放同一完整players清單；不改room.js、app.js或match.js，保留原fixture／override。新增actual loader roster回歸測試。
+- 09焦點新晉欄使用renderer實際youth key；逐人補現有來源的統計與解讀，移除空stats／analytics導致的通用待核實框，不改真實未知或biography標籤。
+- 神戶天皇盃加時／互射12碼與未來賽程條件改用實際note欄顯示；橫濱球會OTHER不再被推斷成中立場，另按JFA確認9日客場與23日八強。
+- 瀏覽器實際viewport為1363×936，沒有可用resize能力；放大快捷鍵未改變CSS寬度並已還原。實見長稿17.6px／31.68px行高、12段粗體掃讀題目、無整頁水平溢出、題目跳轉可用；未聲稱完成600–1100px實機平板測試。
+- 獨立Validate SkyBook data workflow在既有Urawa strict的9項生涯／重複文字錯誤失敗；本次production Pages成功，不稱所有workflows全綠。
