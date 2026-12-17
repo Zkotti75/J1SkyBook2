@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-17",
   "baseline_commit": "da7e0f69e3eac3fcbc05654a56c236e0d261df20",
   "editorial_mode": "人工有來源摘選，未接駁自動生成。缺乏同季／同賽事／位置組及足夠樣本支持的突出指標不展示。",
   "fixtures": {
@@ -1243,6 +1243,829 @@
       "season_cutoff": "2026-12-11",
       "replay_note": "12月12日官方重播：米切爾・杜克半場換入，45分鐘、48及63分鐘兩球；菊池大衛流帆90分鐘入場，0名義分鐘仍是後備上陣。",
       "replay_source": "https://www.jleague.jp/match/j1/2026/121202/"
+    },
+    "2026-12-19-kobe-yokohama-fm": {
+      "season_cutoff": "2026-12-14",
+      "prior": {
+        "kobe": {
+          "starters": [
+            "kobe:500796",
+            "kobe:1639102",
+            "kobe:1501592",
+            "kobe:1607193",
+            "kobe:1300486",
+            "kobe:1504442",
+            "kobe:1646558",
+            "kobe:1604106",
+            "kobe:1000640",
+            "kobe:1636320",
+            "kobe:1627565"
+          ],
+          "players": {
+            "kobe:1503034": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1100216": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1650731": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1632761": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:500796": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kobe:1658206": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1655774": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1639102": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kobe:1501592": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kobe:1607193": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kobe:1650732": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:800567": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1101309": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1607075": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 10,
+              "on": 80,
+              "off": null
+            },
+            "kobe:1643180": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1643193": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1651943": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1659480": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1657717": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1657718": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1655768": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1658205": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1655764": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1611254": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 19,
+              "on": 71,
+              "off": null
+            },
+            "kobe:1504456": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 19,
+              "on": 71,
+              "off": null
+            },
+            "kobe:1000053": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1300486": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 80,
+              "on": null,
+              "off": 80
+            },
+            "kobe:1504442": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 86,
+              "on": null,
+              "off": 86
+            },
+            "kobe:1100860": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1503650": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1646558": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kobe:1632201": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1646560": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 4,
+              "on": 86,
+              "off": null
+            },
+            "kobe:1632421": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1640481": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1636947": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1653834": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1656854": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1656855": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1658208": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1658207": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1655766": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1658204": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1659479": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1659478": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1655771": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1648381": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1604106": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 71,
+              "on": null,
+              "off": 71
+            },
+            "kobe:900142": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1000640": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 71,
+              "on": null,
+              "off": 71
+            },
+            "kobe:1612696": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1636320": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 71,
+              "on": null,
+              "off": 71
+            },
+            "kobe:1601839": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 19,
+              "on": 71,
+              "off": null
+            },
+            "kobe:1631766": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1654743": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1648380": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1653087": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "kobe:1627565": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "kobe:1655772": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            }
+          },
+          "date": "2026-12-12",
+          "opponent": "清水心跳",
+          "competition": "J1",
+          "minutes_definition": "90分鐘名義時間，不含補時；入替有上陣與0分鐘分開。未入20人只記未入選，不推定原因。",
+          "sources": [
+            {
+              "label": "神戶官方・12月12日清水3–2神戶完整記錄",
+              "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261212&type=detail",
+              "accessed_at": "2026-12-17",
+              "published_at": "2026-12-12"
+            }
+          ]
+        },
+        "yokohama-fm": {
+          "starters": [
+            "yokohama-fm:700801",
+            "yokohama-fm:1637156",
+            "yokohama-fm:1631768",
+            "yokohama-fm:1653371",
+            "yokohama-fm:1634319",
+            "yokohama-fm:1651575",
+            "yokohama-fm:1639094",
+            "yokohama-fm:1637709",
+            "yokohama-fm:1400045",
+            "yokohama-fm:1634323",
+            "yokohama-fm:1630058"
+          ],
+          "players": {
+            "yokohama-fm:1400253": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1605619": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:700801": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1657460": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1659266": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1637156": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1504374": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1650799": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1631700": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1000273": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1631768": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1643434": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1600663": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1653371": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1653373": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1659407": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1200129": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 21,
+              "on": 69,
+              "off": null
+            },
+            "yokohama-fm:1607292": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1601786": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 12,
+              "on": 78,
+              "off": null
+            },
+            "yokohama-fm:1631771": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1651575": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1635326": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 12,
+              "on": 78,
+              "off": null
+            },
+            "yokohama-fm:1400045": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 66,
+              "on": null,
+              "off": 66
+            },
+            "yokohama-fm:1639094": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 69,
+              "on": null,
+              "off": 69
+            },
+            "yokohama-fm:1656651": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1626015": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 24,
+              "on": 66,
+              "off": null
+            },
+            "yokohama-fm:1630058": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 90,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1632280": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1637709": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 78,
+              "on": null,
+              "off": 78
+            },
+            "yokohama-fm:1656001": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1100118": {
+              "started": false,
+              "appeared": true,
+              "selected": true,
+              "minutes": 24,
+              "on": 66,
+              "off": null
+            },
+            "yokohama-fm:1634319": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 78,
+              "on": null,
+              "off": 78
+            },
+            "yokohama-fm:1652700": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1652657": {
+              "started": false,
+              "appeared": false,
+              "selected": true,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1639201": {
+              "started": false,
+              "appeared": false,
+              "selected": false,
+              "minutes": 0,
+              "on": null,
+              "off": null
+            },
+            "yokohama-fm:1634323": {
+              "started": true,
+              "appeared": true,
+              "selected": true,
+              "minutes": 66,
+              "on": null,
+              "off": 66
+            }
+          },
+          "date": "2026-12-13",
+          "opponent": "長崎成功丸",
+          "competition": "J1",
+          "minutes_definition": "90分鐘名義時間，不含補時；入替有上陣與0分鐘分開。未入20人只記未入選，不推定原因。",
+          "sources": [
+            {
+              "label": "橫濱官方・12月13日對長崎正選後備及換人",
+              "url": "https://www.f-marinos.com/matches/20261213/matchdata/",
+              "accessed_at": "2026-12-17",
+              "published_at": "2026-12-13"
+            }
+          ]
+        }
+      }
     }
   },
   "highlights": {
@@ -1283,6 +2106,56 @@
           "source": "https://www.zelvia.co.jp/match/game/353006/?report=true",
           "label": "町田官方・12月12日賽後訪問",
           "as_of": "2026-12-14"
+        }
+      ]
+    },
+    "kobe:1000640": {
+      "facts": [
+        {
+          "text": "12月12日傷後復出正選，25分鐘頭槌入球；71分鐘被換出。",
+          "label": "神戶官方・12月12日清水3–2神戶完整記錄",
+          "source": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261212&type=detail",
+          "as_of": "2026-12-17"
+        }
+      ]
+    },
+    "kobe:1646558": {
+      "facts": [
+        {
+          "text": "12月12日踢足90分鐘；賽後指出對方換前鋒令兩線距離拉開、第二點較難回收。",
+          "label": "神戶官方・12月12日領隊／岩本悠庵／山川哲史賽後訪問",
+          "source": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261212&type=comment",
+          "as_of": "2026-12-17"
+        }
+      ]
+    },
+    "yokohama-fm:1630058": {
+      "facts": [
+        {
+          "text": "12月13日45+2分鐘接天野純角球射入致勝球，聯賽第8球。",
+          "label": "J.League・12月13日橫濱1–0長崎及15場不敗紀錄",
+          "source": "https://www.jleague.jp/match/j1/2026/121302/review/",
+          "as_of": "2026-12-17"
+        }
+      ]
+    },
+    "yokohama-fm:700801": {
+      "facts": [
+        {
+          "text": "12月13日對長崎踢足90分鐘，球隊1–0保持不失。",
+          "label": "橫濱官方・12月13日對長崎正選後備及換人",
+          "source": "https://www.f-marinos.com/matches/20261213/matchdata/",
+          "as_of": "2026-12-17"
+        }
+      ]
+    },
+    "kobe:1655772": {
+      "facts": [
+        {
+          "text": "J1現役表未編一隊背號；此卡保留JFA天皇盃#62歷史連結，以官方ID核身份，不推定19日背號。",
+          "label": "J.League現役登錄／JFA天皇盃名單",
+          "source": "https://www.jfa.jp/match/emperorscup_2026/team_detail/34.html",
+          "as_of": "2026-12-17"
         }
       ]
     }

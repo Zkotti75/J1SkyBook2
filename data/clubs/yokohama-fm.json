@@ -18,7 +18,7 @@
     },
     "season": "2026/27",
     "season_start": "2026-08-07",
-    "roster_as_of": "2026-09-19",
+    "roster_as_of": "2026-12-17",
     "data_status": "verified",
     "established": 1972,
     "roots": "1972日產自動車足球部成立；1992職業營運公司成立；1993 J.League Original 10。1999與橫濱Flügels整合成現時橫濱F・Marinos。",
@@ -126,19 +126,28 @@
       }
     ],
     "current_season": {
-      "season": "2026/27",
-      "competition": "明治安田J1 League",
-      "manager": "哥列卡",
-      "matches": 8,
-      "wins": 4,
-      "draws": 2,
+      "points": 31,
+      "played": 19,
+      "wins": 7,
+      "draws": 10,
       "losses": 2,
-      "points": 14,
-      "goals_for": 13,
-      "goals_against": 9,
-      "goal_difference": 4,
+      "goals_for": 27,
+      "goals_against": 19,
+      "goal_difference": 8,
       "rank": 6,
-      "as_of": "2026-09-19"
+      "slug": "yokohama-fm",
+      "name_zh": "橫濱水手",
+      "season": "2026/27",
+      "competition": "J1",
+      "matches": 19,
+      "as_of": "2026-12-17",
+      "sources": [
+        {
+          "label": "J.League・16日補賽後20隊完整榜",
+          "url": "https://www.jleague.jp/j1/standings/",
+          "accessed_at": "2026-12-17"
+        }
+      ]
     },
     "leadership": {
       "captain": "喜田拓也",
@@ -176,6 +185,11 @@
         "label": "J.League橫濱水手",
         "url": "https://www.jleague.jp/club/yokohamafm/",
         "accessed_at": "2026-09-19"
+      },
+      {
+        "label": "J.League Data Site・12月15日現役登錄，17日核對完整名單",
+        "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+        "accessed_at": "2026-12-17"
       }
     ],
     "verified_at": "2026-09-19",
@@ -936,6 +950,21 @@
           "label": "球會官方・11月21日本場基本資料覆核",
           "url": "https://www.f-marinos.com/team/player/player-detail/1",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/1",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -945,7 +974,7 @@
       "trivia": [
         {
           "text": "小四原本想跟父母打籃球，被同學邀請後改踢足球；沒有專職門將教練，先模仿學長，兼踢小型賽及一對一，培養腳下興趣。（2023-07-18，曹宇鉉／Number Web）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2023-07-18 Number／曹宇鉉採訪",
@@ -957,7 +986,13 @@
               "url": "https://soccermagazine.jp/j1/17327649",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2023-07-18 Number／曹宇鉉採訪",
+            "url": "https://number.bunshun.jp/articles/-/858093?page=2",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -1017,17 +1052,24 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 0,
+          "as_of": "2026-12-14",
+          "appearances": 1,
           "goals": 0,
-          "as_of": "2026-10-09",
           "sources": [
             {
-              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
-              "accessed_at": "2026-10-10"
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
             }
           ],
-          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 1,
+          "minutes": 90
         }
       ],
       "essentials_verification": {
@@ -1049,7 +1091,45 @@
           }
         ],
         "measurement_note": "11月21日比對現時球會個人頁；沒有把本次基本資料覆核當作完整人物傳記重研。"
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/1",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "appearances": 0,
+          "goals": 0,
+          "as_of": "2026-10-09",
+          "sources": [
+            {
+              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
+              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
+              "accessed_at": "2026-10-10"
+            }
+          ],
+          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+        }
+      ]
     },
     {
       "id": "yokohama_7",
@@ -1459,6 +1539,21 @@
           "label": "球會官方・11月21日本場基本資料覆核",
           "url": "https://www.f-marinos.com/team/player/player-detail/7",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/7",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -1468,14 +1563,20 @@
       "trivia": [
         {
           "text": "名字並非取自鑽石，而是父母希望他長得健壯，加上出生於彌生三月。Honda時期要兼顧工廠工作，古橋達彌鼓勵他挑戰職業，亦是其學習對象。（2021，石川ごう／川崎前鋒專訪）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2021川崎前鋒／石川ごう採訪",
               "url": "https://www.frontale.co.jp/f_spot/pickup/2021/05.html",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2021川崎前鋒／石川ごう採訪",
+            "url": "https://www.frontale.co.jp/f_spot/pickup/2021/05.html",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -1535,17 +1636,24 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": null,
-          "goals": null,
-          "as_of": "2026-10-10",
+          "as_of": "2026-12-14",
+          "appearances": 8,
+          "goals": 3,
           "sources": [
             {
-              "label": "J.League逐季履歷",
-              "url": "https://www.jleague.jp/player/1626015/",
-              "accessed_at": "2026-10-10"
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
             }
           ],
-          "notes": "只計聯賽；來源顯示「-」者留空，不當作零。"
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 5,
+          "minutes": 377
         }
       ],
       "essentials_verification": {
@@ -1567,7 +1675,45 @@
           }
         ],
         "measurement_note": "11月21日比對現時球會個人頁；沒有把本次基本資料覆核當作完整人物傳記重研。"
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/7",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "appearances": null,
+          "goals": null,
+          "as_of": "2026-10-10",
+          "sources": [
+            {
+              "label": "J.League逐季履歷",
+              "url": "https://www.jleague.jp/player/1626015/",
+              "accessed_at": "2026-10-10"
+            }
+          ],
+          "notes": "只計聯賽；來源顯示「-」者留空，不當作零。"
+        }
+      ]
     },
     {
       "id": "yokohama_8",
@@ -2217,6 +2363,21 @@
           "label": "球會官方・11月21日本場基本資料覆核",
           "url": "https://www.f-marinos.com/team/player/player-detail/8",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/8",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -2229,7 +2390,7 @@
       "trivia": [
         {
           "text": "訪問時沉穩、能清楚解釋比賽；隊友私下卻常以他作善意玩笑對象，社交平台曾有「今日の喜田さん」片段，呈現隊長較輕鬆的一面。（2019-04-10，安藤隆人／Number Web）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2019-04-10 Number／安藤隆人採訪分析",
@@ -2241,7 +2402,13 @@
               "url": "https://www.townnews.co.jp/0113/2011/09/08/116804.html",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2019-04-10 Number／安藤隆人採訪分析",
+            "url": "https://number.bunshun.jp/articles/-/838936?page=2",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -2306,17 +2473,24 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 5,
+          "as_of": "2026-12-14",
+          "appearances": 11,
           "goals": 0,
-          "as_of": "2026-10-09",
           "sources": [
             {
-              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
-              "accessed_at": "2026-10-10"
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
             }
           ],
-          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 2,
+          "minutes": 282
         }
       ],
       "essentials_verification": {
@@ -2338,7 +2512,45 @@
           }
         ],
         "measurement_note": "11月21日比對現時球會個人頁；沒有把本次基本資料覆核當作完整人物傳記重研。"
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/8",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "appearances": 5,
+          "goals": 0,
+          "as_of": "2026-10-09",
+          "sources": [
+            {
+              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
+              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
+              "accessed_at": "2026-10-10"
+            }
+          ],
+          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+        }
+      ]
     },
     {
       "id": "yokohama_9",
@@ -2762,6 +2974,21 @@
           "label": "球會官方・11月21日本場基本資料覆核",
           "url": "https://www.f-marinos.com/team/player/player-detail/9",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/9",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -2771,7 +2998,7 @@
       "trivia": [
         {
           "text": "小時候害羞、不愛公開發言；「King」綽號最初帶有只重技術、不肯跑動的「中場國王」意味，後來經磐城訓練變成真正攻擊核心。他的哥哥谷村憲一亦是足球員。（2024-08-26，footballista；日文Wikipedia）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2024-08-26 footballista／小磯佑輔採訪免費段落",
@@ -2783,7 +3010,13 @@
               "url": "https://www.footballchannel.jp/2026/09/18/post1014117/",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2024-08-26 footballista／小磯佑輔採訪免費段落",
+            "url": "https://www.footballista.jp/feature/189147",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -2863,17 +3096,24 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 8,
-          "goals": 6,
-          "as_of": "2026-10-09",
+          "as_of": "2026-12-14",
+          "appearances": 19,
+          "goals": 8,
           "sources": [
             {
-              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
-              "accessed_at": "2026-10-10"
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
             }
           ],
-          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 18,
+          "minutes": 1562
         }
       ],
       "essentials_verification": {
@@ -2895,7 +3135,45 @@
           }
         ],
         "measurement_note": "11月21日比對現時球會個人頁；沒有把本次基本資料覆核當作完整人物傳記重研。"
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/9",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "appearances": 8,
+          "goals": 6,
+          "as_of": "2026-10-09",
+          "sources": [
+            {
+              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
+              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
+              "accessed_at": "2026-10-10"
+            }
+          ],
+          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+        }
+      ]
     },
     {
       "id": "yokohama_11",
@@ -3617,6 +3895,21 @@
           "label": "J.League Data Site／2026-10-09更新（第8節まで）",
           "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
           "accessed_at": "2026-10-10"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/11",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -3628,7 +3921,7 @@
       "trivia": [
         {
           "text": "2018年世界盃觀看比利時對日本時，還沒想過自己之後會來日本踢球；2022年訪問卻說很享受日本緊湊、快速而有好攻擊手的足球。（2022-08-12，奥崎覚／Qoly；採訪於6月8日）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2025-09-21竹中愛美採訪",
@@ -3640,7 +3933,13 @@
               "url": "https://qoly.jp/2022/08/12/avispa-fukuoka-jordy-croux-interview-oks-1",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2025-09-21竹中愛美採訪",
+            "url": "https://www.footballchannel.jp/2025/09/21/post778941/",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -3722,6 +4021,51 @@
           ],
           "notes": "只計聯賽；與盃賽分開。"
         },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 11,
+          "goals": 1,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 3,
+          "minutes": 240
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/11",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
         {
           "season": "2026/27",
           "competition": "J1",
@@ -4058,6 +4402,21 @@
           "label": "球會官方・11月21日本場基本資料覆核",
           "url": "https://www.f-marinos.com/team/player/player-detail/13",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/13",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -4067,7 +4426,7 @@
       "trivia": [
         {
           "text": "高中最後一年本來想直接做職業球員，至11月仍未能落實，才改走大學路。他選順天堂，是希望置身關東一部的高水平環境，並受到學長坂本琉維影響。（2023-05-16，Soccer Mama採訪）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2023-05-16 Soccer Mama採訪",
@@ -4079,7 +4438,13 @@
               "url": "https://www.soccer-king.jp/news/japan/jl/20260207/2122579.html",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2023-05-16 Soccer Mama採訪",
+            "url": "https://soccermama.jp/4165/",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -4139,17 +4504,24 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 7,
+          "as_of": "2026-12-14",
+          "appearances": 17,
           "goals": 1,
-          "as_of": "2026-10-09",
           "sources": [
             {
-              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
-              "accessed_at": "2026-10-10"
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
             }
           ],
-          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 12,
+          "minutes": 1167
         }
       ],
       "essentials_verification": {
@@ -4171,7 +4543,45 @@
           }
         ],
         "measurement_note": "11月21日比對現時球會個人頁；沒有把本次基本資料覆核當作完整人物傳記重研。"
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/13",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "appearances": 7,
+          "goals": 1,
+          "as_of": "2026-10-09",
+          "sources": [
+            {
+              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
+              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
+              "accessed_at": "2026-10-10"
+            }
+          ],
+          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+        }
+      ]
     },
     {
       "id": "yokohama_14",
@@ -4609,6 +5019,21 @@
           "label": "J.League Data Site／2026-10-09更新（第8節まで）",
           "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
           "accessed_at": "2026-10-10"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/14",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -4618,7 +5043,7 @@
       "trivia": [
         {
           "text": "父母替他取名「慶」，希望人生有喜悅；小時候喜歡海、釣魚及浮潛。高中曾短暫離開足球部準備升學，約一個月後回隊；入大學後更主動向教練要求加入，由B隊走上來。（2017，隠岐麻里奈／川崎專訪）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2017川崎／隠岐麻里奈採訪",
@@ -4635,7 +5060,13 @@
               "url": "https://www.soccer-king.jp/news/japan/jl/20251207/2096181.html",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2017川崎／隠岐麻里奈採訪",
+            "url": "https://www.frontale.co.jp/f_spot/pickup/2017/03.html",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -4692,6 +5123,51 @@
           ],
           "notes": "只計聯賽；與盃賽分開。"
         },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 11,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 8,
+          "minutes": 645
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/14",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
         {
           "season": "2026/27",
           "competition": "J1",
@@ -5140,6 +5616,21 @@
           "label": "2017-01-31 JFA高校選拔候補",
           "url": "https://www.jfa.jp/attachment/58914c4c-6a3c-438b-9f58-1120d3093d95/20170131_highschool_member.pdf",
           "accessed_at": "2026-10-10"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/15",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -5149,7 +5640,7 @@
       "trivia": [
         {
           "text": "五歲開始踢新潟足球學校，也常在Big Swan看主隊。中學後沒有直接升U18，父母支持他到前橋育英經歷不同環境；後來以新潟Junior出身首名職業簽約球員身份回到家鄉。（2021-09-10，金澤ZWEIGEN HEROZ／SportsNavi訪問）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2021-09-10金澤訪問／SportsNavi刊載",
@@ -5166,7 +5657,13 @@
               "url": "https://www.soccerdigestweb.com/news/detail/id=34575",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2021-09-10金澤訪問／SportsNavi刊載",
+            "url": "https://sports.yahoo.co.jp/official/detail/202109090034-spnaviow",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -5223,6 +5720,49 @@
           ],
           "notes": "日文逐季表明列0場0球；與2026/27分列。"
         },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": null,
+          "goals": null,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/15",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
         {
           "season": "2026/27",
           "competition": "J1",
@@ -5700,6 +6240,21 @@
           "label": "球會官方・11月21日本場基本資料覆核",
           "url": "https://www.f-marinos.com/team/player/player-detail/17",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/17",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -5709,7 +6264,7 @@
       "trivia": [
         {
           "text": "重返聯賽後，他把與鄧尼的默契歸功於每天訓練分享防線升降；被換下時亦說身體感覺比預期好。另已查西文履歷、前會訪問及日本採訪，未找到可交叉核實的家庭／生活趣事，不添造逸聞。（2025-07-21，金子徹／Soccer Digest；查核至2026-10-10）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2025-07-21金子徹採訪",
@@ -5721,7 +6276,13 @@
               "url": "https://aguilasdoradas.com.co/quinones-juventud-para-la-zona-defensiva/",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2025-07-21金子徹採訪",
+            "url": "https://www.soccerdigestweb.com/news/detail/id=176659",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -5806,17 +6367,24 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 8,
-          "goals": 1,
-          "as_of": "2026-10-09",
+          "as_of": "2026-12-14",
+          "appearances": 18,
+          "goals": 2,
           "sources": [
             {
-              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
-              "accessed_at": "2026-10-10"
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
             }
           ],
-          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 18,
+          "minutes": 1620
         }
       ],
       "essentials_verification": {
@@ -5838,7 +6406,45 @@
           }
         ],
         "measurement_note": "11月21日比對現時球會個人頁；沒有把本次基本資料覆核當作完整人物傳記重研。"
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/17",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "appearances": 8,
+          "goals": 1,
+          "as_of": "2026-10-09",
+          "sources": [
+            {
+              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
+              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
+              "accessed_at": "2026-10-10"
+            }
+          ],
+          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+        }
+      ]
     },
     {
       "id": "yokohama_18",
@@ -6211,6 +6817,21 @@
           "label": "球會官方・11月21日本場基本資料覆核",
           "url": "https://www.f-marinos.com/team/player/player-detail/18",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/18",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -6220,14 +6841,20 @@
       "trivia": [
         {
           "text": "小一時父親答應買零食，他滿心期待，落車卻發現到了足球場，被叫去踢球。場外喜歡讀東野圭吾，也與鈴木冬一、植中朝日玩《任天堂明星大亂鬥》。（2025-10-16，本人專欄／横須賀市）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2025-10-16本人生活專欄／横須賀市",
               "url": "https://www.city.yokosuka.kanagawa.jp/2130/2025j1.html",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2025-10-16本人生活專欄／横須賀市",
+            "url": "https://www.city.yokosuka.kanagawa.jp/2130/2025j1.html",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -6302,17 +6929,24 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 1,
+          "as_of": "2026-12-14",
+          "appearances": 8,
           "goals": 0,
-          "as_of": "2026-10-09",
           "sources": [
             {
-              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
-              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
-              "accessed_at": "2026-10-10"
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
             }
           ],
-          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 1,
+          "minutes": 236
         }
       ],
       "essentials_verification": {
@@ -6334,7 +6968,45 @@
           }
         ],
         "measurement_note": "11月21日比對現時球會個人頁；沒有把本次基本資料覆核當作完整人物傳記重研。"
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/18",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "appearances": 1,
+          "goals": 0,
+          "as_of": "2026-10-09",
+          "sources": [
+            {
+              "label": "J.League Data Site／2026-10-09更新（第8節まで）",
+              "url": "https://data.j-league.or.jp/SFPR01/search?competition_frame_id=1&competition_frame_id_ex=1&competition_id=725&competition_id_ex=725&competition_year=2026&competition_year_ex=2026&dataSize=1&pageStartNo=0&selectedCompetitionName=%EF%BC%AA%EF%BC%91%E3%83%AA%E3%83%BC%E3%82%B0&selectedCompetitionYear=2026%E5%B9%B4&selectedTeamName=%E6%A8%AA%E6%B5%9CFM&team_id=5&team_id_ex=5",
+              "accessed_at": "2026-10-10"
+            }
+          ],
+          "notes": "J.League Data Site 2026-10-09更新；已賽至9月19日第8節，只計2026/27 J1；10月10日賽事尚未計入。"
+        }
+      ]
     },
     {
       "id": "yokohama_19",
@@ -6648,6 +7320,21 @@
           "label": "球會官方・11月21日本場基本資料覆核",
           "url": "https://www.f-marinos.com/team/player/player-detail/19",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/19",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -6657,7 +7344,7 @@
       "trivia": [
         {
           "text": "父親喜歡卡路士泰維斯，所以替他取了相近名字。2021年首次獨自到Belo Horizonte試腳失敗，第一晚住酒店，第二晚睡機場，最後由母親接回；一年後卻獲高士路第二次機會。（2024-07-29，Gabriel Duarte／ge具名家庭採訪）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2024-07-29 Gabriel Duarte採訪／ge",
@@ -6669,7 +7356,13 @@
               "url": "https://trivela.com.br/brasil/cruzeiro-como-jogam-quatro-novidades-base/",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2024-07-29 Gabriel Duarte採訪／ge",
+            "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2024/07/29/atacante-da-base-do-cruzeiro-leva-nome-de-craque-argentino-e-vai-de-dispensa-a-promessa.ghtml",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -6759,17 +7452,24 @@
         {
           "season": "2026/27",
           "competition": "J1",
-          "appearances": 0,
+          "as_of": "2026-12-14",
+          "appearances": 5,
           "goals": 0,
-          "as_of": "2026-10-10",
           "sources": [
             {
-              "label": "J.League逐季履歷",
-              "url": "https://www.jleague.jp/player/1656001/",
-              "accessed_at": "2026-10-10"
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
             }
           ],
-          "notes": "J.League球員頁2026-10-09更新明列0場0球；非以履歷表的「-」推算。"
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 0,
+          "minutes": 81
         }
       ],
       "essentials_verification": {
@@ -6791,7 +7491,45 @@
           }
         ],
         "measurement_note": "11月21日比對現時球會個人頁；沒有把本次基本資料覆核當作完整人物傳記重研。"
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/19",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "appearances": 0,
+          "goals": 0,
+          "as_of": "2026-10-10",
+          "sources": [
+            {
+              "label": "J.League逐季履歷",
+              "url": "https://www.jleague.jp/player/1656001/",
+              "accessed_at": "2026-10-10"
+            }
+          ],
+          "notes": "J.League球員頁2026-10-09更新明列0場0球；非以履歷表的「-」推算。"
+        }
+      ]
     },
     {
       "id": "yokohama_20",
@@ -7251,6 +7989,21 @@
           "label": "Transfermarkt慣用腳",
           "url": "https://www.transfermarkt.jp/yuya-tsuboi/profil/spieler/936238",
           "accessed_at": "2026-10-10"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/20",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -7260,14 +8013,20 @@
       "trivia": [
         {
           "text": "「湧也」的「湧」有湧出勇氣的意思，三兄弟名字都用「也」。在大宮選45號，則是因神戶青年隊時曾穿過；曾向前川黛也、飯倉大樹、川島永嗣學習身體照顧及飲食。（2025-10-09，戸塚啓／RB大宮採訪）",
-          "reliability": "具名採訪／可靠報道",
+          "reliability": "reported",
           "sources": [
             {
               "label": "2025-10-09戸塚啓採訪／RB大宮",
               "url": "https://www.rbomiya.com/news/?id=45106",
               "accessed_at": "2026-10-10"
             }
-          ]
+          ],
+          "reliability_note": "具名採訪／可靠報道",
+          "source": {
+            "label": "2025-10-09戸塚啓採訪／RB大宮",
+            "url": "https://www.rbomiya.com/news/?id=45106",
+            "accessed_at": "2026-10-10"
+          }
         }
       ],
       "career_audit": {
@@ -7329,6 +8088,49 @@
           ],
           "notes": "由神戶永久加盟；日文逐季表明列0場0球。"
         },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": null,
+          "goals": null,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。"
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/20",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [
         {
           "season": "2026/27",
           "competition": "J1",
@@ -7524,7 +8326,7 @@
       ],
       "quirky_trivia": "水手球迷心中永遠的「守護神」，其大膽的門將踢法曾風靡整個J聯賽。",
       "legacy_id": "jleague_yokohama_21",
-      "official_player_id": null,
+      "official_player_id": "700801",
       "team_slug": "yokohama-fm",
       "name_ja": "飯倉 大樹",
       "birthplace": "神奈川縣",
@@ -8300,6 +9102,21 @@
           "url": "https://www.f-marinos.com/news/team/5120",
           "accessed_at": "2026-11-21",
           "published_at": "2023-02-09"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/21",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -8375,7 +9192,53 @@
           }
         ],
         "senior_rows": 24
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/21",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 14,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 14,
+          "minutes": 1260
+        }
+      ]
     },
     {
       "id": "yokohama_22",
@@ -8429,7 +9292,7 @@
       ],
       "quirky_trivia": "左腳中堅兼左閘，旅歐背景增加其處理大空間與後場出球的經驗。",
       "legacy_id": "jleague_yokohama_22",
-      "official_player_id": null,
+      "official_player_id": "1631700",
       "team_slug": "yokohama-fm",
       "name_ja": "角田 涼太朗",
       "birthplace": "",
@@ -8515,6 +9378,21 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/22",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -8522,7 +9400,53 @@
       "registration_tags": [
         "Vice Captain"
       ],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/22",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 8,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 7,
+          "minutes": 574
+        }
+      ]
     },
     {
       "id": "yokohama_23",
@@ -8534,7 +9458,7 @@
       "dob": "1992-12-14",
       "age": 33,
       "height": 183,
-      "weight": 78,
+      "weight": 79,
       "foot": "右腳",
       "nationality": "日本",
       "joined": 2021,
@@ -8576,7 +9500,7 @@
       ],
       "quirky_trivia": "高中時期便因極限速度被譽為「日本亨利」，在水手隊更衣室內深受全隊尊敬。",
       "legacy_id": "jleague_yokohama_23",
-      "official_player_id": null,
+      "official_player_id": "1100118",
       "team_slug": "yokohama-fm",
       "name_ja": "宮市 亮",
       "birthplace": "",
@@ -8662,6 +9586,21 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/23",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -8686,6 +9625,52 @@
             "url": "https://www.facebook.com/jleagueofficial.English/videos/ryo-miyaichis-interview-after-man-of-the-match/787048469592672/",
             "published_at": null
           }
+        }
+      ],
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/23",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 17,
+          "goals": 2,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 11,
+          "minutes": 897
         }
       ]
     },
@@ -8762,7 +9747,7 @@
       ],
       "quirky_trivia": "大學時期即展現出極強的邊路勝任能力，跑動數據在隊內名列前茅。",
       "legacy_id": "jleague_yokohama_24",
-      "official_player_id": null,
+      "official_player_id": "1634319",
       "team_slug": "yokohama-fm",
       "name_ja": "近藤 友喜",
       "birthplace": "愛知縣",
@@ -9110,6 +10095,21 @@
           "url": "https://www.f-marinos.com/news/team/9455",
           "accessed_at": "2026-11-21",
           "published_at": "2025-12-24"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/24",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -9189,7 +10189,53 @@
           }
         ],
         "senior_rows": 7
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/24",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 19,
+          "goals": 2,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 15,
+          "minutes": 1373
+        }
+      ]
     },
     {
       "id": "yokohama_25",
@@ -9294,7 +10340,7 @@
       ],
       "quirky_trivia": "長 荒木町/大阪鋼巴青訓出身，年紀輕輕便勇敢前往歐洲瑞士聯賽闖蕩。",
       "legacy_id": "jleague_yokohama_25",
-      "official_player_id": null,
+      "official_player_id": "1601786",
       "team_slug": "yokohama-fm",
       "name_ja": "鈴木 冬一",
       "birthplace": "大阪府",
@@ -9900,6 +10946,21 @@
           "url": "https://www.f-marinos.com/news/team/7965",
           "accessed_at": "2026-11-21",
           "published_at": "2024-12-27"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/25",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -9985,7 +11046,53 @@
           }
         ],
         "senior_rows": 12
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/25",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 13,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 8,
+          "minutes": 730
+        }
+      ]
     },
     {
       "id": "yokohama_26",
@@ -9997,7 +11104,7 @@
       "dob": "1996-03-14",
       "age": 30,
       "height": 184,
-      "weight": 76,
+      "weight": 75,
       "foot": "右腳",
       "nationality": "以色列",
       "joined": 2025,
@@ -10032,7 +11139,7 @@
       ],
       "quirky_trivia": "曾在歐冠賽場對陣巴黎聖日耳門等歐洲頂級豪門時攻入精彩進球。",
       "legacy_id": "jleague_yokohama_26",
-      "official_player_id": null,
+      "official_player_id": "1652700",
       "team_slug": "yokohama-fm",
       "name_ja": "ディーン デイビッド",
       "birthplace": "以色列",
@@ -10101,12 +11208,73 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/26",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-19",
       "registration_tags": [],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/26",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 1,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 0,
+          "minutes": 21
+        }
+      ]
     },
     {
       "id": "yokohama_27",
@@ -10148,7 +11316,7 @@
       ],
       "quirky_trivia": "波斯托克格鲁與穆斯卡特麾下「inverted fullback」戰術的最完美執行者。",
       "legacy_id": "jleague_yokohama_27",
-      "official_player_id": null,
+      "official_player_id": "1000273",
       "team_slug": "yokohama-fm",
       "name_ja": "松原 健",
       "birthplace": "",
@@ -10200,12 +11368,71 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/27",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-19",
       "registration_tags": [],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/27",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": null,
+          "goals": null,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。"
+        }
+      ]
     },
     {
       "id": "yokohama_28",
@@ -10217,7 +11444,7 @@
       "dob": "2003-08-17",
       "age": 22,
       "height": 174,
-      "weight": 65,
+      "weight": 70,
       "foot": "右腳",
       "nationality": "日本",
       "joined": 2022,
@@ -10246,7 +11473,7 @@
       ],
       "quirky_trivia": "在各級日本青年國家隊均被委以重任，被譽為中村憲剛類型的球商型中場。",
       "legacy_id": "jleague_yokohama_28",
-      "official_player_id": null,
+      "official_player_id": "1631771",
       "team_slug": "yokohama-fm",
       "name_ja": "山根 陸",
       "birthplace": "",
@@ -10298,6 +11525,21 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/28",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -10305,7 +11547,53 @@
       "registration_tags": [
         "Home Grown"
       ],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/28",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 11,
+          "goals": 1,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 8,
+          "minutes": 761
+        }
+      ]
     },
     {
       "id": "yokohama_30",
@@ -10317,7 +11605,7 @@
       "dob": "1996-04-13",
       "age": 30,
       "height": 170,
-      "weight": 69,
+      "weight": 72,
       "foot": "右腳",
       "nationality": "巴西",
       "joined": 2025,
@@ -10350,7 +11638,7 @@
       ],
       "quirky_trivia": "適應亞洲足球節奏極快，其靈巧的森巴腳法經常在膠著戰局中製造驚喜。",
       "legacy_id": "jleague_yokohama_30",
-      "official_player_id": null,
+      "official_player_id": "1652657",
       "team_slug": "yokohama-fm",
       "name_ja": "ユーリ アラウージョ",
       "birthplace": "巴西",
@@ -10419,12 +11707,73 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/30",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-19",
       "registration_tags": [],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/30",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 1,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 0,
+          "minutes": 9
+        }
+      ]
     },
     {
       "id": "yokohama_32",
@@ -10475,7 +11824,7 @@
       ],
       "quirky_trivia": "兼具學業與頂級足球天賦，是近年大學足球界備受矚目的智謀型中場。",
       "legacy_id": "jleague_yokohama_32",
-      "official_player_id": null,
+      "official_player_id": "1651575",
       "team_slug": "yokohama-fm",
       "name_ja": "田中 雄大",
       "birthplace": "東京都",
@@ -10679,6 +12028,21 @@
           "url": "https://keio-soccer.com/posts/5744",
           "accessed_at": "2026-11-21",
           "published_at": "2025-08-15"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/32",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -10752,7 +12116,53 @@
           }
         ],
         "senior_rows": 3
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/32",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 5,
+          "goals": 1,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 3,
+          "minutes": 325
+        }
+      ]
     },
     {
       "id": "yokohama_33",
@@ -10793,7 +12203,7 @@
       ],
       "quirky_trivia": "青年隊時期便以出色的身體素質和領袖氣質被視為後防棟樑。",
       "legacy_id": "jleague_yokohama_33",
-      "official_player_id": null,
+      "official_player_id": "1631768",
       "team_slug": "yokohama-fm",
       "name_ja": "諏訪間 幸成",
       "birthplace": "",
@@ -10845,6 +12255,21 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/33",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -10852,7 +12277,53 @@
       "registration_tags": [
         "Home Grown"
       ],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/33",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 18,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 17,
+          "minutes": 1495
+        }
+      ]
     },
     {
       "id": "yokohama_34",
@@ -10928,7 +12399,7 @@
       ],
       "quirky_trivia": "場上態度極其敬業，無論在防守端還是進攻插上都展現出極高的戰術配合度。",
       "legacy_id": "jleague_yokohama_34",
-      "official_player_id": null,
+      "official_player_id": "1635326",
       "team_slug": "yokohama-fm",
       "name_ja": "木村 卓斗",
       "birthplace": "東京都",
@@ -11292,6 +12763,21 @@
           "url": "https://www.f-marinos.com/news/team/7995",
           "accessed_at": "2026-11-21",
           "published_at": "2025-01-06"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/34",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -11371,7 +12857,53 @@
           }
         ],
         "senior_rows": 7
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/34",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 12,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 9,
+          "minutes": 677
+        }
+      ]
     },
     {
       "id": "yokohama_35",
@@ -11416,7 +12948,7 @@
       ],
       "quirky_trivia": "大學時期便以優異的防守預判能力在關東地區聯賽中嶄露頭角。",
       "legacy_id": "jleague_yokohama_35",
-      "official_player_id": null,
+      "official_player_id": "1643434",
       "team_slug": "yokohama-fm",
       "name_ja": "関富 貫太",
       "birthplace": "",
@@ -11485,12 +13017,73 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/35",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-19",
       "registration_tags": [],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/35",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 2,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 0,
+          "minutes": 22
+        }
+      ]
     },
     {
       "id": "yokohama_36",
@@ -11542,7 +13135,7 @@
       ],
       "quirky_trivia": "擁有豐富的歐洲頂級聯賽與歐戰經驗，是近年J聯賽引進最大牌的歐洲門將之一。",
       "legacy_id": "jleague_yokohama_36",
-      "official_player_id": null,
+      "official_player_id": "1657460",
       "team_slug": "yokohama-fm",
       "name_ja": "ルベン ブランコ",
       "birthplace": "",
@@ -11628,12 +13221,73 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/36",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-19",
       "registration_tags": [],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/36",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 4,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 4,
+          "minutes": 360
+        }
+      ]
     },
     {
       "id": "yokohama_39",
@@ -11645,7 +13299,7 @@
       "dob": "2004-06-26",
       "age": 22,
       "height": 176,
-      "weight": 70,
+      "weight": 68,
       "foot": "右腳",
       "nationality": "日本",
       "joined": 2026,
@@ -11678,7 +13332,7 @@
       ],
       "quirky_trivia": "大學聯賽中以出色的無球跑動能力和高效進球率獲得職業球探高度關注。",
       "legacy_id": "jleague_yokohama_39",
-      "official_player_id": null,
+      "official_player_id": "1639201",
       "team_slug": "yokohama-fm",
       "name_ja": "髙橋 輝",
       "birthplace": "",
@@ -11752,6 +13406,16 @@
           "label": "特別指定球員公告",
           "url": "https://www.f-marinos.com/news/team/10280",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
@@ -11760,7 +13424,57 @@
         "特別指定",
         "大學生"
       ],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "橫濱官方・7月24日當季特別指定公告",
+            "url": "https://www.f-marinos.com/news/team/10280",
+            "accessed_at": "2026-12-17",
+            "published_at": "2026-07-24"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "特別指定球員公告",
+            "url": "https://www.f-marinos.com/news/team/10280",
+            "accessed_at": "2026-09-19"
+          }
+        ],
+        "note": "7月24日當季特別指定公告176cm／68kg，與現行聯盟名單相符；舊卡70kg不採。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": null,
+          "goals": null,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。"
+        }
+      ]
     },
     {
       "id": "yokohama_40",
@@ -11886,7 +13600,7 @@
       ],
       "quirky_trivia": "其精湛的左腳死球腳法被水手球迷視為球隊歷史上最具藝術感的進攻武器之一。",
       "legacy_id": "jleague_yokohama_40",
-      "official_player_id": null,
+      "official_player_id": "1400045",
       "team_slug": "yokohama-fm",
       "name_ja": "天野 純",
       "birthplace": "神奈川縣",
@@ -12698,6 +14412,21 @@
           "url": "https://www.f-marinos.com/news/team/6417",
           "accessed_at": "2026-11-21",
           "published_at": "2023-12-28"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/40",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -12791,7 +14520,53 @@
           }
         ],
         "senior_rows": 15
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/40",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 17,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 10,
+          "minutes": 980
+        }
+      ]
     },
     {
       "id": "yokohama_41",
@@ -12842,7 +14617,7 @@
       ],
       "quirky_trivia": "仍在法政大學讀書，卻已成為水手前7輪跑動量第一；身份仍是大學生，角色卻已接近真正一隊主力。",
       "legacy_id": "jleague_yokohama_41",
-      "official_player_id": null,
+      "official_player_id": "1639094",
       "team_slug": "yokohama-fm",
       "name_ja": "松村 晃助",
       "birthplace": "神奈川縣",
@@ -13006,6 +14781,16 @@
           "label": "J.League・逐季職業所屬及聯賽表",
           "url": "https://www.jleague.jp/player/1639094/",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -13077,7 +14862,59 @@
           }
         ],
         "senior_rows": 3
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "特別指定球員公告",
+            "url": "https://www.f-marinos.com/news/team/10280",
+            "accessed_at": "2026-09-19"
+          },
+          {
+            "label": "橫濱官方・本場基本身份及身高體重核對",
+            "url": "https://www.f-marinos.com/news/team/10280",
+            "accessed_at": "2026-11-21",
+            "published_at": "2026-07-24"
+          }
+        ],
+        "note": "聯盟完整名單與Data Site登錄互核；數據為公開現役量度，不推算。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 19,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 19,
+          "minutes": 1495
+        }
+      ]
     },
     {
       "id": "yokohama_43",
@@ -13170,7 +15007,7 @@
       ],
       "quirky_trivia": "年紀輕輕便勇敢前往歐洲挑戰奧地利次級聯賽，具備良好的歐洲足球適應力。",
       "legacy_id": "jleague_yokohama_43",
-      "official_player_id": null,
+      "official_player_id": "1634323",
       "team_slug": "yokohama-fm",
       "name_ja": "二田 理央",
       "birthplace": "大分縣",
@@ -13736,6 +15573,21 @@
           "url": "https://www.f-marinos.com/news/team/10199",
           "accessed_at": "2026-11-21",
           "published_at": "2026-06-27"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/43",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -13827,7 +15679,53 @@
           }
         ],
         "senior_rows": 10
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/43",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 15,
+          "goals": 4,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 5,
+          "minutes": 482
+        }
+      ]
     },
     {
       "id": "yokohama_44",
@@ -13839,7 +15737,7 @@
       "dob": "1997-03-20",
       "age": 29,
       "height": 182,
-      "weight": 73,
+      "weight": 79,
       "foot": "右腳",
       "nationality": "澳洲",
       "joined": 2025,
@@ -13875,7 +15773,7 @@
       ],
       "quirky_trivia": "擁有南蘇丹血統的澳洲國腳，場上作風極其硬朗，領導力十足。",
       "legacy_id": "jleague_yokohama_44",
-      "official_player_id": null,
+      "official_player_id": "1600663",
       "team_slug": "yokohama-fm",
       "name_ja": "トーマス デン",
       "birthplace": "",
@@ -13944,12 +15842,73 @@
           "label": "J.League橫濱水手",
           "url": "https://www.jleague.jp/club/yokohamafm/",
           "accessed_at": "2026-09-19"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/44",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "verified",
       "verified_at": "2026-09-19",
       "registration_tags": [],
-      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。"
+      "name_source": "TVB「J1 球員評述主資料庫」香港繁中顯示名；現役身份以2026-09-19官方資料更新。",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/44",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 1,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 0,
+          "minutes": 12
+        }
+      ]
     },
     {
       "id": "yokohama_46",
@@ -14087,7 +16046,7 @@
       ],
       "quirky_trivia": "目前官方已列為Top Team一般MF，而非二種登錄；正式進入一隊競爭階段。",
       "legacy_id": "jleague_yokohama_47",
-      "official_player_id": null,
+      "official_player_id": "1656651",
       "team_slug": "yokohama-fm",
       "name_ja": "三井寺 眞",
       "birthplace": "青森縣",
@@ -14144,6 +16103,21 @@
           "label": "橫濱官方・本場基本身份及身高體重核對",
           "url": "https://www.f-marinos.com/team/player/player-detail/47",
           "accessed_at": "2026-11-21"
+        },
+        {
+          "label": "球會現役個人頁・17日身高體重核對",
+          "url": "https://www.f-marinos.com/team/player/player-detail/47",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -14200,7 +16174,53 @@
           "weight": 60,
           "birthplace": ""
         }
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會現役個人頁・17日身高體重核對",
+            "url": "https://www.f-marinos.com/team/player/player-detail/47",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "優先採現行球會個人頁量度；聯盟登錄交叉核對。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 12,
+          "goals": 2,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 6,
+          "minutes": 543
+        }
+      ]
     },
     {
       "id": "yokohama_54",
@@ -14283,7 +16303,30 @@
           ]
         }
       ],
-      "season_stats": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": 5,
+          "goals": 0,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。",
+          "starts": 5,
+          "minutes": 450
+        }
+      ],
       "sources": [
         {
           "label": "藤井翔大二種登錄公告",
@@ -14300,6 +16343,21 @@
           "url": "https://www.f-marinos.com/news/team/10375",
           "accessed_at": "2026-11-21",
           "published_at": "2026-08-14"
+        },
+        {
+          "label": "球會二種登錄公告・現行基本資料",
+          "url": "https://www.f-marinos.com/news/team/10375",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "name_source": "TVB主資料庫未有此8月新增球員；使用官方日本漢字。",
@@ -14352,7 +16410,30 @@
           "weight": 80,
           "birthplace": "神奈川縣"
         }
-      }
+      },
+      "official_player_id": "1653371",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會二種登錄公告・現行基本資料",
+            "url": "https://www.f-marinos.com/news/team/10375",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "聯盟完整名單與Data Site登錄互核；數據為公開現役量度，不推算。"
+      },
+      "season_stats_history": []
     },
     {
       "id": "yokohama_55",
@@ -14391,7 +16472,7 @@
       ],
       "quirky_trivia": "2026年7月31日完成Youth二種登錄；官方生日為2008年9月23日，已修正舊檔。",
       "legacy_id": "jleague_yokohama_55",
-      "official_player_id": null,
+      "official_player_id": "1653373",
       "team_slug": "yokohama-fm",
       "name_ja": "平野 遼",
       "birthplace": "神奈川縣",
@@ -14454,6 +16535,21 @@
           "url": "https://www.f-marinos.com/news/team/10317",
           "accessed_at": "2026-11-21",
           "published_at": "2026-07-31"
+        },
+        {
+          "label": "球會二種登錄公告・現行基本資料",
+          "url": "https://www.f-marinos.com/news/team/10317",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -14512,7 +16608,51 @@
           "weight": 67,
           "birthplace": "神奈川縣"
         }
-      }
+      },
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會二種登錄公告・現行基本資料",
+            "url": "https://www.f-marinos.com/news/team/10317",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "聯盟完整名單與Data Site登錄互核；數據為公開現役量度，不推算。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": null,
+          "goals": null,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。"
+        }
+      ]
     },
     {
       "id": "yokohama_56",
@@ -14769,6 +16909,21 @@
           "url": "https://www.f-marinos.com/news/team/10923",
           "accessed_at": "2026-11-21",
           "published_at": "2026-11-20"
+        },
+        {
+          "label": "球會二種登錄公告・現行基本資料",
+          "url": "https://www.f-marinos.com/news/team/10923",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
         }
       ],
       "verification_status": "research_incomplete",
@@ -14834,6 +16989,26 @@
             }
           ],
           "notes": "整項賽事官方統計；僅此競賽，非青年全季總數或日本代表喼帽。"
+        },
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": null,
+          "goals": null,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。"
         }
       ],
       "essentials_verification": {
@@ -14871,7 +17046,169 @@
       },
       "joined": 2026,
       "prev_club": "橫濱水手Youth",
-      "tenure_status": "2026-11-20二種登錄，非職業合約確認"
+      "tenure_status": "2026-11-20二種登錄，非職業合約確認",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會二種登錄公告・現行基本資料",
+            "url": "https://www.f-marinos.com/news/team/10923",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "聯盟完整名單與Data Site登錄互核；數據為公開現役量度，不推算。 球會183/70，聯盟名單182/64；保留來源差異，未自行平均。"
+      },
+      "season_stats_history": []
+    },
+    {
+      "id": "jleague_yokohama_fm_registered_1659266",
+      "official_player_id": "1659266",
+      "number": "51",
+      "name_zh": "川井 涼晟",
+      "name_ja": "川井 涼晟",
+      "name_en": "KAWAI Ryosei",
+      "position": "GK",
+      "dob": "2009-08-17",
+      "height": 176,
+      "weight": 68,
+      "birthplace": "神奈川県",
+      "nationality": null,
+      "registration_status": "二種・球會公告／聯盟列名",
+      "verification_status": "research_incomplete",
+      "identity_verified_at": "2026-12-17",
+      "sources": [
+        {
+          "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+          "url": "https://www.jleague.jp/club/yokohamafm/player/",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+          "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "label": "球會二種登錄公告・現行基本資料",
+          "url": "https://www.f-marinos.com/news/team/10737",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "intro": "已核實J.League現役登錄身份及基本資料。登錄不代表本場入選；中文顯示暫沿用日文姓名，未另創TVB譯名。人物訪問、完整育成時間及個人故事尚未達西川周作標準。",
+      "career": [
+        {
+          "season": null,
+          "team": "ＳＣＨ．ＦＣ",
+          "competition": "Youth",
+          "appearances": null,
+          "goals": null,
+          "status": "青年／學校所屬",
+          "notes": "官方登錄表列出的前所屬；年份及青年賽事總數未公開核實，不推算。",
+          "sources": [
+            {
+              "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+              "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+              "accessed_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "season": null,
+          "team": "横浜Ｆ・マリノスＪｒユース",
+          "competition": "Youth",
+          "appearances": null,
+          "goals": null,
+          "status": "青年／學校所屬",
+          "notes": "官方登錄表列出的前所屬；年份及青年賽事總數未公開核實，不推算。",
+          "sources": [
+            {
+              "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+              "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+              "accessed_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "season": "2026/27",
+          "team": "橫濱水手",
+          "competition": "J.League登錄",
+          "appearances": null,
+          "goals": null,
+          "status": "二種",
+          "notes": "現役登錄，不等同成年職業履歷或本場入選。",
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+              "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+              "accessed_at": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "research_gaps": [
+        "身份及體格已核；完整有來源人物傳記／青年年份／外部故事仍未完成。",
+        "未有官方本場選拔，不從登錄名單推定出場資格以外的選拔。"
+      ],
+      "team_slug": "yokohama-fm",
+      "vitals_audit": {
+        "checked_at": "2026-12-17",
+        "sources": [
+          {
+            "label": "球會二種登錄公告・現行基本資料",
+            "url": "https://www.f-marinos.com/news/team/10737",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+            "url": "https://www.jleague.jp/club/yokohamafm/player/",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "label": "J.League Data Site・12月15日更新完整現役登錄（17日核）",
+            "url": "https://data.j-league.or.jp/SFIX02/search?displayId=SFIX02&selectValue=1&selectValueTeam=5",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "note": "聯盟完整名單與Data Site登錄互核；數據為公開現役量度，不推算。"
+      },
+      "season_stats_history": [],
+      "season_stats": [
+        {
+          "season": "2026/27",
+          "competition": "J1",
+          "as_of": "2026-12-14",
+          "appearances": null,
+          "goals": null,
+          "sources": [
+            {
+              "label": "J.League・完整現役身份／體格及2026/27聯賽出場入球",
+              "url": "https://www.jleague.jp/club/yokohamafm/player/",
+              "accessed_at": "2026-12-17"
+            },
+            {
+              "label": "Football LAB・12月14日2026/27常規J1球員CBP／出場／正選／分鐘",
+              "url": "https://www.football-lab.jp/y-fm",
+              "accessed_at": "2026-12-17"
+            }
+          ],
+          "notes": "常規J1截至12月13日賽果，Football LAB14日更新；不含百年構想、盃賽或U21。未列數字保留null。"
+        }
+      ]
     }
-  ]
+  ],
+  "registered_youth": []
 }
