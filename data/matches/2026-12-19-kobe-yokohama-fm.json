@@ -3,41 +3,344 @@
   "home": "kobe",
   "away": "yokohama-fm",
   "date": "2026-12-19",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-19",
   "competition": "j1",
   "interview_layout": "team_columns",
   "presentation": {
     "omit_empty_research": true
   },
-  "coverage_note": "17日初步版；95個官方登錄身份對卡，人物完整度仍需補修，未宣稱初審通過。正選／後備／球證未刊，不提供預測；統計各按實際截點。",
+  "coverage_note": "19日官方40人及六名球證版；全部選拔對上永久卡。人物傳記及球證歷史仍有具名缺口，未宣稱最終ready。",
   "teams": {
     "kobe": {
       "lineup": {
-        "status": "unannounced",
-        "as_of": "2026-12-17",
-        "starters": [],
-        "bench": [],
+        "status": "confirmed",
+        "as_of": "2026-12-19",
+        "starters": [
+          {
+            "number": "71",
+            "name": "權田修一",
+            "name_ja": "権田 修一",
+            "player_id": "kobe_71",
+            "official_id": "500796",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "3",
+            "name": "馬菲奧斯・圖拿",
+            "name_ja": "マテウス トゥーレル",
+            "player_id": "kobe_3",
+            "official_id": "1639102",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "15",
+            "name": "迪亞高",
+            "name_ja": "ジエゴ",
+            "player_id": "kobe_15",
+            "official_id": "1607193",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "31",
+            "name": "岩波拓也",
+            "name_ja": "岩波 拓也",
+            "player_id": "kobe_31",
+            "official_id": "1101309",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "6",
+            "name": "扇原貴宏",
+            "name_ja": "扇原 貴宏",
+            "player_id": "kobe_6",
+            "official_id": "1000053",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "7",
+            "name": "井手口陽介",
+            "name_ja": "井手口 陽介",
+            "player_id": "kobe_7",
+            "official_id": "1300486",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "17",
+            "name": "高橋壹晟",
+            "name_ja": "髙橋 壱晟",
+            "player_id": "kobe_17",
+            "official_id": "1504442",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "23",
+            "name": "岩本悠庵",
+            "name_ja": "岩本 悠庵",
+            "player_id": "kobe_23",
+            "official_id": "1646558",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "9",
+            "name": "安達臣・盧比斯",
+            "name_ja": "アンデルソン ロペス",
+            "player_id": "kobe_9",
+            "official_id": "1604106",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "11",
+            "name": "武藤嘉紀",
+            "name_ja": "武藤 嘉紀",
+            "player_id": "kobe_11",
+            "official_id": "1000640",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "94",
+            "name": "艾歷斯",
+            "name_ja": "エリキ",
+            "player_id": "kobe_94",
+            "official_id": "1627565",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          }
+        ],
+        "bench": [
+          {
+            "number": "21",
+            "name": "新井章太",
+            "name_ja": "新井 章太",
+            "player_id": "kobe_21",
+            "official_id": "1100216",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "4",
+            "name": "山川哲史",
+            "name_ja": "山川 哲史",
+            "player_id": "kobe_4",
+            "official_id": "1501592",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "24",
+            "name": "酒井高德",
+            "name_ja": "酒井 高徳",
+            "player_id": "kobe_24",
+            "official_id": "800567",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "41",
+            "name": "永戶勝也",
+            "name_ja": "永戸 勝也",
+            "player_id": "kobe_41",
+            "official_id": "1607075",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "5",
+            "name": "鄉家友太",
+            "name_ja": "郷家 友太",
+            "player_id": "kobe_5",
+            "official_id": "1504456",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "25",
+            "name": "鍬先祐彌",
+            "name_ja": "鍬先 祐弥",
+            "player_id": "kobe_25",
+            "official_id": "1632201",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "28",
+            "name": "濱崎健斗",
+            "name_ja": "濱﨑 健斗",
+            "player_id": "kobe_28",
+            "official_id": "1646560",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "26",
+            "name": "真・柏德歷",
+            "name_ja": "ジェアン パトリッキ",
+            "player_id": "kobe_26",
+            "official_id": "1636320",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "29",
+            "name": "小松蓮",
+            "name_ja": "小松 蓮",
+            "player_id": "kobe_29",
+            "official_id": "1601839",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          }
+        ],
         "sources": [
           {
-            "label": "J.League・第20輪神戶對橫濱水手",
-            "url": "https://www.jleague.jp/match/j1/2026/121907/",
-            "accessed_at": "2026-12-17"
+            "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+            "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+            "accessed_at": "2026-12-19"
           }
         ],
         "cues": [
           {
-            "text": "12月17日官方本場頁未刊正選及後備；不提供預測。近期正選與下列已賽分鐘只供背景，並非19日選拔。",
+            "text": "19日官方11正選及9後備已核；實際站位不能只從位置標籤推定。",
             "kind": "fact",
-            "as_of": "2026-12-17",
+            "as_of": "2026-12-19",
             "sources": [
               {
-                "label": "J.League・第20輪神戶對橫濱水手",
-                "url": "https://www.jleague.jp/match/j1/2026/121907/",
-                "accessed_at": "2026-12-17"
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
               }
             ]
           }
-        ]
+        ],
+        "starting_changes_vs_previous_match": 2
       },
       "registration_audit": {
         "as_of": "2026-12-17",
@@ -2547,7 +2850,11 @@
         ]
       },
       "workload_absences": {
-        "pending": true
+        "pending": false,
+        "criteria": "正式20人已刊；未入選不自行標輪休，傷患與停賽另列。",
+        "confirmed_rest": [],
+        "confirmed_rest_note": "沒有已核來源確認個別球員刻意輪休。",
+        "unexplained": []
       },
       "formation": null,
       "transfers": [
@@ -2592,19 +2899,14 @@
           ]
         },
         {
-          "text": "扇原貴宏19日能否上陣未有已核實官方確認；不從教練早前期望回歸推定已復出。",
+          "text": "扇原貴宏19日正式正選，現已確認入選；不把舊未確認可用性的說法沿用。",
           "kind": "fact",
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-19",
           "sources": [
             {
-              "label": "J.League・第20輪神戶對橫濱水手",
-              "url": "https://www.jleague.jp/match/j1/2026/121907/",
-              "accessed_at": "2026-12-17"
-            },
-            {
-              "label": "神戶官方・全季正式賽程及賽果",
-              "url": "https://www.vissel-kobe.co.jp/match/",
-              "accessed_at": "2026-12-17"
+              "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+              "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+              "accessed_at": "2026-12-19"
             }
           ]
         }
@@ -2963,31 +3265,334 @@
     },
     "yokohama-fm": {
       "lineup": {
-        "status": "unannounced",
-        "as_of": "2026-12-17",
-        "starters": [],
-        "bench": [],
+        "status": "confirmed",
+        "as_of": "2026-12-19",
+        "starters": [
+          {
+            "number": "21",
+            "name": "飯倉大樹",
+            "name_ja": "飯倉 大樹",
+            "player_id": "yokohama_21",
+            "official_id": "700801",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "13",
+            "name": "井上太聖",
+            "name_ja": "井上 太聖",
+            "player_id": "yokohama_13",
+            "official_id": "1637156",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "17",
+            "name": "昆奴尼斯",
+            "name_ja": "ジェイソン キニョーネス",
+            "player_id": "yokohama_17",
+            "official_id": "1650799",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "54",
+            "name": "藤井翔大",
+            "name_ja": "藤井 翔大",
+            "player_id": "yokohama_54",
+            "official_id": "1653371",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "34",
+            "name": "木村卓斗",
+            "name_ja": "木村 卓斗",
+            "player_id": "yokohama_34",
+            "official_id": "1635326",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "8",
+            "name": "喜田拓也",
+            "name_ja": "喜田 拓也",
+            "player_id": "yokohama_8",
+            "official_id": "1200129",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "41",
+            "name": "松村晃助",
+            "name_ja": "松村 晃助",
+            "player_id": "yokohama_41",
+            "official_id": "1639094",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "25",
+            "name": "鈴木冬一",
+            "name_ja": "鈴木 冬一",
+            "player_id": "yokohama_25",
+            "official_id": "1601786",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "7",
+            "name": "遠野大彌",
+            "name_ja": "遠野 大弥",
+            "player_id": "yokohama_7",
+            "official_id": "1626015",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "9",
+            "name": "谷村海那",
+            "name_ja": "谷村 海那",
+            "player_id": "yokohama_9",
+            "official_id": "1630058",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "43",
+            "name": "二田理央",
+            "name_ja": "二田 理央",
+            "player_id": "yokohama_43",
+            "official_id": "1634323",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          }
+        ],
+        "bench": [
+          {
+            "number": "36",
+            "name": "魯賓白蘭高",
+            "name_ja": "ルベン ブランコ",
+            "player_id": "yokohama_36",
+            "official_id": "1657460",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "44",
+            "name": "湯馬士鄧尼",
+            "name_ja": "トーマス デン",
+            "player_id": "yokohama_44",
+            "official_id": "1600663",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "32",
+            "name": "田中雄大",
+            "name_ja": "田中 雄大",
+            "player_id": "yokohama_32",
+            "official_id": "1651575",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "40",
+            "name": "天野純",
+            "name_ja": "天野 純",
+            "player_id": "yokohama_40",
+            "official_id": "1400045",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "18",
+            "name": "情滋奧拿爾",
+            "name_ja": "オナイウ 情滋",
+            "player_id": "yokohama_18",
+            "official_id": "1637709",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "23",
+            "name": "宮市亮",
+            "name_ja": "宮市 亮",
+            "player_id": "yokohama_23",
+            "official_id": "1100118",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "24",
+            "name": "近藤友喜",
+            "name_ja": "近藤 友喜",
+            "player_id": "yokohama_24",
+            "official_id": "1634319",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "30",
+            "name": "艾拉祖",
+            "name_ja": "ユーリ アラウージョ",
+            "player_id": "yokohama_30",
+            "official_id": "1652657",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "number": "47",
+            "name": "三井寺眞",
+            "name_ja": "三井寺 眞",
+            "player_id": "yokohama_47",
+            "official_id": "1656651",
+            "has_card": true,
+            "sources": [
+              {
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
+              }
+            ]
+          }
+        ],
         "sources": [
           {
-            "label": "J.League・第20輪神戶對橫濱水手",
-            "url": "https://www.jleague.jp/match/j1/2026/121907/",
-            "accessed_at": "2026-12-17"
+            "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+            "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+            "accessed_at": "2026-12-19"
           }
         ],
         "cues": [
           {
-            "text": "12月17日官方本場頁未刊正選及後備；不提供預測。近期正選與下列已賽分鐘只供背景，並非19日選拔。",
+            "text": "19日官方11正選及9後備已核；實際站位不能只從位置標籤推定。",
             "kind": "fact",
-            "as_of": "2026-12-17",
+            "as_of": "2026-12-19",
             "sources": [
               {
-                "label": "J.League・第20輪神戶對橫濱水手",
-                "url": "https://www.jleague.jp/match/j1/2026/121907/",
-                "accessed_at": "2026-12-17"
+                "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+                "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+                "accessed_at": "2026-12-19"
               }
             ]
           }
-        ]
+        ],
+        "starting_changes_vs_previous_match": 5
       },
       "registration_audit": {
         "as_of": "2026-12-17",
@@ -5070,7 +5675,11 @@
         ]
       },
       "workload_absences": {
-        "pending": true
+        "pending": false,
+        "criteria": "正式20人已刊；未入選不自行標輪休，傷患與停賽另列。",
+        "confirmed_rest": [],
+        "confirmed_rest_note": "沒有已核來源確認個別球員刻意輪休。",
+        "unexplained": []
       },
       "formation": null,
       "transfers": [
@@ -5127,15 +5736,14 @@
           ]
         },
         {
-          "text": "12月13日角田涼太朗、知念慶、昆奴尼斯沒有入20人；正式選拔只證實當日未入選，未由此推定19日缺席或醫療原因。",
+          "text": "昆奴尼斯19日正式正選；角田涼太朗及知念慶不在本場20人，未由此推定缺席原因。",
           "kind": "fact",
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-19",
           "sources": [
             {
-              "label": "橫濱官方・12月13日對長崎正選後備及換人",
-              "url": "https://www.f-marinos.com/matches/20261213/matchdata/",
-              "accessed_at": "2026-12-17",
-              "published_at": "2026-12-13"
+              "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+              "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+              "accessed_at": "2026-12-19"
             }
           ]
         }
@@ -5360,21 +5968,14 @@
       ],
       "style": [
         {
-          "text": "12月13日官方名單的三中堅是井上太聖、諏訪間幸成、藤井翔大；19日諏訪間幸成停賽後如何補位必須等正式選拔，不能先填人。",
+          "text": "19日正式正選較上仗換5人；名單與最近兩場實際分鐘分開。",
           "kind": "fact",
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-19",
           "sources": [
             {
-              "label": "橫濱官方・12月13日對長崎正選後備及換人",
-              "url": "https://www.f-marinos.com/matches/20261213/matchdata/",
-              "accessed_at": "2026-12-17",
-              "published_at": "2026-12-13"
-            },
-            {
-              "label": "J.League・12月14日停賽公告",
-              "url": "https://www.jleague.jp/news/article/35607/",
-              "accessed_at": "2026-12-17",
-              "published_at": "2026-12-14"
+              "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+              "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+              "accessed_at": "2026-12-19"
             }
           ]
         }
@@ -5457,21 +6058,14 @@
       ],
       "rotation_notes": [
         {
-          "text": "9日對川崎及13日對長崎各90分鐘；13日正選包括飯倉大樹、井上太聖、藤井翔大、田中雄大、谷村海那。19日正選未刊，不能預先計輪換人數。",
+          "text": "19日正式正選較上仗換5人；名單與最近兩場實際分鐘分開。",
           "kind": "fact",
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-19",
           "sources": [
             {
-              "label": "橫濱官方・12月9日4–0川崎完整名單及換人",
-              "url": "https://www.f-marinos.com/matches/20261209/matchdata/",
-              "accessed_at": "2026-12-17",
-              "published_at": "2026-12-09"
-            },
-            {
-              "label": "橫濱官方・12月13日對長崎正選後備及換人",
-              "url": "https://www.f-marinos.com/matches/20261213/matchdata/",
-              "accessed_at": "2026-12-17",
-              "published_at": "2026-12-13"
+              "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+              "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+              "accessed_at": "2026-12-19"
             }
           ]
         }
@@ -5761,8 +6355,8 @@
     "kickoff_jst": "15:00",
     "broadcast_hkt": "13:55",
     "stadium": "Noevir神戶體育場（ノエビアスタジアム神戸）",
-    "lineups_as_of": "2026-12-17",
-    "selection_note": "17日官方比賽頁未刊本場選拔；近期名單不當作19日XI或後備。",
+    "lineups_as_of": "2026-12-19 官方雙方11＋9",
+    "selection_note": "雙方40名正式入選者全部對上永久卡；身份及連結不等於完整傳記。",
     "sources": [
       {
         "label": "J.League・第20輪神戶對橫濱水手",
@@ -5797,28 +6391,58 @@
       "bio": []
     },
     "officials": {
-      "status": "unannounced",
-      "checked_at": "2026-12-17",
-      "roles": [],
-      "sources": [
+      "status": "confirmed",
+      "checked_at": "2026-12-19",
+      "roles": [
         {
-          "label": "J.League・第20輪神戶對橫濱水手",
-          "url": "https://www.jleague.jp/match/j1/2026/121907/",
-          "accessed_at": "2026-12-17"
+          "id": "referee",
+          "name_ja": "小屋幸栄",
+          "status": "confirmed"
+        },
+        {
+          "id": "assistant_1",
+          "name_ja": "赤阪修",
+          "status": "confirmed"
+        },
+        {
+          "id": "assistant_2",
+          "name_ja": "藤澤達也",
+          "status": "confirmed"
+        },
+        {
+          "id": "fourth_official",
+          "name_ja": "堀善仁",
+          "status": "confirmed"
+        },
+        {
+          "id": "var",
+          "name_ja": "上村篤史",
+          "status": "confirmed"
+        },
+        {
+          "id": "avar",
+          "name_ja": "川崎秋仁",
+          "status": "confirmed"
         }
       ],
-      "note": "17日官方頁尚未刊六職委任；未識別主球證，不能選一位舊球證統計套用。"
+      "sources": [
+        {
+          "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+          "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+          "accessed_at": "2026-12-19"
+        }
+      ]
     },
     "referee_tendencies": [
       {
-        "text": "本場主球證尚未在已查官方頁識別；獲委任者一經確認，立即另核其常規J1黃／紅牌及判給12碼的樣本與截點，與委任核對分開。",
+        "text": "主球證小屋幸栄已確認；其常規J1黃／紅牌及判給12碼的完整樣本仍未完成，沒有以委任確認代替歷史統計。",
         "kind": "fact",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-19",
         "sources": [
           {
-            "label": "J.League・第20輪神戶對橫濱水手",
-            "url": "https://www.jleague.jp/match/j1/2026/121907/",
-            "accessed_at": "2026-12-17"
+            "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+            "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+            "accessed_at": "2026-12-19"
           }
         ]
       }
@@ -5870,14 +6494,15 @@
       }
     ],
     "opening_broadcast": {
-      "as_of": "2026-12-17",
-      "status": "preliminary",
+      "as_of": "2026-12-19",
+      "status": "confirmed_lineups",
       "paragraphs": [
+        "正式名單出咗：神戶由權田修一把關，扇原貴宏、武藤嘉紀同安達臣・盧比斯都係正選。橫濱由飯倉大樹把關，井上太聖、昆奴尼斯同藤井翔大列後防；諏訪間幸成停賽。今日同廸一齊睇兩隊爭勝。",
         "各位觀眾，星期六日職聯，神戶勝利船主場對橫濱水手。第五對第六，相差兩分。橫濱上場一比零贏長崎，聯賽十五場不敗，已經追平球會紀錄；要到今日完場保持不敗，先可以寫成十六場。神戶就帶住另一個問題返主場：上場領先清水兩比零，最後反而輸二比三，今次領先之後可唔可以守住節奏？",
         "先留意中場第二點。岩本悠庵上場踢足，賽後講對方換前鋒之後，神戶兩線距離被拉開。武藤嘉紀傷後復出，二十五分鐘接傳中頂入，踢到七十一分鐘。橫濱就有諏訪間幸成停賽，後防點樣重新配搭，會影響佢哋受壓時嘅出波。",
         "另一個焦點係禁區落點。神戶十八場聯賽三十球，有十球來自傳中；橫濱十九場二十七球，有六球來自唔計十二碼嘅死球。谷村海那上場接天野純角球射入，今季聯賽八球。今日先睇第一點邊個爭到，再睇第二點邊個先到。"
       ],
-      "note": "賽前初步口述稿；未假定19日選拔。正式名單公布後按身份更新，所有日本球員每次使用完整姓名。",
+      "note": "19日官方正選版；身份確認與傳記完整度分開，粗體主題毋須讀出。",
       "sources": [
         {
           "label": "神戶官方・12月12日清水3–2神戶完整記錄",
@@ -5974,15 +6599,21 @@
           "url": "https://www.f-marinos.com/matches/20261209/matchdata/",
           "accessed_at": "2026-12-17",
           "published_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+          "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+          "accessed_at": "2026-12-19"
         }
       ]
     },
     "extended_opening_broadcast": {
-      "as_of": "2026-12-17",
-      "status": "preliminary",
+      "as_of": "2026-12-19",
+      "status": "confirmed_lineups",
       "estimated_duration_minutes": 5,
-      "note": "約五分鐘按語速調整；粗體題目毋須讀出，連續正文保留次序。正式XI及後備仍以賽日公告為準。",
+      "note": "19日官方正選版；身份確認與傳記完整度分開，粗體主題毋須讀出。",
       "topic_titles": [
+        "正式人腳與復出",
         "第五對第六",
         "十五不敗的紀錄界線",
         "神戶兩球領先後失守",
@@ -5997,17 +6628,18 @@
         "開波三個觀察點"
       ],
       "paragraphs": [
+        "正式名單出咗：神戶由權田修一把關，扇原貴宏、武藤嘉紀同安達臣・盧比斯都係正選。橫濱由飯倉大樹把關，井上太聖、昆奴尼斯同藤井翔大列後防；諏訪間幸成停賽。今日同廸一齊睇兩隊爭勝。",
         "各位觀眾，星期六嘅日職聯，我係史葛，今日同廸一齊睇神戶勝利船主場迎戰橫濱水手。呢場係第五對第六，神戶踢咗十八場，有三十三分；橫濱踢咗十九場，有三十一分。兩隊只差兩分，但帶住嘅心情好唔同：一隊想擺脫反勝為敗嘅失望，一隊就向住球會新紀錄行多一步。",
         "橫濱上個星期日主場一比零贏長崎，聯賽連續十五場不敗，已經追平球會紀錄。不過十五場不敗，唔係十五連勝，當中係五勝十和。今日要到完場都冇輸，先可以正式講十六場新紀錄。呢個分別幾重要：佢哋好難被擊敗，但十場和波，亦解釋咗點解仍然排第六。",
         "神戶上場就係相反嘅一課。六分鐘馬菲奧斯・圖拿先開紀錄，二十五分鐘武藤嘉紀再入一球，半場領先清水兩比零。下半場四十八同五十分鐘，兩分鐘內被追平，到七十四分鐘再失球，最後輸二比三。今日喺自己主場，重點唔單止係可唔可以先入波，仲要睇取得優勢之後，點樣留住主動。",
         "岩本悠庵賽後講得好具體：對方換咗前鋒，神戶中場同後防之間嘅距離拉開，爭第二點嘅地方變大，前半場拾到嘅波，下半場就拾唔返。呢個係今日好值得睇嘅位置。前面兩個人一齊追，後面有冇跟住推？如果第一下壓逼俾人避過，邊個留喺中間接住下一腳？",
-        "武藤嘉紀就帶返一個正面訊號。上場傷後復出即刻正選，踢咗七十一分鐘，仲用頭槌入波。嗰次進攻，迪亞高落到底線附近傳中，武藤嘉紀喺遠柱等機會。今日如果武藤嘉紀上陣，唔單止追住個波睇，可以留意佢傳中之前有冇停一步，先避開守衛視線，再揀位置起跳。",
+        "武藤嘉紀就帶返一個正面訊號。上場傷後復出即刻正選，踢咗七十一分鐘，仲用頭槌入波。嗰次進攻，迪亞高落到底線附近傳中，武藤嘉紀喺遠柱等機會。今日武藤嘉紀正選，唔單止追住個波睇，可以留意佢傳中之前有冇停一步，先避開守衛視線，再揀位置起跳。",
         "另一邊，谷村海那上場喺上半場補時第二分鐘，接天野純角球射入全場唯一入球，亦係今季聯賽第八球。谷村海那賽後話，唔係完全按原本想像嘅落點，但改咗入位方法，最後有收穫。對守方嚟講，角球唔係開出嗰一下就完；第一點漏過，後面邊個跟住個人、邊個望住個波，好容易就決定勝負。",
         "兩組數字可以幫我哋睇清楚。十二月十四日更新嘅聯賽樣本，神戶十八場三十球，有十球來自傳中；橫濱十九場二十七球，有四球來自傳中。唔計十二碼嘅死球，兩隊分別係八球同六球。場數唔同，唔好將總量直接當效率，但呢幾條入球路線，提醒我哋要睇禁區落點同埋第二次接觸。",
         "再睇射門質素。神戶場均十三次射門，預期入球一點六五一；橫濱場均十二點三次，預期入球一點三七五。呢啲係十八場同十九場累積出嚟嘅平均，唔係今日賽果預測。八月反向對賽，神戶有五成四控球，但一次射正都冇，最後輸零比一。今日控到個波之後，點樣真正送到有威脅嘅位置，先係關鍵。",
-        "橫濱後防就有一個確定變動：諏訪間幸成累積警告，今場停賽。上場諏訪間幸成同井上太聖、藤井翔大一齊喺後防，今次要點樣補位，會牽連由後場出波同埋保護禁區。人腳排咗出嚟，仲要睇場上實際企位，唔可以淨係見到某個位置名，就假定佢一定負責同一件事。",
+        "橫濱後防就有一個確定變動：諏訪間幸成累積警告，今場停賽。上場諏訪間幸成同井上太聖、藤井翔大一齊喺後防，今日由昆奴尼斯加入井上太聖、藤井翔大嘅後防配搭，留意由後場出波同保護禁區。人腳排咗出嚟，仲要睇場上實際企位，唔可以淨係見到某個位置名，就假定佢一定負責同一件事。",
         "體力方面，兩隊上場都踢九十分鐘，但再前一場唔同。神戶十二月九日天皇盃同清水踢足一百二十分鐘，最後互射十二碼出局；橫濱同日四比零贏川崎，九十分鐘完成。神戶部分年輕球員十三日仲踢咗U21，包括入江羚介、山田海斗同濱崎健斗。休息要逐個人睇，唔可以用球會幾日冇一隊比賽，就當人人都一樣新鮮。",
-        "安達臣・盧比斯亦有一條人物線。十二月九日對清水，安達臣・盧比斯取得加盟神戶後第一球，賽後話自己訓練愈來愈好，亦逐步感受到隊友信任，但出局嘅失望大過入波喜悅。今日如果安達臣・盧比斯獲選對住舊會，除咗射門，可以睇佢背身護波之後，身邊有幾快有人接應，將一次個人保護變成連續攻勢。",
+        "安達臣・盧比斯亦有一條人物線。十二月九日對清水，安達臣・盧比斯取得加盟神戶後第一球，賽後話自己訓練愈來愈好，亦逐步感受到隊友信任，但出局嘅失望大過入波喜悅。今日安達臣・盧比斯正選對住舊會，除咗射門，可以睇佢背身護波之後，身邊有幾快有人接應，將一次個人保護變成連續攻勢。",
         "所以開波頭段，我哋一齊睇三樣嘢：神戶壓逼完之後，兩條線有冇一齊行；橫濱後防換人之後，受壓點樣出波；同埋傳中或者角球落入禁區，第二點邊個最快到。神戶想喺年內最後一場主場聯賽贏返氣勢，橫濱就想將十五場不敗推前一步。紀錄要等完場先寫，場上每一次距離同接應，就由第一分鐘開始睇。"
       ],
       "sources": [
@@ -6106,6 +6738,11 @@
           "url": "https://www.f-marinos.com/matches/20261209/matchdata/",
           "accessed_at": "2026-12-17",
           "published_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.vissel-kobe.co.jp/match/game/?mode=parts&gid=20261219&type=detail",
+          "label": "神戶官方・19日完整雙方正選／各9後備／六名球證",
+          "accessed_at": "2026-12-19"
         }
       ]
     }
@@ -6113,9 +6750,8 @@
   "preair_readiness": {
     "stage": "review_required",
     "source_limits": [
-      "19日正式選拔及六名球證未刊。",
-      "全名單人物傳記未全達西川周作標準，見具名QA；身份覆核與傳記完成分開。",
-      "有效3黃名單、進球時段及部分門將進階統計未完成來源核對。"
+      "球證歷史牌數／12碼完整樣本未完成。",
+      "選拔身份全數對卡；部分人物傳記仍未通過嚴格門檻。"
     ]
   },
   "player_card_qa": {
@@ -6229,12 +6865,12 @@
       }
     },
     "matchday": {
-      "status": "not_yet_due",
+      "status": "needs_remediation",
       "rendered_cards": []
     }
   },
   "research_sweep": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-19",
     "scope": "scheduled preliminary, no research-batch claim",
     "baseline_commit": "0aa57efa951d8dd18b60560c88204dc2f3932917"
   },
@@ -7790,10 +8426,9 @@
     "context_note": "神戶八強總比數1–2負町田；橫濱八強兩回合各2–3負鹿島、總比數4–6出局。四強屬2027年賽程，不把本場常規J1當盃賽。"
   },
   "coverage_gaps": [
-    "正式XI／全後備及六名球證尚未刊。",
-    "尚未通過全名單西川周作人物傳記門檻，具名補修見本次QA報告；不抹除舊不完整標籤。",
-    "當季有效3黃逐場累積、Football LAB入失球時段及門將撲救率未完成可靠來源核對；已核CBP不替代撲救率。",
-    "川端彪英J1表未編號／天皇盃#62差異保留；其歷史#62卡不改，賽日按官方ID核實實際背號。"
+    "正式40人及六名球證已核。",
+    "選拔球員人物深度仍有舊具名缺口；不假改verified標籤。",
+    "小屋幸栄歷史黃紅牌及12碼統計尚未完成。"
   ],
   "section_status": {
     "info": "partial",
