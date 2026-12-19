@@ -1,0 +1,146 @@
+{
+  "fixtures": {
+    "2026-12-19-kobe-yokohama-fm": {
+      "kobe": {
+        "kind": "official",
+        "verification_status": "verified",
+        "shape": "4-1-2-3",
+        "label": "J.League公布 4-1-2-3・開場陣式示意；非即時追蹤",
+        "coordinates_note": "球員相對位置及層次依官方圖逐人核對；格位間距為SkyBook自訂，沒有複製官網圖像、樣式或像素座標。",
+        "source": {
+          "url": "https://www.jleague.jp/match/j1/2026/121907/#lineup",
+          "checked_at": "2026-12-19T04:52:00Z",
+          "publisher_type": "official",
+          "label": "J.League官方本場Lineup互動陣式；已逐人核官方ID"
+        },
+        "slots": [
+          {
+            "player": "kobe:500796",
+            "x": 7,
+            "y": 50
+          },
+          {
+            "player": "kobe:1504442",
+            "x": 19,
+            "y": 88
+          },
+          {
+            "player": "kobe:1101309",
+            "x": 19,
+            "y": 64
+          },
+          {
+            "player": "kobe:1639102",
+            "x": 19,
+            "y": 36
+          },
+          {
+            "player": "kobe:1607193",
+            "x": 19,
+            "y": 12
+          },
+          {
+            "player": "kobe:1000053",
+            "x": 29,
+            "y": 50
+          },
+          {
+            "player": "kobe:1300486",
+            "x": 37,
+            "y": 68
+          },
+          {
+            "player": "kobe:1627565",
+            "x": 46,
+            "y": 12
+          },
+          {
+            "player": "kobe:1000640",
+            "x": 46,
+            "y": 88
+          },
+          {
+            "player": "kobe:1646558",
+            "x": 37,
+            "y": 32
+          },
+          {
+            "player": "kobe:1604106",
+            "x": 46,
+            "y": 50
+          }
+        ]
+      },
+      "yokohama-fm": {
+        "kind": "official",
+        "verification_status": "verified",
+        "shape": "3-4-1-2",
+        "label": "J.League公布 3-4-1-2・開場陣式示意；非即時追蹤",
+        "coordinates_note": "球員相對位置及層次依官方圖逐人核對；格位間距為SkyBook自訂，沒有複製官網圖像、樣式或像素座標。",
+        "source": {
+          "url": "https://www.jleague.jp/match/j1/2026/121907/#lineup",
+          "checked_at": "2026-12-19T04:52:00Z",
+          "publisher_type": "official",
+          "label": "J.League官方本場Lineup互動陣式；已逐人核官方ID"
+        },
+        "slots": [
+          {
+            "player": "yokohama-fm:700801",
+            "x": 93,
+            "y": 50
+          },
+          {
+            "player": "yokohama-fm:1637156",
+            "x": 81,
+            "y": 25
+          },
+          {
+            "player": "yokohama-fm:1650799",
+            "x": 81,
+            "y": 50
+          },
+          {
+            "player": "yokohama-fm:1653371",
+            "x": 81,
+            "y": 75
+          },
+          {
+            "player": "yokohama-fm:1635326",
+            "x": 69,
+            "y": 12
+          },
+          {
+            "player": "yokohama-fm:1639094",
+            "x": 69,
+            "y": 32
+          },
+          {
+            "player": "yokohama-fm:1200129",
+            "x": 69,
+            "y": 68
+          },
+          {
+            "player": "yokohama-fm:1601786",
+            "x": 69,
+            "y": 88
+          },
+          {
+            "player": "yokohama-fm:1626015",
+            "x": 60,
+            "y": 50
+          },
+          {
+            "player": "yokohama-fm:1634323",
+            "x": 54,
+            "y": 32
+          },
+          {
+            "player": "yokohama-fm:1630058",
+            "x": 54,
+            "y": 68
+          }
+        ]
+      }
+    }
+  }
+}

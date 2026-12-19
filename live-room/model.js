@@ -8,11 +8,11 @@ export function cleanSelection(selection,allowed){
 export function initialState(official){return {version:1,revision:revision(official),manual:false,selections:structuredClone(official),events:[],history:[]};}
 export function loadState(saved,official,rosters){
  let s=saved?.version===1&&saved.selections&&typeof saved.selections==='object'?structuredClone(saved):initialState(official);
- if(!s.manual&&!s.events?.length&&s.revision!==revision(official))s=initialState(official);
+ if(!s.manual&&!s.events?.length&&s.revision!==revision(official)){const pitch=s.pitch;s=initialState(official);if(pitch)s.pitch=pitch;}
  for(const club of Object.keys(official))s.selections[club]=cleanSelection(s.selections?.[club],new Set(rosters[club].map(p=>p.key)));
  s.events=Array.isArray(s.events)?s.events:[];s.history=Array.isArray(s.history)?s.history.slice(-30):[];return s;
 }
-export function checkpoint(s){const n=structuredClone(s);n.history=[...(s.history||[]),{selections:s.selections,events:s.events,manual:s.manual,revision:s.revision}].slice(-30);return n;}
+export function checkpoint(s){const n=structuredClone(s);n.history=[...(s.history||[]),{selections:s.selections,events:s.events,manual:s.manual,revision:s.revision,pitch:s.pitch||{view:'list',ends:false,manual:{}}}].slice(-30);return n;}
 export function movePlayer(s,club,id,zone,replace=null,removed='bench'){
  if(zone==='starters'&&s.selections[club].starters.includes(id))return s;
  const n=checkpoint(s),t=n.selections[club];
@@ -23,7 +23,7 @@ export function movePlayer(s,club,id,zone,replace=null,removed='bench'){
  if(zone!=='outside')t[zone].push(id);
  n.manual=true;return n;
 }
-export function undo(s){if(!s.history?.length)return s;const n=structuredClone(s),last=n.history.pop();Object.assign(n,last);return n;}
+export function undo(s){if(!s.history?.length)return s;const n=structuredClone(s),last=n.history.pop();Object.assign(n,last,{pitch:last.pitch||{view:'list',ends:false,manual:{}}});return n;}
 export function onPitch(s,club){let ids=[...s.selections[club].starters];for(const e of s.events.filter(e=>e.club===club)){ids=ids.filter(x=>x!==e.out);ids.push(e.in);}return ids;}
 export function logSub(s,event){
  const pitch=onPitch(s,event.club),sel=s.selections[event.club];
