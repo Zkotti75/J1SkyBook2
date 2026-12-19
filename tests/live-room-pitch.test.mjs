@@ -4,7 +4,7 @@ import {pitchState,setPitch,swapEnds,rotatePoint,validLayout,editorialLayout,res
 const ids=c=>Array.from({length:20},(_,i)=>`${c}:${i}`),official=Object.fromEntries(['home','away'].map(c=>[c,{starters:ids(c).slice(0,11),bench:ids(c).slice(11),status:'confirmed'}])),rosters=Object.fromEntries(['home','away'].map(c=>[c,ids(c).map(key=>({key}))]));
 const layouts=Object.fromEntries(['home','away'].map((c,i)=>[c,editorialLayout(official[c].starters,!!i)]));
 test('List defaults; missing or unverified coordinates cannot become an official formation',()=>{
- const s=initialState(official);assert.equal(pitchState(s).view,'list');assert.equal(resolveLayout(s,'home',null),null);
+ const s=initialState(official);assert.equal(pitchState(s).view,'list');const first=setPitch(s,{view:'pitch',manual:layouts});assert.equal(pitchState(undo(JSON.parse(JSON.stringify(first)))).view,'list');assert.equal(resolveLayout(s,'home',null),null);
  const l={...structuredClone(layouts.home),kind:'official'};assert.equal(validLayout(l,official.home.starters),false);
  l.source={url:'https://example.org/official',checked_at:'2026-12-19',publisher_type:'official'};l.verification_status='verified';assert.equal(validLayout(l,official.home.starters),true);
  l.slots[0].x=NaN;assert.equal(validLayout(l,official.home.starters),false);
